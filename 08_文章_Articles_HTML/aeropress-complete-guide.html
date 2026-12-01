@@ -5,7 +5,7 @@ status: published
 category: brew-methods
 description: "用正置、倒置、研磨、水溫與浸泡時間理解 AeroPress，建立一套從穩定入門到進階實驗都能使用的沖煮方法。"
 cover_image: "https://bnotescoffee.com/images/ai/aeropress-complete-guide-hero.webp"
-reading_time: 8
+reading_time: 4
 b1_reviewed_at: 2026-06-01T20:18:40+08:00
 b3_self_checked_at: 2026-06-01T20:19:10+08:00
 gm_approved_at: 2026-06-01T20:19:40+08:00
@@ -360,7 +360,7 @@ footer a{color:var(--coffee-light)}
 <div class="article-meta-bar">
   <div class="article-meta-inner">
     <span>📅 <time datetime="2026-05-04">2026-05-04</time></span>
-    <span>⏱ 10 分鐘閱讀</span>
+    <span>⏱ 4 分鐘閱讀</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -404,7 +404,7 @@ footer a{color:var(--coffee-light)}
     var dateStr=ogDate?ogDate.content.slice(0,10):'';
     var bodyEl=document.querySelector('.article-body');
     var rt='';
-    if(bodyEl){var words=(bodyEl.textContent||'').length;rt=Math.ceil(words/600)+' 分鐘閱讀';}
+    if(bodyEl){var words=(bodyEl.textContent||'').length;rt=Math.round(words/450)+' 分鐘閱讀';}
     var ogImg=document.querySelector('meta[property="og:image"]');
     var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
