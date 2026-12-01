@@ -1,0 +1,884 @@
+---
+title: "法壓壺與全浸泡沖煮：被低估的浸泡科學"
+date: 2026-12-01
+status: published
+category: brew-methods
+description: "法壓壺沒有水流、沒有通道效應，只有浸泡與平衡——它可能是最誠實的沖煮法。這篇講浸泡動力學、1:12–1:15 的粉水比、粗研磨的理由，以及金屬濾網放行的咖啡醇（cafestol）與紙濾的差別。"
+cover_image: "https://bnotescoffee.com/images/ai/french-press-immersion-guide-hero.webp"
+reading_time: 11
+featured: false
+b1_reviewed_at: 2026-12-01T14:00:00+08:00
+gm_approved_at: 2026-12-01T14:30:00+08:00
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>法壓壺與全浸泡沖煮：被低估的浸泡科學 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="法壓壺沒有水流、沒有通道效應，只有浸泡與平衡——它可能是最誠實的沖煮法。這篇講浸泡動力學、1:12–1:15 的粉水比、粗研磨的理由，以及金屬濾網放行的咖啡醇（cafestol）與紙濾的差別。">
+<meta name="keywords" content="法壓壺,浸泡沖煮,粉水比,咖啡醇,cafestol">
+<meta property="og:title" content="法壓壺與全浸泡沖煮：被低估的浸泡科學">
+    <meta property="og:description" content="法壓壺沒有水流、沒有通道效應，只有浸泡與平衡——它可能是最誠實的沖煮法。這篇講浸泡動力學、1:12–1:15 的粉水比、粗研磨的理由，以及金屬濾網放行的咖啡醇（cafestol）與紙濾的差別。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/french-press-immersion-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+.nav-logo b{color:var(--gold,#c8922a)}
+
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/french-press-immersion-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/french-press-immersion-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="法壓壺與全浸泡沖煮：被低估的浸泡科學 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="法壓壺沒有水流、沒有通道效應，只有浸泡與平衡——它可能是最誠實的沖煮法。這篇講浸泡動力學、1:12–1:15 的粉水比、粗研磨的理由，以及金屬濾網放行的咖啡醇（cafestol）與紙濾的差別。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/french-press-immersion-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "法壓壺與全浸泡沖煮：被低估的浸泡科學", "description": "法壓壺沒有水流、沒有通道效應，只有浸泡與平衡——它可能是最誠實的沖煮法。這篇講浸泡動力學、1:12–1:15 的粉水比、粗研磨的理由，以及金屬濾網放行的咖啡醇（cafestol）與紙濾的差別。", "url": "https://bnotescoffee.com/articles/french-press-immersion-guide", "datePublished": "2026-12-01T14:00:00+08:00", "dateModified": "2026-12-01T14:30:00+08:00", "inLanguage": "zh-TW", "author": {"@type": "Organization", "name": "BNotes 焙學·原豆誌", "url": "https://bnotescoffee.com"}, "publisher": {"@type": "Organization", "name": "BNotes 焙學·原豆誌", "url": "https://bnotescoffee.com", "logo": {"@type": "ImageObject", "url": "https://bnotescoffee.com/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://bnotescoffee.com/articles/french-press-immersion-guide"}, "keywords": "精品咖啡,咖啡知識,台灣咖啡", "image": {"@type": "ImageObject", "url": "https://bnotescoffee.com/images/ai/french-press-immersion-guide-hero.webp", "width": 1408, "height": 768}}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "法壓壺要泡幾分鐘？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "4 分鐘是最穩的起點：注水、攪拌、靜置，時間到撈去浮渣再緩壓。想延長浸泡也可以，但建議同步把研磨調粗，讓時間與表面積保持平衡；一味拉長時間只會增加濁感與苦味。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼法壓喝起來比較濁、杯底有粉？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為金屬濾網的孔徑比濾紙大，細粉與油脂會穿過。研磨太細會加劇這個問題。解法是研磨調粗、壓桿只壓到液面不壓實、倒出時避開壺底沉澱；想要紙濾的乾淨度，就改用手沖。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "咖啡醇（cafestol）是什麼？我需要擔心嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "它是咖啡油脂中的雙萜類，會使血清膽固醇上升：Urgert 與 Katan（1997）回顧指出未過濾咖啡每杯約含 3–6mg，長期每日 5 杯法壓的試驗中 LDL 上升約 9–14%。每日一杯的量遠低於試驗情境；若你多杯飲用且有膽固醇顧慮，改用紙濾沖煮是最簡單的對策。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "法壓和手沖，哪個咖啡因比較多？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "咖啡因主要由粉量決定，不由器材決定。法壓常用的粉水比（1:12–1:15）比手沖（約 1:15–1:17）濃，同杯量下咖啡因通常略高。想減量，先減粉或改低因豆，換器材的效果有限。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "壓桿要壓到底嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不要。壓到液面下、讓濾網貼近粉層即可。壓到底並壓實粉層會把沉澱攪起來、把細粉擠過濾網，最後半杯的濁度明顯上升。緩壓、淺壓，是法壓口感乾淨的關鍵動作。"
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "沖煮技法",
+      "item": "https://bnotescoffee.com/category/brew-methods"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "法壓壺與全浸泡沖煮：被低估的浸泡科學",
+      "item": "https://bnotescoffee.com/articles/french-press-immersion-guide"
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-01T14:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-01T14:30:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="沖煮技法" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="11 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="咖啡知識" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Key Takeaway 卡片 */
+.key-takeaway, .takeaway-box, [class*="key-take"] {
+  background: linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));
+  border: 1px solid oklch(88% .05 45);
+  border-left: 4px solid var(--gold,#c8922a);
+  border-radius: .75rem; padding: 1.2em 1.4em;
+  margin: 1.8em 0;
+}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+.module-conclusion {
+  margin: 2rem 0;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid oklch(88% .035 48);
+  border-left: 4px solid var(--gold,#c8922a);
+  border-radius: .75rem;
+  background: linear-gradient(135deg,oklch(98% .018 48),oklch(96% .025 58));
+}
+.article-module-title {
+  display: block;
+  margin-bottom: .7rem;
+  color: var(--coffee-dark,#1a0a00);
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+.module-conclusion p {
+  margin-bottom: .75rem;
+  line-height: 1.85;
+}
+.module-conclusion ul {
+  margin: .75rem 0 0 1.25rem;
+}
+.module-conclusion li {
+  margin-bottom: .35rem;
+  line-height: 1.7;
+}
+.faq-section {
+  margin: 2.4rem 0 2rem;
+  border-top: 1px solid oklch(90% .01 30);
+}
+.faq-section h2 {
+  border-bottom: none;
+  margin-bottom: 1rem;
+}
+.faq-item {
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.faq-question {
+  cursor: pointer;
+  padding: 1rem 0;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.faq-answer {
+  display: none;
+  padding: 0 0 1rem;
+  color: oklch(31% .025 30);
+}
+.faq-item[open] .faq-answer {
+  display: block;
+}
+.references {
+  margin: 2.4rem 0 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid oklch(90% .01 30);
+  font-size: .82rem;
+  color: oklch(38% .02 30);
+}
+.references h3 {
+  font-size: 1.05rem;
+  margin-top: 0;
+}
+.references li {
+  line-height: 1.75;
+}
+.share-section {
+  margin: 2.4rem 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid oklch(90% .01 30);
+}
+.share-label {
+  display: block;
+  margin-bottom: .8rem;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.share-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: .55rem .85rem;
+  border: 1px solid oklch(86% .015 30);
+  border-radius: 999px;
+  background: white;
+  color: var(--coffee-warm,#5c2d00);
+  font-size: .85rem;
+  font-weight: 700;
+}
+.share-btn-copy {
+  cursor: pointer;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+}
+.related-articles h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.2rem;
+  margin-bottom: .35rem;
+  color: var(--coffee-dark,#1a0a00);
+}
+.related-kicker {
+  margin-bottom: 1rem;
+  color: oklch(45% .02 30);
+  font-size: .9rem;
+}
+.related-card-title {
+  display: block;
+  margin-bottom: .35rem;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.related-card p {
+  color: oklch(42% .02 30);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/french-press-immersion-guide-hero.webp" alt="法壓壺與全浸泡沖煮：被低估的浸泡科學" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">沖煮技法</div>
+    <h1 class="article-h1">法壓壺與全浸泡沖煮：被低估的浸泡科學</h1>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 11 分鐘閱讀</span>
+    <span>📝 約 3,200 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/brew-methods">沖煮技法</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">法壓壺與全浸泡沖煮：被低估的浸泡科學</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body">
+<p class="lead">朋友第一次來我家喝咖啡，指著櫃子裡的法壓壺說：「那個不是給初學者用的嗎？」我沒反駁，只用它煮了一杯，請他盲喝猜器材。他猜手沖。我說法壓。他愣了一下。法壓壺背了太多年的「簡單但粗糙」標籤，其實它可能是所有沖煮法裡最誠實的一種：沒有水流、沒有通道效應、沒有手法表演，只有粉和水泡在一起，往平衡走。這篇把浸泡的科學講清楚，包括它真正的弱點——那層濾不掉的油。</p>
+
+    <div class="module-conclusion module-guide">
+      <strong class="article-module-title">先講結論：浸泡是萃取最均勻的路徑，代價在濾網</strong>
+      <p>法壓壺的全浸泡讓每一顆粉粒在相同的時間、相同的溫度下被萃取，不均勻萃取的風險是所有沖煮法中最低的；金屬濾網放行細粉與油脂，換來厚實口感，也放行了咖啡醇（cafestol）這類會影響膽固醇的雙萜類。懂它的取捨，法壓壺就不是入門器材，而是風格明確的選擇。</p>
+      <ul>
+        <li><strong>粉水比 1:12–1:15 起步</strong>：浸泡萃取效率穩定，比例是濃度的主要旋鈕</li>
+        <li><strong>粗研磨、泡 4 分鐘是起點不是律法</strong>：浸泡越久，研磨可以越粗，兩者是交換關係</li>
+        <li><strong>在意膽固醇的人改用紙濾</strong>：紙濾能攔下絕大部分咖啡醇，法壓的油脂感正是它的兩面</li>
+      </ul>
+    </div>
+
+    <h2>快速答案：法壓壺參數起點</h2>
+    <table>
+      <thead>
+        <tr><th>參數</th><th>建議起點</th><th>調整方向</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>粉水比</td><td>1:12–1:15</td><td>想濃一點往 1:12，想清爽往 1:15 之外</td></tr>
+        <tr><td>研磨</td><td>粗（海鹽至麵包粉）</td><td>杯底細粉太多、口感粉感重 → 再粗一點</td></tr>
+        <tr><td>水溫</td><td>93°C 上下（或沸水稍置）</td><td>浸泡散熱快，起手溫度可比手沖略高</td></tr>
+        <tr><td>浸泡時間</td><td>4 分鐘</td><td>攪拌破渣後靜置；想更甜可延長並搭配更粗研磨</td></tr>
+        <tr><td>壓桿</td><td>緩壓至液面下即可</td><td>不必壓到底壓實粉層，避免攪起沉澱</td></tr>
+      </tbody>
+    </table>
+    <p>這張表的邏輯和手沖完全不同：手沖的參數是為了控制「水流過粉層的過程」，法壓的參數是為了控制「粉水共處的時間與表面積」。理解這一點，你就不會把手沖的細研磨習慣搬進法壓——那是多數法壓苦澀與粉感的來源。</p>
+
+    <h2>浸泡的物理：往平衡走的萃取</h2>
+    <p>所有沖煮都是讓水把咖啡粉裡的可溶物帶出來，差別在水的狀態。手沖是「流動系統」：新鮮的水不斷沖過粉層，濃度梯度大、萃取快，但也容易出現通道效應——水找到縫隙偷跑，局部過萃、局部不足。浸泡是「靜置系統」：粉和水從頭到尾在一起，杯中濃度均勻上升，萃取速度隨粉水濃度差縮小而變慢，最後趨近平衡。</p>
+    <p>這個物理差異帶來三個實際結果。第一，均勻：沒有通道、沒有注水手法，法壓的重現性是所有器材裡數一數二的，這也是我說它「誠實」的原因——豆子什麼樣，它就呈現什麼樣。第二，可預測：時間與研磨是乾淨的交換關係，研磨越細、表面積越大、到達平衡越快；反過來說，長時間浸泡配粗研磨，效果可以和短時間細研磨相近，給了你很大的調整自由。第三，天花板：接近平衡後再泡下去，萃取率增加有限，但溫度持續下降、細粉持續釋出，風味會從「更濃」轉向「更濁」——浸泡不是越久越好，4 分鐘是甜蜜點附近，不是隨便定的規矩。想理解萃取率與濃度的量測語言，〈<a href="/articles/coffee-tds-extraction-guide">萃取率與 TDS 完全解析</a>〉是很好的下一步。</p>
+
+    <h2>粗研磨的理由，與那杯底的粉</h2>
+    <p>法壓要用粗研磨，理由有二：浸泡時間長，細粉會在前幾分鐘就過萃，帶來苦與澀；更重要的是，金屬濾網的孔徑攔不住細粉，研磨越細，穿過濾網進到杯裡的粉就越多，口感越粉、越濁。粗研磨讓粉粒沉降、在壓桿時留在壺底，是法壓口感乾淨度的關鍵。</p>
+    <p>我的實作流程是：注水後輕輕攪拌讓粉全濕，蓋上蓋（壓桿拉高不接觸液面），靜置 4 分鐘；時間到，先用湯匙把表面的浮渣與浮沫撈掉，再緩緩壓下壓桿到液面附近就停，不壓實粉層；倒出時一氣呵成倒完，不要把最後混著沉澱的半杯倒進杯子。撈浮渣這個動作對口感的改善大得不成比例，是我最想讓所有法壓使用者學會的一招。豆子新鮮、研磨均勻的前提下，法壓的杯底只會剩薄薄一層細泥，而不是半杯粉漿；研磨品質的影響，在〈<a href="/articles/grinder-guide-2026">磨豆機完全指南</a>〉有深入的說明。</p>
+
+    <h2>那層油：咖啡醇（cafestol）的科學帳</h2>
+    <p>法壓的厚實口感來自金屬濾網放行的油脂與細粉，但這層油裡有一筆要算清楚的帳。咖啡豆含有約佔豆重 1% 的雙萜類化合物——咖啡醇（cafestol）與咖啡豆醇（kahweol）；Urgert 與 Katan（1997）在《Annual Review of Nutrition》的回顧指出，未經紙濾的沖煮法（北歐煮咖啡、法壓、土耳其咖啡）每杯約含 3–6mg 的 cafestol，而紙濾會攔下絕大部分這類物質，濾過的咖啡幾乎不含。</p>
+    <p>為什麼要在意？同一篇回顧彙整的試驗顯示，每日攝取每增加 10mg cafestol，血清膽固醇約上升 0.13 mmol/L（4 週試驗）；長期試驗中，每日喝 5 杯法壓咖啡、持續 24 週，LDL 膽固醇上升約 9–14%（Urgert 等人，1996）。這不是要你丟掉法壓壺——劑量決定一切：每天一杯法壓的 cafestol 量約 3–6mg，與試驗裡每日 5 杯的情境不同。但如果你是每天多杯、又正被醫師提醒膽固醇的人，最簡單的調整是改用紙濾沖煮（手沖、美式機），或在法壓後再過一張濾紙。風味上你會失去一點油脂的厚實感，換到的是健康帳上的明確差異。這筆帳，知道比不知道好。</p>
+
+    <h2>法壓適合誰：我的誠實推薦</h2>
+    <p>我會把法壓壺推薦給三種人：剛開始在家煮咖啡、想要最高成功率的人——它的容錯率真的無人能敵；喜歡厚實口感與巧克力、堅果調性的人；以及一次要煮多人份、不想站在爐邊分段注水的人。反過來說，追求明亮花果酸與極致乾淨度的人，手沖的紙濾世界會更適合你——本站的〈<a href="/articles/pour-over-guide">手沖咖啡完全指南</a>〉是那條路的起點。</p>
+    <p>最後替法壓壺說一句公道話：它在精品咖啡圈一度被冷落，更多是因為它太便宜、太不需要技巧，而不是因為它煮得差。在杯測與教學場合，浸泡式沖煮至今仍是評估豆子的基準方法之一。下次有人說法壓是初學者器材，你可以請他盲喝一杯——我試過，這招很有效。</p>
+
+    <div class="ad-slot"><!-- AdSense 廣告位 --></div>
+
+    <div class="faq-section">
+      <h2>常見問題</h2>
+      <details>
+        <summary>法壓壺要泡幾分鐘？</summary>
+        <div class="faq-answer"><p>4 分鐘是最穩的起點：注水、攪拌、靜置，時間到撈去浮渣再緩壓。想延長浸泡也可以，但建議同步把研磨調粗，讓時間與表面積保持平衡；一味拉長時間只會增加濁感與苦味。</p></div>
+      </details>
+      <details>
+        <summary>為什麼法壓喝起來比較濁、杯底有粉？</summary>
+        <div class="faq-answer"><p>因為金屬濾網的孔徑比濾紙大，細粉與油脂會穿過。研磨太細會加劇這個問題。解法是研磨調粗、壓桿只壓到液面不壓實、倒出時避開壺底沉澱；想要紙濾的乾淨度，就改用手沖。</p></div>
+      </details>
+      <details>
+        <summary>咖啡醇（cafestol）是什麼？我需要擔心嗎？</summary>
+        <div class="faq-answer"><p>它是咖啡油脂中的雙萜類，會使血清膽固醇上升：Urgert 與 Katan（1997）回顧指出未過濾咖啡每杯約含 3–6mg，長期每日 5 杯法壓的試驗中 LDL 上升約 9–14%。每日一杯的量遠低於試驗情境；若你多杯飲用且有膽固醇顧慮，改用紙濾沖煮是最簡單的對策。</p></div>
+      </details>
+      <details>
+        <summary>法壓和手沖，哪個咖啡因比較多？</summary>
+        <div class="faq-answer"><p>咖啡因主要由粉量決定，不由器材決定。法壓常用的粉水比（1:12–1:15）比手沖（約 1:15–1:17）濃，同杯量下咖啡因通常略高。想減量，先減粉或改低因豆，換器材的效果有限。</p></div>
+      </details>
+      <details>
+        <summary>壓桿要壓到底嗎？</summary>
+        <div class="faq-answer"><p>不要。壓到液面下、讓濾網貼近粉層即可。壓到底並壓實粉層會把沉澱攪起來、把細粉擠過濾網，最後半杯的濁度明顯上升。緩壓、淺壓，是法壓口感乾淨的關鍵動作。</p></div>
+      </details>
+    </div>
+
+    <div class="references">
+      <h3>參考資料</h3>
+      <ol>
+        <li>Urgert, R. &amp; Katan, M.B. (1997). The cholesterol-raising factor from coffee beans. <em>Annual Review of Nutrition</em>, 17, 305–324.（雙萜類含量、紙濾攔截、每 10mg cafestol 與膽固醇之關係）</li>
+        <li>Urgert, R. et al. (1996).長期法壓（cafetière）飲用試驗：每日約 5 杯、24 週，LDL 膽固醇上升約 9–14%（見 Urgert &amp; Katan 1997 回顧彙整）。</li>
+        <li>de Roos, B. et al. (1999). The coffee diterpenes cafestol and kahweol: metabolism and health effects. <em>Proceedings of the Nutrition Society</em>, 58, 551–557.</li>
+        <li>Specialty Coffee Association. <em>Brewing Standards &amp; Immersion Brewing Guidance</em>. sca.coffee</li>
+      </ol>
+    </div>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇文章</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener">LINE</a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;">Facebook</a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=420');return false;">X</a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://www.threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank','width=600,height=420');return false;">Threads</a>
+      <button class="share-btn share-btn-copy" onclick="(function(b){navigator.clipboard.writeText(location.href).then(function(){b.textContent='已複製';setTimeout(function(){b.textContent='複製連結'},2000)})})(this)">複製連結</button>
+    </div>
+  </div>
+</article>
+
+  <div class="related-articles">
+    <h2 class="related-title">延伸閱讀</h2>
+    <p class="related-kicker">浸泡的世界之外，壓力萃取與紙濾手沖是兩個值得對照的方向。</p>
+    <div class="related-grid">
+      <a class="related-card" href="/articles/moka-pot-complete-guide">
+        <span class="related-card-title">摩卡壺完整指南</span>
+        <p>壓力萃取的代表作，與浸泡法站在光譜兩端。</p>
+      </a>
+      <a class="related-card" href="/articles/pour-over-guide">
+        <span class="related-card-title">手沖咖啡完全指南</span>
+        <p>想要紙濾的乾淨與明亮酸質，這是另一條路的起點。</p>
+      </a>
+      <a class="related-card" href="/articles/coffee-tds-extraction-guide">
+        <span class="related-card-title">萃取率與 TDS 完全解析</span>
+        <p>用 TDS 與萃取率的語言，重新量測你的法壓成果。</p>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.article-category,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
+        rt=Math.ceil(words/350)+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

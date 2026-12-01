@@ -1,0 +1,885 @@
+---
+title: "摩卡壺完整指南：壓力、粉水比與苦味控制"
+date: 2026-12-01
+status: published
+category: brew-methods
+description: "1933 年 Bialetti 的摩卡壺靠約 1.5 bar 的蒸氣壓力沖咖啡，只有義式機的六分之一。這篇拆解它的熱力學、1:10 粉水比與研磨刻度，並解釋苦味多半不是豆子的錯，而是最後那段過熱的水。"
+cover_image: "https://bnotescoffee.com/images/ai/moka-pot-complete-guide-hero.webp"
+reading_time: 11
+featured: false
+b1_reviewed_at: 2026-12-01T13:00:00+08:00
+gm_approved_at: 2026-12-01T13:30:00+08:00
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>摩卡壺完整指南：壓力、粉水比與苦味控制 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="1933 年 Bialetti 的摩卡壺靠約 1.5 bar 的蒸氣壓力沖咖啡，只有義式機的六分之一。這篇拆解它的熱力學、1:10 粉水比與研磨刻度，並解釋苦味多半不是豆子的錯，而是最後那段過熱的水。">
+<meta name="keywords" content="摩卡壺,Moka Pot,粉水比,苦味控制,Bialetti">
+<meta property="og:title" content="摩卡壺完整指南：壓力、粉水比與苦味控制">
+    <meta property="og:description" content="1933 年 Bialetti 的摩卡壺靠約 1.5 bar 的蒸氣壓力沖咖啡，只有義式機的六分之一。這篇拆解它的熱力學、1:10 粉水比與研磨刻度，並解釋苦味多半不是豆子的錯，而是最後那段過熱的水。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/moka-pot-complete-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+.nav-logo b{color:var(--gold,#c8922a)}
+
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/moka-pot-complete-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/moka-pot-complete-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="摩卡壺完整指南：壓力、粉水比與苦味控制 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="1933 年 Bialetti 的摩卡壺靠約 1.5 bar 的蒸氣壓力沖咖啡，只有義式機的六分之一。這篇拆解它的熱力學、1:10 粉水比與研磨刻度，並解釋苦味多半不是豆子的錯，而是最後那段過熱的水。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/moka-pot-complete-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "摩卡壺完整指南：壓力、粉水比與苦味控制", "description": "1933 年 Bialetti 的摩卡壺靠約 1.5 bar 的蒸氣壓力沖咖啡，只有義式機的六分之一。這篇拆解它的熱力學、1:10 粉水比與研磨刻度，並解釋苦味多半不是豆子的錯，而是最後那段過熱的水。", "url": "https://bnotescoffee.com/articles/moka-pot-complete-guide", "datePublished": "2026-12-01T13:00:00+08:00", "dateModified": "2026-12-01T13:30:00+08:00", "inLanguage": "zh-TW", "author": {"@type": "Organization", "name": "BNotes 焙學·原豆誌", "url": "https://bnotescoffee.com"}, "publisher": {"@type": "Organization", "name": "BNotes 焙學·原豆誌", "url": "https://bnotescoffee.com", "logo": {"@type": "ImageObject", "url": "https://bnotescoffee.com/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://bnotescoffee.com/articles/moka-pot-complete-guide"}, "keywords": "精品咖啡,咖啡知識,台灣咖啡", "image": {"@type": "ImageObject", "url": "https://bnotescoffee.com/images/ai/moka-pot-complete-guide-hero.webp", "width": 1408, "height": 768}}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "摩卡壺煮的是義式濃縮嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。摩卡壺靠蒸氣壓力推水，壺內約 1.5 bar 等級；義式機用幫浦打出 9 bar。兩者的濃度、口感與 crema 都不同，摩卡壺是獨立的沖煮法，濃度介於滴濾與濃縮之間。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼我的摩卡壺咖啡這麼苦？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最常見的原因是尾段過熱：水快燒乾時蒸氣把溫度推過 100°C，沖出苦味物質。解法是中小火、聽到咕嚕聲立刻離火，並試著用熱水起步縮短總加熱時間。粉太細、壓粉也會加重苦味。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "摩卡壺的粉需要壓實嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不需要，而且不應該壓。裝滿粉槽、刮平即可。壓粉會讓阻力過大，蒸氣改從邊緣竄流造成萃取不均，壓力異常時還會讓安全閥作動。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "用熱水還是冷水起步比較好？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "我推薦熱水起步：冷水起步時，粉層在水上升前會被蒸氣長時間燜烘，風味先受損。熱水起步縮短總加熱時間，苦味較少；鎖壺時用毛巾扶住下壺避免燙傷即可。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "摩卡壺的粉水比是多少？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "以壺的設計裝滿為準，約落在 1:10：下壺水加到安全閥下緣，粉槽裝滿。以常見 3 杯份為例，約 15–18 克粉對 150–180 毫升水。想淡一點可以事後兌熱水，不要減少粉量硬煮。"
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "沖煮技法",
+      "item": "https://bnotescoffee.com/category/brew-methods"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "摩卡壺完整指南：壓力、粉水比與苦味控制",
+      "item": "https://bnotescoffee.com/articles/moka-pot-complete-guide"
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-01T13:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-01T13:30:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="沖煮技法" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="11 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="咖啡知識" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Key Takeaway 卡片 */
+.key-takeaway, .takeaway-box, [class*="key-take"] {
+  background: linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));
+  border: 1px solid oklch(88% .05 45);
+  border-left: 4px solid var(--gold,#c8922a);
+  border-radius: .75rem; padding: 1.2em 1.4em;
+  margin: 1.8em 0;
+}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+.module-conclusion {
+  margin: 2rem 0;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid oklch(88% .035 48);
+  border-left: 4px solid var(--gold,#c8922a);
+  border-radius: .75rem;
+  background: linear-gradient(135deg,oklch(98% .018 48),oklch(96% .025 58));
+}
+.article-module-title {
+  display: block;
+  margin-bottom: .7rem;
+  color: var(--coffee-dark,#1a0a00);
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+.module-conclusion p {
+  margin-bottom: .75rem;
+  line-height: 1.85;
+}
+.module-conclusion ul {
+  margin: .75rem 0 0 1.25rem;
+}
+.module-conclusion li {
+  margin-bottom: .35rem;
+  line-height: 1.7;
+}
+.faq-section {
+  margin: 2.4rem 0 2rem;
+  border-top: 1px solid oklch(90% .01 30);
+}
+.faq-section h2 {
+  border-bottom: none;
+  margin-bottom: 1rem;
+}
+.faq-item {
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.faq-question {
+  cursor: pointer;
+  padding: 1rem 0;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.faq-answer {
+  display: none;
+  padding: 0 0 1rem;
+  color: oklch(31% .025 30);
+}
+.faq-item[open] .faq-answer {
+  display: block;
+}
+.references {
+  margin: 2.4rem 0 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid oklch(90% .01 30);
+  font-size: .82rem;
+  color: oklch(38% .02 30);
+}
+.references h3 {
+  font-size: 1.05rem;
+  margin-top: 0;
+}
+.references li {
+  line-height: 1.75;
+}
+.share-section {
+  margin: 2.4rem 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid oklch(90% .01 30);
+}
+.share-label {
+  display: block;
+  margin-bottom: .8rem;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.share-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: .55rem .85rem;
+  border: 1px solid oklch(86% .015 30);
+  border-radius: 999px;
+  background: white;
+  color: var(--coffee-warm,#5c2d00);
+  font-size: .85rem;
+  font-weight: 700;
+}
+.share-btn-copy {
+  cursor: pointer;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+}
+.related-articles h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.2rem;
+  margin-bottom: .35rem;
+  color: var(--coffee-dark,#1a0a00);
+}
+.related-kicker {
+  margin-bottom: 1rem;
+  color: oklch(45% .02 30);
+  font-size: .9rem;
+}
+.related-card-title {
+  display: block;
+  margin-bottom: .35rem;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.related-card p {
+  color: oklch(42% .02 30);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/moka-pot-complete-guide-hero.webp" alt="摩卡壺完整指南：壓力、粉水比與苦味控制" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">沖煮技法</div>
+    <h1 class="article-h1">摩卡壺完整指南：壓力、粉水比與苦味控制</h1>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 11 分鐘閱讀</span>
+    <span>📝 約 3,000 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/brew-methods">沖煮技法</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">摩卡壺完整指南：壓力、粉水比與苦味控制</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body">
+<p class="lead">我外婆家的廚房有一把摩卡壺，壺身被瓦斯爐烤得微微發藍，用了應該有二十年。每次回外婆家，她都不問我要不要，直接上爐煮一壺，整個廚房都是那種帶點焦糖味的濃香。後來我自己買了一把，照著記憶煮，結果苦到皺眉——同樣的壺、同樣的豆，差別到底在哪？這篇就是我把摩卡壺煮壞很多次之後，慢慢弄懂的事：它的壓力、它的溫度曲線，還有苦味真正的來源。</p>
+
+    <div class="module-conclusion module-guide">
+      <strong class="article-module-title">先講結論：摩卡壺的苦，多半是最後那段水太燙</strong>
+      <p>摩卡壺靠蒸氣壓力推水，壺內壓力約 1.5 bar 等級，只有義式機 9 bar 的六分之一；萃取前段的溫度其實合理，問題出在尾段——下壺的水燒乾之前，蒸氣會把水溫推過 100°C，過熱的水沖進粉裡，就是焦苦的來源。控制火候、在開始冒泡時離火，你的摩卡壺會完全改觀。</p>
+      <ul>
+        <li><strong>粉水比抓 1:10</strong>：下壺水加到安全閥下緣，粉槽裝滿不壓粉，是最穩的起點</li>
+        <li><strong>中小火、全程顧火</strong>：萃取應該在約 4–5 分鐘內平順完成，不是越快越好</li>
+        <li><strong>聽到咕嚕聲就離火</strong>：尾段蒸氣是苦味來源，寧可提早結束也不要煮乾</li>
+      </ul>
+    </div>
+
+    <h2>快速答案：摩卡壺的標準起手式</h2>
+    <table>
+      <thead>
+        <tr><th>參數</th><th>建議起點</th><th>說明</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>粉水比</td><td>約 1:10</td><td>下壺水至安全閥下緣；粉槽裝滿刮平（3 杯份約 15–18g 粉對 150–180ml 水）</td></tr>
+        <tr><td>研磨</td><td>細砂糖至海鹽之間</td><td>比手沖細、比義式粗；太細會堵塞與過萃</td></tr>
+        <tr><td>火力</td><td>中小火</td><td>火焰不超出壺底邊緣為原則</td></tr>
+        <tr><td>結束時機</td><td>流出轉淡、開始咕嚕作響</td><td>立即離火，可用濕布墊壺底降溫</td></tr>
+        <tr><td>壺內壓力</td><td>約 1.5 bar 等級</td><td>物理模型與量測的常見值；對比義式 9 bar</td></tr>
+      </tbody>
+    </table>
+    <p>這套起手式刻意保守：先求不苦、不噴濺，再談濃度調整。摩卡壺的變因比手沖少得多——沒有注水手法、沒有分段——火候與結束時機就是你的全部技術。把這兩件事練好，摩卡壺其實是最容易複製好味道的器材之一。</p>
+
+    <h2>1933 年的設計：Bialetti 如何讓家裡也能煮濃咖啡</h2>
+    <p>摩卡壺由義大利工程師 Alfonso Bialetti 在 1933 年推出，鋁鑄的八角壺身、那個翹鬍子小人標誌，後來成為義大利家庭的國民器具。它的結構簡單到近乎原始：下壺裝水，中層金屬粉槽，上壺收集咖啡；加熱後下壺產生蒸氣壓力，把熱水經粉槽往上推，咖啡從上壺的管柱流出。就三個部件，沒有幫浦、沒有電子零件，這也是它能用二十年的原因。</p>
+    <p>必須先說清楚：摩卡壺煮的不是義式濃縮（espresso）。物理學者 King（2008）在《American Journal of Physics》分析爐上咖啡壺的物理時指出，這類器具靠的是水蒸氣分壓推動水流，壓力等級與義式機的幫浦壓力完全不同。摩卡壺的成品濃度介於滴濾與濃縮之間，表面不會有濃縮那層 crema——期待它煮出咖啡館的 espresso，是大多數失望的起點。把它當成獨立的沖煮法來愛，它會回報你。</p>
+
+    <h2>壓力與溫度：壺裡到底發生什麼事</h2>
+    <p>Gianino（2007）在《European Journal of Physics》對摩卡壺做了完整的實驗分析：下壺受熱後，壺內空氣與水蒸氣共同增壓，當壓力足以克服水柱與粉層阻力，水開始上升——啟動時的壺內壓力約為大氣壓再加約 0.5 bar，也就是總壓約 1.5 bar 等級。前段流出的咖啡溫度其實低於 100°C，萃取條件比多數人想像的溫和。</p>
+    <p>問題在尾段。下壺的水快流完時，壺內幾乎只剩蒸氣，溫度衝破 100°C 並持續上升，這批過熱的蒸氣與水衝進已經萃取得差不多的粉層，把最苦、最澀的化合物一併帶出來，最後從壺口噴出帶著焦味的稀薄液體——就是你聽到的咕嚕聲。所以摩卡壺的操作心法只有一句：<strong>讓萃取在水燒乾之前結束</strong>。中小火是為了拉長前段、延後尾段的到來；離火時機就是一切。</p>
+    <p>另一個常見問題是粉要不要壓。答案是不要：粉槽裝滿、刮平就好。壓粉會讓粉層阻力暴增，壓力推不動水時，蒸氣會從粉槽邊緣找縫隙竄流，萃取反而更不均勻，還會增加安全閥作動的機會。研磨太細是同樣的道理——摩卡壺的粉，粗細抓在細砂糖到海鹽之間。</p>
+
+    <h2>我的煮法：從熱水起步，成功率最高</h2>
+    <p>外婆用冷水起步煮了一輩子，我卻推薦你先試熱水起步，原因很物理：冷水起步代表粉層會在爐上被「燜」很久——下壺加熱的整段時間裡，蒸氣與熱氣持續烘著乾粉，等水真正上來，粉已經被預熱過度，風味先輸一截。先用熱水壺把下壺裝好（小心燙手，用毛巾扶壺身鎖緊），上爐後萃取更快開始、總加熱時間更短，苦味明顯減少。</p>
+    <p>完整流程是這樣：下壺裝熱水至安全閥下緣，粉槽裝滿刮平不壓，鎖緊上壺，中小火加熱，壺蓋打開觀察。咖啡液應該以平順、蜂蜜般的細流流出；流速太快像水龍頭，是火太大；斷斷續續噴濺，是粉太細或粉層不均。等流出顏色轉淡、開始出現大泡與咕嚕聲，立刻離火，把壺底放在濕布上降溫強制停止。倒出來先喝一口原味——好的摩卡壺咖啡應該是濃、甜、帶堅果與焦糖感，苦味收在尾韻而不是主調。</p>
+    <p>安全只提醒兩件事：安全閥不要被水位淹過（水只加到閥下緣），閥口也不要被水垢堵住，定期確認它暢通；橡膠墊圈老化變硬就更換，漏氣會讓壓力不足、萃取疲軟。器材的清潔與除垢原則，〈<a href="/articles/coffee-equipment-cleaning-bible">咖啡器具清潔完全指南</a>〉有系統的整理。</p>
+
+    <h2>摩卡壺適合什麼豆？</h2>
+    <p>摩卡壺的萃取濃度高、尾段溫度高，會放大烘焙的深色調性，所以我偏好中焙到中深焙的豆子：巴西、哥倫比亞的堅果巧克力調，或中焙的綜合配方，在摩卡壺裡表現最穩。淺焙的明亮花果酸在摩卡壺裡容易變得尖銳又帶苦尾，不是豆子不好，是器材個性不合。想加牛奶做成摩卡拿鐵，它的濃度也完全夠用——這是滴濾咖啡做不到的事。若你喜歡的是浸泡式的溫潤口感，可以對照〈<a href="/articles/french-press-immersion-guide">法壓壺與全浸泡沖煮</a>〉，兩種器材正好站在沖煮光譜的兩端。</p>
+
+    <div class="ad-slot"><!-- AdSense 廣告位 --></div>
+
+    <div class="faq-section">
+      <h2>常見問題</h2>
+      <details>
+        <summary>摩卡壺煮的是義式濃縮嗎？</summary>
+        <div class="faq-answer"><p>不是。摩卡壺靠蒸氣壓力推水，壺內約 1.5 bar 等級；義式機用幫浦打出 9 bar。兩者的濃度、口感與 crema 都不同，摩卡壺是獨立的沖煮法，濃度介於滴濾與濃縮之間。</p></div>
+      </details>
+      <details>
+        <summary>為什麼我的摩卡壺咖啡這麼苦？</summary>
+        <div class="faq-answer"><p>最常見的原因是尾段過熱：水快燒乾時蒸氣把溫度推過 100°C，沖出苦味物質。解法是中小火、聽到咕嚕聲立刻離火，並試著用熱水起步縮短總加熱時間。粉太細、壓粉也會加重苦味。</p></div>
+      </details>
+      <details>
+        <summary>摩卡壺的粉需要壓實嗎？</summary>
+        <div class="faq-answer"><p>不需要，而且不應該壓。裝滿粉槽、刮平即可。壓粉會讓阻力過大，蒸氣改從邊緣竄流造成萃取不均，壓力異常時還會讓安全閥作動。</p></div>
+      </details>
+      <details>
+        <summary>用熱水還是冷水起步比較好？</summary>
+        <div class="faq-answer"><p>我推薦熱水起步：冷水起步時，粉層在水上升前會被蒸氣長時間燜烘，風味先受損。熱水起步縮短總加熱時間，苦味較少；鎖壺時用毛巾扶住下壺避免燙傷即可。</p></div>
+      </details>
+      <details>
+        <summary>摩卡壺的粉水比是多少？</summary>
+        <div class="faq-answer"><p>以壺的設計裝滿為準，約落在 1:10：下壺水加到安全閥下緣，粉槽裝滿。以常見 3 杯份為例，約 15–18 克粉對 150–180 毫升水。想淡一點可以事後兌熱水，不要減少粉量硬煮。</p></div>
+      </details>
+    </div>
+
+    <div class="references">
+      <h3>參考資料</h3>
+      <ol>
+        <li>Gianino, C. (2007). Experimental analysis of the moka coffee pot. <em>European Journal of Physics</em>.（啟動壓力與溫度曲線量測）</li>
+        <li>King, W.D. (2008). The physics of a stove-top espresso machine. <em>American Journal of Physics</em>, 76(6).（爐上咖啡壺的蒸氣壓物理模型）</li>
+        <li>Bialetti Industrie. <em>La Storia — Alfonso Bialetti e la Moka Express (1933)</em>. bialetti.com（品牌歷史資料）</li>
+        <li>Illy, A. &amp; Viani, R. (eds.) (2005). <em>Espresso Coffee: The Science of Quality</em> (2nd ed.). Elsevier Academic Press.（壓力萃取對照）</li>
+      </ol>
+    </div>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇文章</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener">LINE</a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;">Facebook</a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=420');return false;">X</a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://www.threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank','width=600,height=420');return false;">Threads</a>
+      <button class="share-btn share-btn-copy" onclick="(function(b){navigator.clipboard.writeText(location.href).then(function(){b.textContent='已複製';setTimeout(function(){b.textContent='複製連結'},2000)})})(this)">複製連結</button>
+    </div>
+  </div>
+</article>
+
+  <div class="related-articles">
+    <h2 class="related-title">延伸閱讀</h2>
+    <p class="related-kicker">摩卡壺讀完之後，浸泡法、義式參數與器具保養正好補齊另一半。</p>
+    <div class="related-grid">
+      <a class="related-card" href="/articles/french-press-immersion-guide">
+        <span class="related-card-title">法壓壺與全浸泡沖煮</span>
+        <p>站在沖煮光譜另一端的浸泡法，與摩卡壺正好對照。</p>
+      </a>
+      <a class="related-card" href="/articles/espresso-parameters">
+        <span class="related-card-title">義式濃縮參數完全解析</span>
+        <p>想理解 9 bar 的世界，先從摩卡壺的 1.5 bar 開始對照。</p>
+      </a>
+      <a class="related-card" href="/articles/coffee-equipment-cleaning-bible">
+        <span class="related-card-title">咖啡器具清潔完全指南</span>
+        <p>墊圈、水垢與安全閥：摩卡壺的保養在這篇有完整交代。</p>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.article-category,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
+        rt=Math.ceil(words/350)+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

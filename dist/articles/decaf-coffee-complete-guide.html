@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>低因咖啡是怎麼做的？四種去因法與風味的代價 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="低因不是把咖啡因「拿掉就好」。瑞士水處理、超臨界 CO₂、溶劑法與甘蔗乙酸乙酯法，移除效率、法規上限與風味代價各不相同；再加上 McCusker 等人（2006）的實測：一杯低因其實還剩多少咖啡因？">
+<meta name="keywords" content="低因咖啡,去因法,瑞士水處理,咖啡因殘留,精品咖啡">
+<meta property="og:title" content="低因咖啡是怎麼做的？四種去因法與風味的代價">
+    <meta property="og:description" content="低因不是把咖啡因「拿掉就好」。瑞士水處理、超臨界 CO₂、溶劑法與甘蔗乙酸乙酯法，移除效率、法規上限與風味代價各不相同；再加上 McCusker 等人（2006）的實測：一杯低因其實還剩多少咖啡因？" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/decaf-coffee-complete-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+.nav-logo b{color:var(--gold,#c8922a)}
+
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/decaf-coffee-complete-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/decaf-coffee-complete-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="低因咖啡是怎麼做的？四種去因法與風味的代價 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="低因不是把咖啡因「拿掉就好」。瑞士水處理、超臨界 CO₂、溶劑法與甘蔗乙酸乙酯法，移除效率、法規上限與風味代價各不相同；再加上 McCusker 等人（2006）的實測：一杯低因其實還剩多少咖啡因？">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/decaf-coffee-complete-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "低因咖啡是怎麼做的？四種去因法與風味的代價", "description": "低因不是把咖啡因「拿掉就好」。瑞士水處理、超臨界 CO₂、溶劑法與甘蔗乙酸乙酯法，移除效率、法規上限與風味代價各不相同；再加上 McCusker 等人（2006）的實測：一杯低因其實還剩多少咖啡因？", "url": "https://bnotescoffee.com/articles/decaf-coffee-complete-guide", "datePublished": "2026-12-01T11:00:00+08:00", "dateModified": "2026-12-01T11:30:00+08:00", "inLanguage": "zh-TW", "author": {"@type": "Organization", "name": "BNotes 焙學·原豆誌", "url": "https://bnotescoffee.com"}, "publisher": {"@type": "Organization", "name": "BNotes 焙學·原豆誌", "url": "https://bnotescoffee.com", "logo": {"@type": "ImageObject", "url": "https://bnotescoffee.com/favicon.svg"}}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://bnotescoffee.com/articles/decaf-coffee-complete-guide"}, "keywords": "精品咖啡,咖啡知識,台灣咖啡", "image": {"@type": "ImageObject", "url": "https://bnotescoffee.com/images/ai/decaf-coffee-complete-guide-hero.webp", "width": 1408, "height": 768}}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "低因咖啡完全沒有咖啡因嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沒有完全去除。McCusker 等人（2006）實測市售低因飲品每 16 盎司約含 0–13.9mg 咖啡因，USDA 數據則顯示 240ml 低因沖煮約 2–7mg。對多數人無感，但極度敏感者仍要注意累積量。咖啡因的完整背景見〈咖啡因完整科學〉。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "溶劑法去因安全嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "依現行法規與實測，答案是肯定的。美國 FDA（21 CFR 173.255）規定二氯甲烷殘留上限 10 ppm，成品實際值通常遠低於此，且其沸點約 40°C，遠低於烘焙溫度。真正要在意的不是安全，而是風味保留略遜於水處理與 CO₂ 法。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "瑞士水處理和一般水洗去因一樣嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一樣。瑞士水處理使用先以咖啡風味物質飽和的綠咖啡萃取液，靠滲透壓只把咖啡因推出豆子，再以活性碳濾除，廠方標準為 99.9% 去除。一般「水處理」標示不一定是這套專利製程，購買時認明 Swiss Water 商標最保險。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "低因咖啡為什麼通常比較貴？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "去因是一道額外的加工：處理設備、時間與運輸（多數產地沒有處理廠，生豆要送到少數專業廠）都疊加成本，瑞士水與 CO₂ 法尤其如此。再加上低因生豆老化較快、通路週轉成本高，價格反映的是製程，不是行銷。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "懷孕或哺乳可以喝低因嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "EFSA（2015）評估每日咖啡因攝取在 200mg 以內對胎兒無安全疑慮，低因的殘量（每杯約 2–7mg）遠低於此。但個人狀況差異大，孕期飲食請以產科醫師的建議為準，本站內容不取代醫療意見。"
+      }
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "豆種與生豆",
+      "item": "https://bnotescoffee.com/category/beans"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "低因咖啡是怎麼做的？四種去因法與風味的代價",
+      "item": "https://bnotescoffee.com/articles/decaf-coffee-complete-guide"
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-01T11:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-01T11:30:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="豆種與生豆" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="11 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="咖啡知識" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Key Takeaway 卡片 */
+.key-takeaway, .takeaway-box, [class*="key-take"] {
+  background: linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));
+  border: 1px solid oklch(88% .05 45);
+  border-left: 4px solid var(--gold,#c8922a);
+  border-radius: .75rem; padding: 1.2em 1.4em;
+  margin: 1.8em 0;
+}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+.module-conclusion {
+  margin: 2rem 0;
+  padding: 1.35rem 1.45rem;
+  border: 1px solid oklch(88% .035 48);
+  border-left: 4px solid var(--gold,#c8922a);
+  border-radius: .75rem;
+  background: linear-gradient(135deg,oklch(98% .018 48),oklch(96% .025 58));
+}
+.article-module-title {
+  display: block;
+  margin-bottom: .7rem;
+  color: var(--coffee-dark,#1a0a00);
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.02rem;
+  line-height: 1.55;
+}
+.module-conclusion p {
+  margin-bottom: .75rem;
+  line-height: 1.85;
+}
+.module-conclusion ul {
+  margin: .75rem 0 0 1.25rem;
+}
+.module-conclusion li {
+  margin-bottom: .35rem;
+  line-height: 1.7;
+}
+.faq-section {
+  margin: 2.4rem 0 2rem;
+  border-top: 1px solid oklch(90% .01 30);
+}
+.faq-section h2 {
+  border-bottom: none;
+  margin-bottom: 1rem;
+}
+.faq-item {
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.faq-question {
+  cursor: pointer;
+  padding: 1rem 0;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.faq-answer {
+  display: none;
+  padding: 0 0 1rem;
+  color: oklch(31% .025 30);
+}
+.faq-item[open] .faq-answer {
+  display: block;
+}
+.references {
+  margin: 2.4rem 0 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid oklch(90% .01 30);
+  font-size: .82rem;
+  color: oklch(38% .02 30);
+}
+.references h3 {
+  font-size: 1.05rem;
+  margin-top: 0;
+}
+.references li {
+  line-height: 1.75;
+}
+.share-section {
+  margin: 2.4rem 0 0;
+  padding: 1.25rem 0 0;
+  border-top: 1px solid oklch(90% .01 30);
+}
+.share-label {
+  display: block;
+  margin-bottom: .8rem;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.share-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.share-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: .55rem .85rem;
+  border: 1px solid oklch(86% .015 30);
+  border-radius: 999px;
+  background: white;
+  color: var(--coffee-warm,#5c2d00);
+  font-size: .85rem;
+  font-weight: 700;
+}
+.share-btn-copy {
+  cursor: pointer;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+}
+.related-articles h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.2rem;
+  margin-bottom: .35rem;
+  color: var(--coffee-dark,#1a0a00);
+}
+.related-kicker {
+  margin-bottom: 1rem;
+  color: oklch(45% .02 30);
+  font-size: .9rem;
+}
+.related-card-title {
+  display: block;
+  margin-bottom: .35rem;
+  font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+}
+.related-card p {
+  color: oklch(42% .02 30);
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/decaf-coffee-complete-guide-hero.webp" alt="低因咖啡是怎麼做的？四種去因法與風味的代價" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">豆種與生豆</div>
+    <h1 class="article-h1">低因咖啡是怎麼做的？四種去因法與風味的代價</h1>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 11 分鐘閱讀</span>
+    <span>📝 約 3,450 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/beans">豆種與生豆</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">低因咖啡是怎麼做的？四種去因法與風味的代價</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body">
+<p class="lead">晚上九點，我把手沖壺放回架上，改拿櫃子裡那包低因豆。不是我不愛咖啡因——下午那杯耶加雪菲的餘韻我還記得——只是這個時間，我想要咖啡的味道，不要咖啡因的後座力。問題是：低因豆到底是怎麼做的？咖啡因被拿走的同時，還有什麼一起被帶走了？這篇把四種主流去因法攤開來比，包括每一種的移除效率、法規上限，以及最誠實的一題——低因到底還剩多少咖啡因。</p>
+
+    <div class="module-conclusion module-guide">
+      <strong class="article-module-title">先講結論：去因法決定了低因豆的風味上限</strong>
+      <p>所有去因處理都在生豆階段完成，原理都是「讓咖啡因離開豆子，但盡量留下其他東西」。瑞士水處理與超臨界 CO₂ 法對風味的保留較好、成本較高；溶劑法最普遍；甘蔗乙酸乙酯法常見於產地直處理。無論哪一種，低因豆裡都還留有少量咖啡因——這是法規與化學的現實，不是瑕疵。</p>
+      <ul>
+        <li><strong>看製程</strong>：豆袋標示的去因法，是判斷低因豆品質的第一個線索</li>
+        <li><strong>看殘留</strong>：歐盟多國對烘焙低因豆的上限是無水咖啡因 0.1% 以下；實測一杯仍約有 2–15mg</li>
+        <li><strong>看期待</strong>：低因的風味天花板略低於同級一般豆，但好的低因豆遠勝普通的一般豆</li>
+      </ul>
+    </div>
+
+    <h2>快速答案：四種去因法對照</h2>
+    <table>
+      <thead>
+        <tr><th>去因法</th><th>原理</th><th>特色</th><th>風味保留</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>瑞士水處理（Swiss Water）</td><td>以咖啡風味飽和的水浸泡，靠滲透壓只帶走咖啡因，再以活性碳過濾</td><td>無化學溶劑；廠方標準為 99.9% 去除</td><td>佳</td></tr>
+        <tr><td>超臨界 CO₂ 法</td><td>高壓下超臨界狀態的二氧化碳選擇性溶出咖啡因</td><td>選擇性高、設備昂貴</td><td>佳</td></tr>
+        <tr><td>溶劑法（直接／間接）</td><td>以二氯甲烷或乙酸乙酯溶出咖啡因</td><td>最普遍、成本最低；受 FDA 殘留規範</td><td>中</td></tr>
+        <tr><td>甘蔗乙酸乙酯法</td><td>以甘蔗發酵製成的乙酸乙酯在產地處理</td><td>常見於哥倫比亞等產地，常帶甜感敘述</td><td>中</td></tr>
+      </tbody>
+    </table>
+    <p>四種方法的共同點常被忽略：全部都在「生豆」階段進行，而且處理前都要先用水蒸氣把豆子打開毛孔。咖啡因的水溶性是整件事的起點——也是為什麼純水做不到完美去因：水會同時帶走糖分與香氣前驅物，每一種方法都是在解決這個兩難。</p>
+
+    <h2>瑞士水處理：用咖啡本身的味道保護咖啡</h2>
+    <p>瑞士水處理（Swiss Water Process）的巧思在於：先用一批豆子泡出「綠咖啡萃取液」，讓水裡飽和了咖啡的可溶性風味物質、唯獨不含咖啡因；接著把要處理的生豆泡進這批液體，因為風味物質已經飽和，滲透壓只會把豆裡的咖啡因往外推；最後讓液體反覆通過活性碳濾芯，專門吸附咖啡因，再循環使用。廠方公布的標準是去除 99.9% 的咖啡因（Swiss Water 公司標準）。</p>
+    <p>它的代價是成本與規模：處理量、活性碳與反覆循環的時間都貴，豆價通常高於溶劑法低因。但對風味的保留，我自己的經驗是四種方法裡最穩定的——乾淨度與甜感都在，少了那種低因豆常見的「紙板感」。如果你只想記住一個低因選豆原則：看到 Swiss Water 標示，先列入考慮。</p>
+
+    <h2>超臨界 CO₂ 法：選擇性最高的物理萃取</h2>
+    <p>二氧化碳在高壓與特定溫度下進入「超臨界流體」狀態，兼具氣體的滲透力與液體的溶解力，而且對咖啡因的選擇性特別高——它能優先溶出咖啡因，對糖分與香氣物質的干擾相對小。生豆先蒸軟，再在高壓槽中與超臨界 CO₂ 循環接觸，帶著咖啡因的 CO₂ 移到另一槽釋壓，咖啡因析出、CO₂ 回收再用。</p>
+    <p>這套設備的建置成本是四種方法中最高的，所以多見於大規模處理廠。風味保留與瑞士水處理同屬第一梯隊，杯中常保有一定的酸質與香氣。選豆時若看到 CO₂ Process 或 Sparkling Water（碳酸水法是其近親）標示，可以給它和瑞士水同級的期待。</p>
+
+    <h2>溶劑法：最普遍，也最需要把法規講清楚</h2>
+    <p>溶劑法分兩種：直接法讓蒸軟的生豆直接接觸溶劑（常見二氯甲烷或乙酸乙酯）反覆沖洗，溶出咖啡因後再蒸除殘留；間接法先用熱水把咖啡因與風味物質一起泡出，再在豆外用溶劑從水裡抓走咖啡因，最後把水送回豆子。溶劑法是全球最普遍的去因方式，因為效率高、成本低。</p>
+    <p>安全疑慮要用數字回答。美國 FDA 的規範（21 CFR 173.255）明定：二氯甲烷用於去因時，成品殘留不得超過 10 ppm（百萬分之十），而實際成品通常遠低於此；二氯甲烷的沸點約 40°C，遠低於烘焙溫度。法規面之外，歐洲多國對「低因」標示另有殘留咖啡因的門檻：烘焙低因豆的無水咖啡因含量須在乾物重 0.1% 以下；歐盟《1999/4/EC 指令》則是針對咖啡萃取物（即溶類）訂 0.3% 上限——兩個數字管的是不同產品，引用時別混為一談。我的態度是：溶劑法在法規與實測上站得住腳，風味保留略遜於水處理與 CO₂ 法，這才是它真正的代價。</p>
+
+    <h2>低因還剩多少咖啡因？用實測數字回答</h2>
+    <p>「低因」不等於「零咖啡因」。McCusker 等人（2006）在《Journal of Analytical Toxicology》的實測很有名：他們測了 10 家店的低因飲品，每 16 盎司（約 473ml）含 0–13.9mg 咖啡因；其中同一家 Starbucks 的低因義式濃縮每份 3.0–15.8mg、低因沖煮咖啡每 16 盎司 12.0–13.4mg。一般沖煮咖啡因含量的完整背景，可以對照〈<a href="/articles/caffeine-complete-science">咖啡因完整科學</a>〉裡 USDA 的數據：同容量一般沖煮咖啡約 95mg，低因約 2–7mg（240ml）。</p>
+    <p>把數字放在一起看：低因大約移除了九成五以上的咖啡因，殘量對多數人沒有生理意義，但對咖啡因極度敏感、或醫囑要求嚴格避免的人，一天多杯低因的殘量仍會累積。晚上喝低因求個安心是合理的，只是別把它當成零。咖啡因在體內的代謝時間，〈<a href="/articles/caffeine-complete-science">咖啡因完整科學</a>〉有半衰期的完整說明。</p>
+
+    <h2>風味的代價：低因為什麼常被說「少了點什麼」</h2>
+    <p>去因處理無可避免會動到豆子的化學組成：浸泡與蒸氣讓部分糖分、酸類與香氣前驅物提前流失或改變，處理過的生豆在烘焙時上色更快、反應窗口更窄，烘焙師的容錯空間變小。結果就是低因豆常出現的平板感：酸質變弱、甜感單薄、尾韻短。這是製程的物理現實，不是烘焙師偷懶。</p>
+    <p>但我不想讓你對低因絕望。選對製程（瑞士水、CO₂ 優先）、選新鮮烘焙、買回來儘快喝完——低因生豆的風味老化比一般豆快——一杯好的低因完全可以有清楚的果香與焦糖甜感。我自己的做法是：晚間那杯用瑞士水處理的衣索比亞或哥倫比亞，粉水比比平常拉高一點點，補回濃度感。低因不是將就，是另一種認真。</p>
+
+    <div class="ad-slot"><!-- AdSense 廣告位 --></div>
+
+    <div class="faq-section">
+      <h2>常見問題</h2>
+      <details>
+        <summary>低因咖啡完全沒有咖啡因嗎？</summary>
+        <div class="faq-answer"><p>沒有完全去除。McCusker 等人（2006）實測市售低因飲品每 16 盎司約含 0–13.9mg 咖啡因，USDA 數據則顯示 240ml 低因沖煮約 2–7mg。對多數人無感，但極度敏感者仍要注意累積量。咖啡因的完整背景見〈<a href="/articles/caffeine-complete-science">咖啡因完整科學</a>〉。</p></div>
+      </details>
+      <details>
+        <summary>溶劑法去因安全嗎？</summary>
+        <div class="faq-answer"><p>依現行法規與實測，答案是肯定的。美國 FDA（21 CFR 173.255）規定二氯甲烷殘留上限 10 ppm，成品實際值通常遠低於此，且其沸點約 40°C，遠低於烘焙溫度。真正要在意的不是安全，而是風味保留略遜於水處理與 CO₂ 法。</p></div>
+      </details>
+      <details>
+        <summary>瑞士水處理和一般水洗去因一樣嗎？</summary>
+        <div class="faq-answer"><p>不一樣。瑞士水處理使用先以咖啡風味物質飽和的綠咖啡萃取液，靠滲透壓只把咖啡因推出豆子，再以活性碳濾除，廠方標準為 99.9% 去除。一般「水處理」標示不一定是這套專利製程，購買時認明 Swiss Water 商標最保險。</p></div>
+      </details>
+      <details>
+        <summary>低因咖啡為什麼通常比較貴？</summary>
+        <div class="faq-answer"><p>去因是一道額外的加工：處理設備、時間與運輸（多數產地沒有處理廠，生豆要送到少數專業廠）都疊加成本，瑞士水與 CO₂ 法尤其如此。再加上低因生豆老化較快、通路週轉成本高，價格反映的是製程，不是行銷。</p></div>
+      </details>
+      <details>
+        <summary>懷孕或哺乳可以喝低因嗎？</summary>
+        <div class="faq-answer"><p>EFSA（2015）評估每日咖啡因攝取在 200mg 以內對胎兒無安全疑慮，低因的殘量（每杯約 2–7mg）遠低於此。但個人狀況差異大，孕期飲食請以產科醫師的建議為準，本站內容不取代醫療意見。</p></div>
+      </details>
+    </div>
+
+    <div class="references">
+      <h3>參考資料</h3>
+      <ol>
+        <li>McCusker, R.R. et al. (2006). Caffeine content of decaffeinated coffee. <em>Journal of Analytical Toxicology</em>, 30(8), 611–613.（PMID: 17132260）</li>
+        <li>U.S. FDA. 21 CFR 173.255 — Methylene chloride（二氯甲烷去因殘留上限 10 ppm）. eCFR.</li>
+        <li>European Parliament and Council. Directive 1999/4/EC（咖啡萃取物低因標準）；歐洲多國對烘焙低因豆之無水咖啡因 0.1% 上限規定。</li>
+        <li>Swiss Water Decaffeinated Coffee Inc. <em>Our Process</em>（99.9% caffeine-free 廠方標準）. swisswater.com</li>
+        <li>EFSA Panel on Dietetic Products, Nutrition and Allergies (2015). Scientific Opinion on the safety of caffeine. <em>EFSA Journal</em>, 13(5), 4102.</li>
+      </ol>
+    </div>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇文章</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener">LINE</a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;">Facebook</a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=420');return false;">X</a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://www.threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank','width=600,height=420');return false;">Threads</a>
+      <button class="share-btn share-btn-copy" onclick="(function(b){navigator.clipboard.writeText(location.href).then(function(){b.textContent='已複製';setTimeout(function(){b.textContent='複製連結'},2000)})})(this)">複製連結</button>
+    </div>
+  </div>
+</article>
+
+  <div class="related-articles">
+    <h2 class="related-title">延伸閱讀</h2>
+    <p class="related-kicker">低因之外，咖啡因的代謝、豆子的保存與晨間儀式，一起讀完更完整。</p>
+    <div class="related-grid">
+      <a class="related-card" href="/articles/caffeine-complete-science">
+        <span class="related-card-title">咖啡因完整科學</span>
+        <p>先懂咖啡因在身體裡的旅程，再回來看低因的殘量意義。</p>
+      </a>
+      <a class="related-card" href="/articles/coffee-bean-storage-guide">
+        <span class="related-card-title">咖啡豆保存完全指南</span>
+        <p>低因豆老化更快，保存方法決定它還剩多少風味。</p>
+      </a>
+      <a class="related-card" href="/articles/morning-coffee-ritual-science">
+        <span class="related-card-title">建立屬於你的晨間咖啡儀式</span>
+        <p>把低因放進對的時間點，儀式感與睡眠可以兼得。</p>
+      </a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.article-category,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
+        rt=Math.ceil(words/350)+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

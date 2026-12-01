@@ -39,12 +39,16 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 - AeroPress: https://bnotescoffee.com/articles/aeropress-complete-guide
 - Cold brew 101: https://bnotescoffee.com/articles/cold-brew-complete-101
 - Cold brew vs ice drip vs iced americano: https://bnotescoffee.com/articles/cold-brew-vs-ice-drip-vs-iced-americano
+- Extraction yield and TDS (brewing control chart): https://bnotescoffee.com/articles/coffee-tds-extraction-guide
+- Moka pot: https://bnotescoffee.com/articles/moka-pot-complete-guide
+- French press immersion brewing: https://bnotescoffee.com/articles/french-press-immersion-guide
 
 ### Sensory and Coffee Science
 
 - SCA tasting vocabulary: https://bnotescoffee.com/articles/sca-tasting-vocabulary-guide
 - Coffee acidity: https://bnotescoffee.com/articles/coffee-acidity-complete-science
 - Caffeine science: https://bnotescoffee.com/articles/caffeine-complete-science
+- Decaf coffee (decaffeination methods): https://bnotescoffee.com/articles/decaf-coffee-complete-guide
 - Roast level: https://bnotescoffee.com/articles/roast-level-guide
 - Espresso ratio: https://bnotescoffee.com/articles/espresso-ratio-science
 - Milk steaming: https://bnotescoffee.com/articles/milk-steaming-science
@@ -60,6 +64,7 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 - Taiwan coffee terroir: https://bnotescoffee.com/articles/single-origin-terroir-science
 - Single-origin terroir: https://bnotescoffee.com/articles/single-origin-terroir-science
 - Processing methods: https://bnotescoffee.com/articles/processing-methods
+- Coffee varieties (Typica, Bourbon, Gesha, SL28, Caturra): https://bnotescoffee.com/articles/coffee-varieties-complete-guide
 - Alishan terroir: https://bnotescoffee.com/articles/alishan-terroir
 - Kenya AA: https://bnotescoffee.com/articles/kenya-aa-flavor-profile-deep
 - Ethiopia natural process: https://bnotescoffee.com/articles/ethiopia-natural-process-deep-dive
