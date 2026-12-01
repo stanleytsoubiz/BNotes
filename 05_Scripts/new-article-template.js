@@ -153,7 +153,7 @@ hero_prompt: ${prompt}
       <!-- ══ HERO IMAGE ══════════════════════════════════════ -->
       <div class="article-hero">
         <img src="${heroImg}"
-             data-fallback="/images/ai/alishan-new-crop-w02-hero.jpg"
+             data-fallback="/images/ai/alishan-new-crop-w02-hero.webp"
              alt="${title}"
              loading="eager"
              width="1200" height="630"

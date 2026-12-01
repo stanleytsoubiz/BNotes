@@ -171,7 +171,7 @@ if (idx.includes(`/articles/${slug}.html`)) {
 } else {
   // 5b. 建立新卡片 HTML
   const loading = 'eager';   // 最新文章用 eager
-  const card = `<article class="card"><a href="/articles/${slug}.html" aria-label="${title}"><div class="card-img-wrap"><img class="card-img" src="${heroImg}" data-fallback="/images/ai/alishan-new-crop-w02-hero.jpg" alt="${title}" loading="${loading}"><span class="card-cat">${cat}</span></div></a><div class="card-body"><div class="card-meta"><span>${date}</span></div><h3 class="card-title"><a href="/articles/${slug}.html">${title}</a></h3><p class="card-desc">${desc}</p></div></article>`;
+  const card = `<article class="card"><a href="/articles/${slug}.html" aria-label="${title}"><div class="card-img-wrap"><img class="card-img" src="${heroImg}" data-fallback="/images/ai/alishan-new-crop-w02-hero.webp" alt="${title}" loading="${loading}"><span class="card-cat">${cat}</span></div></a><div class="card-body"><div class="card-meta"><span>${date}</span></div><h3 class="card-title"><a href="/articles/${slug}.html">${title}</a></h3><p class="card-desc">${desc}</p></div></article>`;
 
   // 5c. 找 latest-grid 內「最後一張精選柱石之後、第一張一般卡之前」的位置插入
   //     精選柱石定義：含 <span class="card-badge">精選</span> 的卡片（董事長 2026-05-02 確認永久置頂）
