@@ -11,7 +11,7 @@
     <ttl>1440</ttl>
     <atom:link href="https://bnotescoffee.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
-      <url>https://bnotescoffee.com/images/og-default.jpg</url>
+      <url>https://bnotescoffee.com/images/ai/pour-over-guide-hero.webp</url>
       <title>BNotes 焙學·原豆誌</title>
       <link>https://bnotescoffee.com</link>
     </image>
@@ -22,7 +22,7 @@
     <guid isPermaLink="true">https://bnotescoffee.com/articles/caffeine-complete-science.html</guid>
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <description>一杯咖啡有多少咖啡因？EFSA 每日 400mg 安全線怎麼來？半衰期約 5 小時代表什麼？用 USDA、EFSA 與 Drake 等人（2013）的實測數據，把咖啡因一次算清楚。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/caffeine-complete-science-hero.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://bnotescoffee.com/images/ai/morning-coffee-ritual-science-hero.webp" type="image/webp" length="0"/>
   </item>
 
   <item>
@@ -40,7 +40,7 @@
     <guid isPermaLink="true">https://bnotescoffee.com/articles/yunlin-gukeng-coffee-farmer-story.html</guid>
     <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
     <description>古坑，這個台灣最早種植咖啡的鄉鎮，已有超過百年的咖啡種植歷史。這篇深度報導帶你走進一個古坑咖啡農家庭的一天，了解他們如何在氣候變遷與市場競爭中堅守這片土地。。深度探索精品咖啡知識，從科學原理到實踐技巧，完整呈現咖啡世界。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/yunlin-gukeng-coffee-farmer-story-hero.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://bnotescoffee.com/images/ai/taiwan-coffee-farmer-summer-story-hero.webp" type="image/webp" length="0"/>
   </item>
 
   <item>
@@ -166,7 +166,7 @@
     <guid isPermaLink="true">https://bnotescoffee.com/articles/canephora-flavor-wheel-guide.html</guid>
     <pubDate>Thu, 07 May 2026 00:00:00 GMT</pubDate>
     <description>你以為 Robusta 是劣質豆？其實是品評標準限制了它的定義。巴西科學家歷時多年建立史上首張 Canephora 風味輪，103 個描述詞讓它重新站上精品舞台。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/canephora-flavor-wheel-guide-hero.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://bnotescoffee.com/images/ai/sca-tasting-vocabulary-guide-hero.webp" type="image/webp" length="0"/>
   </item>
 
   <item>
@@ -175,7 +175,7 @@
     <guid isPermaLink="true">https://bnotescoffee.com/articles/bala-2026-world-latte-art-champion-taiwan.html</guid>
     <pubDate>Wed, 06 May 2026 00:00:00 GMT</pubDate>
     <description>2026 世界拉花冠軍 Bala 林紹興的拉花技巧解析：浣熊、長頸鹿、紅熊貓三件作品的牛奶控制、注流速度與圖案邏輯，台灣咖啡師如何在 WLAC 以 531 分奪世界第一。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/bala-2026-world-latte-art-champion-taiwan-hero.jpg" type="image/jpeg" length="0"/>
+    <enclosure url="https://bnotescoffee.com/images/ai/wlac-2026-champion-technique-hero.webp" type="image/webp" length="0"/>
   </item>
 
   <item>
