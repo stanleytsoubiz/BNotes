@@ -103,6 +103,58 @@ function imageDimensions(file) {
     }
   }
 
+  // WebP: RIFF container; walk chunks for the VP8X / VP8L / VP8 dimension fields.
+  if (
+    buffer.toString('ascii', 0, 4) === 'RIFF' &&
+    buffer.toString('ascii', 8, 12) === 'WEBP'
+  ) {
+    let offset = 12;
+    while (offset + 8 <= buffer.length) {
+      const chunkId = buffer.toString('ascii', offset, offset + 4);
+      const chunkSize = buffer.readUInt32LE(offset + 4);
+      const dataStart = offset + 8;
+
+      // VP8X (extended): canvas width/height stored as 24-bit LE (value - 1).
+      if (chunkId === 'VP8X') {
+        if (dataStart + 10 > buffer.length) return null;
+        return {
+          width: buffer.readUIntLE(dataStart + 4, 3) + 1,
+          height: buffer.readUIntLE(dataStart + 7, 3) + 1,
+          type: 'webp'
+        };
+      }
+
+      // VP8L (lossless): 0x2f signature, then width/height as 14-bit (value - 1).
+      if (chunkId === 'VP8L') {
+        if (dataStart + 5 > buffer.length) return null;
+        if (buffer[dataStart] !== 0x2f) return null;
+        const bits = buffer.readUInt32LE(dataStart + 1);
+        return {
+          width: (bits & 0x3fff) + 1,
+          height: ((bits >> 14) & 0x3fff) + 1,
+          type: 'webp'
+        };
+      }
+
+      // VP8 (lossy): 3-byte frame tag, 0x9d012a start code, then 14-bit width/height.
+      if (chunkId === 'VP8 ') {
+        if (dataStart + 10 > buffer.length) return null;
+        if (
+          buffer[dataStart + 3] !== 0x9d ||
+          buffer[dataStart + 4] !== 0x01 ||
+          buffer[dataStart + 5] !== 0x2a
+        ) return null;
+        return {
+          width: buffer.readUInt16LE(dataStart + 6) & 0x3fff,
+          height: buffer.readUInt16LE(dataStart + 8) & 0x3fff,
+          type: 'webp'
+        };
+      }
+
+      offset += 8 + chunkSize + (chunkSize & 1);
+    }
+  }
+
   return null;
 }
 
