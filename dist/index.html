@@ -74,8 +74,8 @@ img{max-width:100%;display:block;height:auto}
 /* ── NAV ── */
 .nav{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);padding:.75rem 1.25rem;}
-.nav-inner{max-width:960px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
-.nav-logo{font-family:var(--serif);font-size:1.15rem;font-weight:900;color:var(--dark);letter-spacing:.02em}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;flex-wrap:nowrap}
+.nav-logo{font-family:var(--serif);font-size:1.15rem;font-weight:900;color:var(--dark);letter-spacing:.02em;white-space:nowrap;flex-shrink:0}
 .nav-logo b{color:var(--gold)}
 .nav-sub{font-family:var(--sans);font-size:.65rem;color:var(--muted-fg);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
 .nav-cta{background:var(--dark);color:#fff;padding:.45rem 1.1rem;border-radius:2rem;font-size:.8rem;font-weight:600;transition:background .2s}
@@ -163,10 +163,10 @@ img{max-width:100%;display:block;height:auto}
 
 
 /* ── NAV LINKS & BURGER ── */
-.nav-links{display:flex;align-items:center;gap:1.25rem}
-.nav-links a{font-size:.8rem;font-weight:600;color:var(--muted-fg);transition:color .2s}
+.nav-links{display:flex;align-items:center;gap:1rem;flex-wrap:nowrap}
+.nav-links a{font-size:.8rem;font-weight:600;color:var(--muted-fg);transition:color .2s;white-space:nowrap}
 .nav-links a:hover{color:var(--gold)}
-.nav-actions{display:flex;align-items:center;gap:.75rem}
+.nav-actions{display:flex;align-items:center;gap:.75rem;flex-shrink:0}
 .nav-search-btn{background:none;border:none;cursor:pointer;font-size:1rem;color:var(--muted-fg);padding:.2rem .4rem;border-radius:.4rem;transition:color .2s}
 .nav-search-btn:hover{color:var(--gold)}
 .nav-burger{display:none;background:none;border:none;cursor:pointer;font-size:1.2rem;color:var(--dark);padding:.2rem .4rem}
@@ -412,7 +412,6 @@ img { aspect-ratio: attr(width) / attr(height); }
 const st=document.getElementById('st');
 window.addEventListener('scroll',()=>st.classList.toggle('show',scrollY>300),{passive:true});
 </script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true}}}' crossorigin="anonymous"></script>
 
 <script>
 // ─ Newsletter AJAX ─
