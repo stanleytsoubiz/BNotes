@@ -75,6 +75,20 @@
 /articles/milk-alternatives-science-2026  /articles/plant-milk-barista-complete-guide  301
 /articles/milk-alternatives-science-2026.html  /articles/plant-milk-barista-complete-guide  301
 
+# 404 remediation 2026-12-01 (GSC cross-check batch)
+/articles/coffee-processing-methods       /articles/processing-methods        301
+/articles/coffee-processing-methods.html  /articles/processing-methods        301
+/collab                                   /sponsorship.html                   301
+/collab.html                              /sponsorship.html                   301
+/newsletter                               /                                   301
+/newsletter.html                          /                                   301
+/category/barista-skills                  /category/brew-methods              301
+/category/barista-skills.html             /category/brew-methods              301
+/category/tasting-sensory                 /category/sensory                   301
+/category/tasting-sensory.html            /category/sensory                   301
+/processing-science                       /articles/processing-methods        301
+/pairing-guide                            /articles/coffee-dessert-pairing-science  301
+
 /articles/*  /index.html  200
 # /category/* now served as real static HTML files in dist/category/ — DO NOT add SPA fallback here
 /tag/*       /index.html  200
