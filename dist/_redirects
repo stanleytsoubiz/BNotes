@@ -24,6 +24,27 @@
 # Frontend SPA fallback - rewrite ONLY front-end routes to index.html
 # This preserves /admin and /api for Functions processing
 
+# Retired May-2026 seasonal/annual articles with a standing successor (2026-12-01 index-health fix)
+/articles/precision-temperature-brewing-science       /articles/pour-over-water-temperature-guide        301
+/articles/precision-temperature-brewing-science.html  /articles/pour-over-water-temperature-guide        301
+/articles/autumn-brewing-temperature-guide            /articles/pour-over-water-temperature-guide        301
+/articles/autumn-brewing-temperature-guide.html       /articles/pour-over-water-temperature-guide        301
+
+# Retired May-2026 seasonal/annual articles with no successor: serve a proper 404
+# (overrides the /articles/* SPA fallback below, which returned the homepage as a soft 404)
+/articles/2026-coffee-keywords-annual-review            /404.html  404
+/articles/2026-coffee-keywords-annual-review.html       /404.html  404
+/articles/bnotes-2026-annual-coffee-report              /404.html  404
+/articles/bnotes-2026-annual-coffee-report.html         /404.html  404
+/articles/christmas-coffee-gift-guide-2026              /404.html  404
+/articles/christmas-coffee-gift-guide-2026.html         /404.html  404
+/articles/international-coffee-day-10-stories           /404.html  404
+/articles/international-coffee-day-10-stories.html      /404.html  404
+/articles/new-years-eve-coffee-survival-guide           /404.html  404
+/articles/new-years-eve-coffee-survival-guide.html      /404.html  404
+/articles/winter-brewing-w04                            /404.html  404
+/articles/winter-brewing-w04.html                       /404.html  404
+
 # Retired duplicate/future articles
 /articles/taipei-specialty-cafes          /articles/taipei-coffee-map-2026        301
 /articles/taipei-specialty-cafes.html     /articles/taipei-coffee-map-2026.html   301
