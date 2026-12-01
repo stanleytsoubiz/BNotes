@@ -16,6 +16,26 @@ export async function onRequestGet(context) {
         }))
       : await context.next();
 
+    // Legacy-slug aliases: _redirects declares 301s for retired/merged
+    // article slugs, but ASSETS.fetch follows redirects internally, so an
+    // old slug would otherwise return the canonical page as 200 under the
+    // old URL and the declared 301 would never reach the client. If the
+    // asset layer resolved this request to a path that is neither the
+    // requested URL nor the backing .html file, an alias redirect was
+    // followed: surface a real permanent redirect to the canonical path.
+    // (The asset layer also normalises the .html file to its extensionless
+    // serving path; that alone must not trigger a redirect when the client
+    // already asked for the extensionless URL. Retired slugs with no
+    // successor resolve to a 404, handled below, not a redirect, so their
+    // proper-404 behaviour is unaffected.)
+    if (response.status !== 404 && response.url) {
+      const finalPath = new URL(response.url).pathname;
+      const requestedPath = new URL(request.url).pathname;
+      if (finalPath !== assetUrl.pathname && finalPath !== requestedPath) {
+        return Response.redirect(response.url, 301);
+      }
+    }
+
     if (response.status === 404) {
       response = await context.next();
     }
