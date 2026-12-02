@@ -83,7 +83,7 @@ const rawCat = fm.cat || fm.category || (() => {
 const desc  = fm.desc || fm.description || metaContent(content, 'og:description') || metaContent(content, 'description') || '';
 const heroImg = `/images/ai/${slug}-hero.jpg`;
 const PUBLISHED_ROBOTS = 'index, follow, max-snippet:-1, max-image-preview:large';
-const GA4_ID = 'G-2WXMBSHDSB';
+const GA4_ID = 'G-LKX568GDNW';
 const CAT_LABELS = {
   'beans': '咖啡豆知識',
   'brew-methods': '手沖技法',

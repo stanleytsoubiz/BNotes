@@ -138,11 +138,11 @@ https://www.amazon.co.jp/dp/B09XXXXX?tag=bnotes-20&utm_source=bnotes&utm_medium=
 
 | 文章 | affiliate_click 事件 | GA4 存在 | Measurement ID |
 |------|---------------------|---------|----------------|
-| grinder-6models-comparison-2026.html | 已實裝 | 是 | G-2WXMBSHDSB |
-| espresso-parameters.html | 已實裝 | 是 | G-2WXMBSHDSB |
-| pour-over-guide.html | 未確認（需部署 affiliate block 後驗證） | 是 | G-2WXMBSHDSB |
-| grinder-guide-2026.html | 已實裝 | 是 | G-2WXMBSHDSB |
-| light-roast-beginners-guide.html | 未確認（需部署後驗證） | 是 | G-2WXMBSHDSB |
+| grinder-6models-comparison-2026.html | 已實裝 | 是 | G-LKX568GDNW |
+| espresso-parameters.html | 已實裝 | 是 | G-LKX568GDNW |
+| pour-over-guide.html | 未確認（需部署 affiliate block 後驗證） | 是 | G-LKX568GDNW |
+| grinder-guide-2026.html | 已實裝 | 是 | G-LKX568GDNW |
+| light-roast-beginners-guide.html | 未確認（需部署後驗證） | 是 | G-LKX568GDNW |
 
 注意：`affiliate_click` 事件監聽器掛在 `.affiliate-note a` 點擊觸發，affiliate block 插入後需測試確認事件正常送出。
 
