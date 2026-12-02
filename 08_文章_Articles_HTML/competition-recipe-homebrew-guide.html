@@ -167,7 +167,7 @@ footer a{color:var(--coffee-light)}
   <meta property="article:section" content="沖煮技法" />
   <meta property="article:tag" content="精品咖啡" />
   <meta name="twitter:label1" content="閱讀時間" />
-  <meta name="twitter:data1" content="9 分鐘閱讀" />
+  <meta name="twitter:data1" content="8 分鐘閱讀" />
   <meta name="twitter:label2" content="分類" />
   <meta name="twitter:data2" content="賽事觀察" />
 <style id="bnotes-v3">
@@ -425,8 +425,8 @@ footer a{color:var(--coffee-light)}
 
 <div class="article-meta-bar">
   <div class="article-meta-inner">
-    <span> 9 分鐘閱讀</span>
-    <span>約 3,075 字</span>
+    <span> 8 分鐘閱讀</span>
+    <span>約 3,150 字</span>
     <span>️ BNotes 編輯部</span>
   </div>
 </div>
@@ -443,7 +443,7 @@ footer a{color:var(--coffee-light)}
 <p>看完冠軍配方後最容易產生的衝動，是想立刻在家複製；但真正值得學的，是冠軍如何控制變因。</p>
 <div class="article-header">
     <h2>把 WBC 賽事冠軍配方帶回家：你真的能重現嗎？一次誠實的實驗報告</h2>
-    <div class="article-meta"><span>BNotes 編輯部</span><span>閱讀約13分鐘</span></div>
+    <div class="article-meta"><span>BNotes 編輯部</span><span>閱讀約 8 分鐘</span></div>
   </div>
 
   <div class="lead">
@@ -635,8 +635,8 @@ footer a{color:var(--coffee-light)}
       /* 從頁面文字估算 */
       var bodyEl=document.querySelector('.article-body,.article-content,article');
       if(bodyEl){
-        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
-        rt=Math.ceil(words/350)+' 分鐘閱讀';
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
       }
     }
 

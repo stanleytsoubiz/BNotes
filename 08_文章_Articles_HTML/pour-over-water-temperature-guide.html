@@ -210,7 +210,7 @@ footer a{color:var(--coffee-light)}
 <div class="article-meta-bar">
   <div class="article-meta-inner">
     <span>📅 <time datetime="2026-05-04">2026-05-04</time></span>
-    <span>⏱ 9 分鐘閱讀</span>
+    <span>⏱ 7 分鐘閱讀</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -350,7 +350,7 @@ footer a{color:var(--coffee-light)}
     var dateStr=ogDate?ogDate.content.slice(0,10):'';
     var bodyEl=document.querySelector('.article-body');
     var rt='';
-    if(bodyEl){var words=(bodyEl.textContent||'').length;rt=Math.ceil(words/600)+' 分鐘閱讀';}
+    if(bodyEl){var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';}
     var ogImg=document.querySelector('meta[property="og:image"]');
     var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';

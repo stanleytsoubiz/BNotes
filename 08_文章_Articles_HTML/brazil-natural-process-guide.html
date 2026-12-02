@@ -33,7 +33,7 @@ gm_approved_at: 2026-05-17T16:53:00+08:00
 <meta property="article:section" content="產地與風土" />
 <meta property="article:tag" content="巴西咖啡,日曬處理,Natural Process" />
 <meta name="twitter:label1" content="閱讀時間" />
-<meta name="twitter:data1" content="12 分鐘閱讀" />
+<meta name="twitter:data1" content="11 分鐘閱讀" />
 <meta name="twitter:label2" content="分類" />
 <meta name="twitter:data2" content="產地風土" />
 <link rel="canonical" href="https://bnotescoffee.com/articles/brazil-natural-process-guide">
@@ -241,7 +241,7 @@ footer a{color:var(--coffee-light)}
 <div class="article-meta-bar">
   <div class="article-meta-inner">
     <span>📅 <time datetime="2026-05-03">2026-05-03</time></span>
-    <span>⏱ 12 分鐘閱讀</span>
+    <span>⏱ 11 分鐘閱讀</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -422,8 +422,8 @@ footer a{color:var(--coffee-light)}
     var rt='';
     var bodyEl=document.querySelector('.article-body,.article-content,article');
     if(bodyEl){
-      var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
-      rt=Math.ceil(words/350)+' 分鐘閱讀';
+      var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+      rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
     }
     var ogImg=document.querySelector('meta[property="og:image"]');
     var heroSrc=ogImg?ogImg.getAttribute('content'):'';

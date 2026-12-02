@@ -389,7 +389,7 @@ footer a{color:var(--coffee-light)}
 <div class="article-meta-bar">
   <div class="article-meta-inner">
     <span>⏱ 12 分鐘閱讀</span>
-    <span>📝 約 4,044 字</span>
+    <span>📝 約 4,610 字</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -424,7 +424,7 @@ footer a{color:var(--coffee-light)}
 
 <div class="article-header">
     <h2>哥倫比亞 Mitaca 次產季完全指南：南美高地的「第二春」你知道嗎？</h2>
-    <div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約12分鐘</span></div>
+    <div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 12 分鐘</span></div>
   </div>
 
   <div class="lead">
@@ -633,8 +633,8 @@ footer a{color:var(--coffee-light)}
       /* 從頁面文字估算 */
       var bodyEl=document.querySelector('.article-body,.article-content,article');
       if(bodyEl){
-        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
-        rt=Math.ceil(words/350)+' 分鐘閱讀';
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
       }
     }
 
