@@ -82,7 +82,7 @@ footer a{color:var(--coffee-light)}
 .bnotes-title{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900;line-height:1.35;color:var(--coffee-dark,#1a0a00);margin-bottom:20px}
 .bnotes-meta{display:flex;justify-content:center;gap:20px;font-size:.82rem;color:var(--muted-fg,#7a6050);flex-wrap:wrap;margin-bottom:24px}
 .bnotes-divider{width:48px;height:3px;background:var(--gold,#c8922a);border-radius:9999px;margin:0 auto 32px}
-.bnotes-cover{width:100%;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
 .article-module-title{display:block;margin-bottom:.55em;color:var(--coffee-dark,#1a0a00);font-weight:700}
 .module-conclusion,.module-quick{border-radius:.75rem;padding:1.2em 1.4em;margin:1.8em 0;color:var(--fg,oklch(20% .02 30))}
 .module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
@@ -361,14 +361,14 @@ footer a{color:var(--coffee-light)}
     headerHtml+='<span>✍️ BNotes 編輯部</span>';
     if(rt)headerHtml+='<span>⏱ '+rt+'</span>';
     headerHtml+='</div><div class="bnotes-divider"></div></header>';
-    if(heroSrc)headerHtml+='<img class="bnotes-cover" src="'+heroSrc+'" alt="'+title+'" loading="eager" decoding="async">';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
     var oldEls=document.querySelectorAll('.article-hero,.article-meta-bar');
     oldEls.forEach(function(el){el.style.display='none';});
     titleEl.style.display='none';
     var nav=document.querySelector('nav,.nav');
     var ref=nav?nav.nextSibling:document.body.firstChild;
     var tmp=document.createElement('div');tmp.innerHTML=headerHtml;
-    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
   })();
   (function buildTOC(){
     if(window.innerWidth<1300)return;

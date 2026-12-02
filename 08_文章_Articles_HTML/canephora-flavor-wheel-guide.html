@@ -148,6 +148,7 @@ footer a{color:var(--coffee-light)}
 
 /* 2. 統一 HEADER 區塊 */
 .bnotes-header {max-width:740px;margin:0 auto;padding:48px 24px 0;text-align:center}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
 .bnotes-eyebrow {
   display:inline-flex;align-items:center;gap:8px;
   font-size:.78rem;font-weight:600;letter-spacing:.08em;
@@ -448,6 +449,7 @@ footer a{color:var(--coffee-light)}
     if(catEl)eyebrow=catEl.textContent.trim();
     var dateStr='2026-05-07';
     var rt='10 分鐘閱讀';
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow)headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
     headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
@@ -456,6 +458,7 @@ footer a{color:var(--coffee-light)}
     headerHtml+='<span>✍️ BNotes 編輯部</span>';
     headerHtml+='<span>⏱ '+rt+'</span>';
     headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
     var oldHeroes=document.querySelectorAll('.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header');
     oldHeroes.forEach(function(el){el.style.display='none';});
     titleEl.style.display='none';
@@ -464,7 +467,7 @@ footer a{color:var(--coffee-light)}
     var ref=nav?nav.nextSibling:document.body.firstChild;
     var tmp=document.createElement('div');
     tmp.innerHTML=headerHtml;
-    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
   })();
 
   /* ── 3. TOC 目錄 ── */
