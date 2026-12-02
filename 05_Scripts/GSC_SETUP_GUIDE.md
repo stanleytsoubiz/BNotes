@@ -7,7 +7,7 @@
 
 | 項目 | 狀態 |
 |------|------|
-| GA4 安裝 | ✅ 全站統一使用 `G-2WXMBSHDSB` |
+| GA4 安裝 | ✅ 全站統一使用 `G-LKX568GDNW` |
 | robots.txt | ✅ 正常，已指向 sitemap |
 | sitemap.xml | ✅ `https://bnotescoffee.com/sitemap.xml` |
 | IndexNow (Bing) | ✅ 已設置 key：`4c5bbd8accc0d62f986790f5eb4818e5` |
@@ -17,7 +17,7 @@
 
 ## 方法一：Google Analytics 驗證（最推薦）⭐
 
-**前提：** GA4 屬性 `G-2WXMBSHDSB` 必須在同一個 Google 帳號下
+**前提：** GA4 屬性 `G-LKX568GDNW` 必須在同一個 Google 帳號下
 
 **步驟：**
 1. 前往 [Google Search Console](https://search.google.com/search-console)

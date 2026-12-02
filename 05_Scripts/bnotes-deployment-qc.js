@@ -21,7 +21,7 @@ function localDateString(date = new Date()) {
 }
 
 const TODAY = process.env.BNOTES_QC_TODAY || localDateString();
-const GA4_ID = 'G-2WXMBSHDSB';
+const GA4_ID = 'G-LKX568GDNW';
 const BASE = 'https://bnotescoffee.com';
 
 function read(file) {
