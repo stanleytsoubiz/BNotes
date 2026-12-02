@@ -135,7 +135,7 @@ function ensurePublishEnhancements(html) {
   }
 
   if (!out.includes(GA4_ID)) {
-    const ga4 = `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_ID}"></script>
+    const ga4 = `<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=${GA4_ID}';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
 <script>
 window.dataLayer=window.dataLayer||[];
 function gtag(){dataLayer.push(arguments);}

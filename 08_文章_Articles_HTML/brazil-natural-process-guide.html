@@ -129,7 +129,7 @@ footer a{color:var(--coffee-light)}
 #bnotes-progress{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));z-index:100;transition:width .1s linear}
 
 /* 7. cover 圖 */
-.bnotes-cover{width:100%;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
 
 /* 10. references */
 .references{background:var(--muted,#f5f2ee);border-radius:.75rem;padding:1.2em 1.5em;margin:2em 0;font-size:.85rem;line-height:1.8;color:oklch(40% .02 30)}
@@ -435,7 +435,7 @@ footer a{color:var(--coffee-light)}
     headerHtml+='<span>✍️ BNotes 編輯部</span>';
     if(rt) headerHtml+='<span>⏱ '+rt+'</span>';
     headerHtml+='</div><div class="bnotes-divider"></div></header>';
-    if(heroSrc) headerHtml+='<img class="bnotes-cover" src="'+heroSrc+'" alt="'+title+'" loading="eager" decoding="async">';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
     var oldHeroes=document.querySelectorAll('.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header');
     oldHeroes.forEach(function(el){el.style.display='none';});
     titleEl.style.display='none';
@@ -443,7 +443,7 @@ footer a{color:var(--coffee-light)}
     var ref=nav?nav.nextSibling:document.body.firstChild;
     var tmp=document.createElement('div');
     tmp.innerHTML=headerHtml;
-    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
   })();
 
   /* ── 3. TOC 側欄目錄 ── */

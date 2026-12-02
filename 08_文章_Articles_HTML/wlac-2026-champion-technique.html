@@ -197,6 +197,7 @@ footer a{color:var(--coffee-light)}
   padding: 48px 24px 0;
   text-align: center;
 }
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
 .bnotes-eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   font-size: .78rem; font-weight: 600; letter-spacing: .08em;
@@ -585,6 +586,7 @@ footer a{color:var(--coffee-light)}
     }
 
     /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
     headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
@@ -593,6 +595,7 @@ footer a{color:var(--coffee-light)}
     headerHtml+='<span>️ BNotes 編輯部</span>';
     if(rt)      headerHtml+='<span> '+rt+'</span>';
     headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
 
     /* 隱藏舊 hero / title 區塊 */
     var oldHeroes=document.querySelectorAll(
@@ -607,7 +610,7 @@ footer a{color:var(--coffee-light)}
     var ref=nav?nav.nextSibling:document.body.firstChild;
     var tmp=document.createElement('div');
     tmp.innerHTML=headerHtml;
-    document.body.insertBefore(tmp.firstElementChild,ref&&ref.parentNode===document.body?ref:null);
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
   })();
 
   /*  3. TOC 目錄  */
