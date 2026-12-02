@@ -16,7 +16,7 @@ gm_approved_at: 2026-05-13T11:30:00+08:00
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Arabica vs. Robusta：你每天喝的咖啡，你真的選對豆種了嗎？ | BNotes 焙學·原豆誌</title>
-<meta name="description" content="Arabica 不是純血——它的基因有一半來自 Robusta。從基因組成、咖啡因含量到義式 espresso 的真實角色，4,750 字深度解析兩大豆種，含 SCA / WCR 學術來源。">
+<meta name="description" content="Arabica 不是純血——它的基因有一半來自 Robusta。從基因組成、咖啡因含量到義式 espresso 的真實角色，8,040 字深度解析兩大豆種，含 SCA / WCR 學術來源。">
 <meta name="keywords" content="精品咖啡,咖啡知識,華語咖啡文化">
 <meta property="og:title" content="Arabica vs. Robusta 完整攻略｜BNotes">
 <meta property="og:description" content="Arabica 不是純血——它的基因有一半來自 Robusta。深度解析兩大豆種的科學、風味、市場真相。">
@@ -130,7 +130,7 @@ footer a{color:var(--coffee-light)}
   "@context": "https://schema.org",
   "@type": "Article",
   "headline": "Arabica vs. Robusta 完整攻略：你每天喝的咖啡，你真的選對豆種了嗎？",
-  "description": "Arabica 不是純血——它的基因有一半來自 Robusta。從基因組成、咖啡因含量、風味化學到義式 espresso 的真實角色，4,750 字深度解析兩大豆種，含 SCA / WCR / ICO 學術來源 10 篇。",
+  "description": "Arabica 不是純血——它的基因有一半來自 Robusta。從基因組成、咖啡因含量、風味化學到義式 espresso 的真實角色，8,040 字深度解析兩大豆種，含 SCA / WCR / ICO 學術來源 10 篇。",
   "image": "https://bnotescoffee.com/images/ai/arabica-vs-robusta-complete-guide-hero.webp",
   "datePublished": "2026-01-27",
   "dateModified": "2026-05-13",
@@ -227,7 +227,7 @@ footer a{color:var(--coffee-light)}
 <meta property="article:section" content="豆種與生豆" />
   <meta property="article:tag" content="精品咖啡" />
   <meta name="twitter:label1" content="閱讀時間" />
-  <meta name="twitter:data1" content="13 分鐘閱讀" />
+  <meta name="twitter:data1" content="20 分鐘閱讀" />
   <meta name="twitter:label2" content="分類" />
 <meta name="twitter:data2" content="咖啡豆知識" />
 <style id="bnotes-v3">
@@ -541,8 +541,8 @@ footer a{color:var(--coffee-light)}
 
 <div class="article-meta-bar">
   <div class="article-meta-inner">
-    <span>⏱ 13 分鐘閱讀</span>
-    <span>📝 約 4,410 字</span>
+    <span>⏱ 20 分鐘閱讀</span>
+    <span>📝 約 8,040 字</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -799,8 +799,8 @@ footer a{color:var(--coffee-light)}
       /* 從頁面文字估算 */
       var bodyEl=document.querySelector('.article-body,.article-content,article');
       if(bodyEl){
-        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
-        rt=Math.ceil(words/350)+' 分鐘閱讀';
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
       }
     }
 

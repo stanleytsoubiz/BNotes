@@ -430,7 +430,7 @@ footer a{color:var(--coffee-light)}
 <div class="article-meta-bar">
   <div class="article-meta-inner">
     <span>⏱ {{READING_TIME}} 分鐘閱讀</span>
-    <span>📝 約 2,900 字</span>
+    <span>📝 約 {{WORD_COUNT}} 字</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -668,8 +668,8 @@ footer a{color:var(--coffee-light)}
     if(!rt){
       var bodyEl=document.querySelector('.article-body,.article-content,article');
       if(bodyEl){
-        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
-        rt=Math.ceil(words/350)+' 分鐘閱讀';
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
       }
     }
     var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
@@ -805,7 +805,8 @@ footer a{color:var(--coffee-light)}
   ├─ {{OG_DESC}}         OG 描述（吸引人的一句話）
   ├─ {{KEYWORDS}}        關鍵字（逗號分隔）
   ├─ {{KEYWORDS_SHORT}}  主要關鍵字（article:tag 用）
-  └─ {{READING_TIME}}    閱讀分鐘數（純數字）
+  ├─ {{READING_TIME}}    閱讀分鐘數（純數字）＝內文字數 ÷ 400 四捨五入、最低 1（統一口徑，2026-12-01 定版，勿手估）
+  └─ {{WORD_COUNT}}      標示字數（千分位逗號）＝內文純文字字數（去標籤、非空白字元）四捨五入到十位（統一口徑，2026-12-01 定版，勿手估）
 
   內文必填：
   ├─ {{SCENE_OPENING}}         場景式開頭（✅ 第一人稱畫面 ❌ 禁止數據/「根據」開頭）

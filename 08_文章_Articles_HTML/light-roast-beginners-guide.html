@@ -167,7 +167,7 @@ footer a{color:var(--coffee-light)}
   <meta property="article:section" content="烘焙科學" />
   <meta property="article:tag" content="淺焙咖啡" />
   <meta name="twitter:label1" content="閱讀時間" />
-  <meta name="twitter:data1" content="13 分鐘閱讀" />
+  <meta name="twitter:data1" content="11 分鐘閱讀" />
   <meta name="twitter:label2" content="分類" />
   <meta name="twitter:data2" content="咖啡科學" />
 <style id="bnotes-v3">
@@ -419,8 +419,8 @@ footer a{color:var(--coffee-light)}
 
 <div class="article-meta-bar">
   <div class="article-meta-inner">
-    <span>⏱ 13 分鐘閱讀</span>
-    <span>📝 約 4,530 字</span>
+    <span>⏱ 11 分鐘閱讀</span>
+    <span>📝 約 4,250 字</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -448,7 +448,7 @@ footer a{color:var(--coffee-light)}
 
 <div class="article-header">
     <h2>淺焙咖啡入門：酸味、甜感與沖煮調整一次看懂</h2>
-    <div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約13分鐘</span></div>
+    <div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 11 分鐘</span></div>
   </div>
 
   <div class="lead">
@@ -650,8 +650,8 @@ footer a{color:var(--coffee-light)}
       /* 從頁面文字估算 */
       var bodyEl=document.querySelector('.article-body,.article-content,article');
       if(bodyEl){
-        var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;
-        rt=Math.ceil(words/350)+' 分鐘閱讀';
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
       }
     }
 

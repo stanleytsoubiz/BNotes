@@ -104,7 +104,7 @@ footer a{color:var(--coffee-light)}
   <meta property="article:section" content="產地與風土" />
   <meta property="article:tag" content="精品咖啡" />
   <meta name="twitter:label1" content="閱讀時間" />
-  <meta name="twitter:data1" content="6 分鐘閱讀" />
+  <meta name="twitter:data1" content="9 分鐘閱讀" />
   <meta name="twitter:label2" content="分類" />
   <meta name="twitter:data2" content="咖啡知識" />
 <style id="bnotes-v3">
@@ -188,8 +188,8 @@ footer a{color:var(--coffee-light)}
 
 <div class="article-meta-bar">
   <div class="article-meta-inner">
-    <span>⏱ 6 分鐘閱讀</span>
-    <span>📝 約 2,000 字</span>
+    <span>⏱ 9 分鐘閱讀</span>
+    <span>📝 約 3,510 字</span>
     <span>✍️ BNotes 編輯部</span>
   </div>
 </div>
@@ -296,7 +296,7 @@ footer a{color:var(--coffee-light)}
     var title=titleEl.textContent.trim();
     var eyebrow='';var catEl=document.querySelector('.article-cat,.article-category,.typo-hero-eyebrow,.article-tag-badge');if(catEl)eyebrow=catEl.textContent.trim();
     var dateStr='';var ogDate=document.querySelector('meta[property="article:published_time"]');if(ogDate)dateStr=ogDate.content.slice(0,10);
-    var rt='';var bodyEl=document.querySelector('.article-body,.article-content,article');if(bodyEl){var words=(bodyEl.textContent||'').replace(/\s+/g,' ').trim().length;rt=Math.ceil(words/350)+' 分鐘閱讀';}
+    var rt='';var bodyEl=document.querySelector('.article-body,.article-content,article');if(bodyEl){var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';}
     var h='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow)h+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
     h+='<h1 class="bnotes-title">'+title+'</h1><div class="bnotes-meta">';
