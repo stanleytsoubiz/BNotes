@@ -1,0 +1,742 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="檸檬酸、蘋果酸、酒石酸，舌頭真的分得出差別嗎？這篇用白話拆解：純酸味強度其實很接近，差別在質地與走向；在水裡練得出分辨，回到咖啡裡卻連專家都指認不了單一酸種。附三杯對照水與三角測試在家版，一步一步練。">
+<meta name="keywords" content="酸質分辨,檸檬酸,蘋果酸,酒石酸,酸味訓練,三角測試,咖啡酸質,感官訓練,杯測練習,酸味知覺">
+<meta property="og:title" content="酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎">
+    <meta property="og:description" content="檸檬酸、蘋果酸、酒石酸，舌頭真的分得出差別嗎？這篇用白話拆解：純酸味強度其實很接近，差別在質地與走向；在水裡練得出分辨，回到咖啡裡卻連專家都指認不了單一酸種。附三杯對照水與三角測試在家版，一步一步練。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional"></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/acid-tasting-training-citric-malic-tartaric">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/acid-tasting-training-citric-malic-tartaric">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="檸檬酸、蘋果酸、酒石酸，舌頭真的分得出差別嗎？這篇用白話拆解：純酸味強度其實很接近，差別在質地與走向；在水裡練得出分辨，回到咖啡裡卻連專家都指認不了單一酸種。附三杯對照水與三角測試在家版，一步一步練。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎","description":"檸檬酸、蘋果酸、酒石酸，舌頭真的分得出差別嗎？這篇用白話拆解：純酸味強度其實很接近，差別在質地與走向；在水裡練得出分辨，回到咖啡裡卻連專家都指認不了單一酸種。附三杯對照水與三角測試在家版，一步一步練。","url":"https://bnotescoffee.com/articles/acid-tasting-training-citric-malic-tartaric.html","datePublished":"2026-12-03T00:00:00+08:00","dateModified":"2026-12-03T16:13:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/acid-tasting-training-citric-malic-tartaric.html"},"keywords":"酸質分辨,檸檬酸,蘋果酸,酒石酸,酸味訓練,三角測試,咖啡酸質,感官訓練,杯測練習,酸味知覺","citation":["Hartwig, P., & McDaniel, M. R. (1995). Flavor Characteristics of Lactic, Malic, Citric, and Acetic Acids at Various pH Levels. Journal of Food Science. DOI: 10.1111/j.1365-2621.1995.tb05678.x","Sowalsky, R. A., & Noble, A. C. (1998). Comparison of the Effects of Concentration, pH and Anion Species on Astringency and Sourness of Organic Acids. Chemical Senses, 23(3), 343–349. DOI: 10.1093/chemse/23.3.343","da Conceicao Neta, E. R., Johanningsmeier, S. D., Drake, M. A., & McFeeters, R. F. (2007). A Chemical Basis for Sour Taste Perception of Acid Solutions and Fresh-Pack Dill Pickles. Journal of Food Science, 72(6), S352–S359. DOI: 10.1111/j.1750-3841.2007.00400.x","Rune, C. J. B., Giacalone, D., Steen, I., Duelund, L., Münchow, M., & Clausen, M. P. (2024). Acids in brewed coffee: Chemical composition and sensory threshold. Science Talks, 10, 100348. DOI: 10.1016/j.sctalk.2024.100348","Yeager, S. E., Batali, M. E., Guinard, J.-X., & Ristenpart, W. D. (2023). Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition. Critical Reviews in Food Science and Nutrition. DOI: 10.1080/10408398.2021.1957767","Penniston, K. L., Nakada, S. Y., Holmes, R. P., & Assimos, D. G. (2008). Quantitative Assessment of Citric Acid in Lemon Juice, Lime Juice, and Commercially-Available Fruit Juice Products. Journal of Endourology, 22(3), 567–570. DOI: 10.1089/end.2007.0304","Effects of Genetic Background and Altitude on Sugars, Malic Acid and Ascorbic Acid in Fruits of Wild and Cultivated Apples (Malus sp.). Foods, 10(12), 2950 (2021). DOI: 10.3390/foods10122950","Ribéreau-Gayon, P., Glories, Y., Maujean, A., & Dubourdieu, D. Handbook of Enology, Volume 2 (Wiley), Chapter 1: Organic Acids.","World Coffee Research. Sensory Lexicon, 2nd edition (2017).","ISO 4120:2021. Sensory analysis — Methodology — Triangle test."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "感官與品飲",
+      "item": "https://bnotescoffee.com/category/sensory"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎",
+      "item": "https://bnotescoffee.com/articles/acid-tasting-training-citric-malic-tartaric.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "檸檬酸、蘋果酸、酒石酸，哪一種最酸？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "只比酸味強度，差距比想像中小。研究顯示在相同莫耳濃度下，不同有機酸帶來的酸味強度大致相等，強弱主要由濃度與 pH 決定。它們真正的差別在質地與走向：檸檬酸明亮俐落、蘋果酸清脆持久、酒石酸較容易伴隨乾緊的收斂感——分辨要找的是性格，不是名次。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "咖啡裡真的能喝出是哪一種酸嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可靠地指認，目前證據說不行。Rune 等人的測試中，只有檸檬酸在咖啡裡的濃度高於其察覺門檻；被額外添加單一酸種的咖啡，連咖啡專家也無法可靠指認。所以「這杯是蘋果酸型」應理解為描述語言（像青蘋果的酸感），不是化學鑑定結果。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在家練習的酸水要調多濃？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "本文不給固定配方數字，因為那不是任何標準規定的「訓練濃度」。正確做法是自行校準：從極少量開始加，調到「明顯是酸的、但不刺激」，並讓三杯的主觀酸度大致相當。研究中品評者用過 0.2% 等重的酸水做自由描述，那是實驗室條件，不必照搬成家庭標準。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "三角測試做幾回合才算數？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一回合猜對的機率本來就有三分之一，單回合沒有意義。在家版建議累積 9 到 12 回合再判讀：成績接近三分之一就是還沒分出來；能穩定達到三分之二以上，才表示你真的抓到了兩種酸的差異。這正是 ISO 4120 三角測試用來訓練與監測品評者的邏輯。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼風味描述裡常聽到酒石酸，但咖啡詞彙典裡好像沒有？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為「酒石酸型」的說法主要借自葡萄酒世界——酒石酸是葡萄與葡萄酒的代表酸。WCR《感官詞彙典》正式列入的酸類屬性包含檸檬酸與蘋果酸，並沒有酒石酸。用它形容咖啡的葡萄感、酒感沒有問題，但要記得那是借來的描述語言，不是咖啡感官詞彙的正式條目。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-03T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-03T16:13:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="感官與品飲" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="17 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="感官與品飲工具" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero.webp" srcset="https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero-480.webp 480w, https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero-960.webp 960w, https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero.webp 1408w" sizes="100vw" alt="品飲桌上三杯透明對照酸水並排，旁邊小碟分別放著檸檬片、青蘋果片與葡萄，杯子貼著空白編號標籤，光線明亮乾淨，無品牌文字無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">感官與品飲工具</div>
+    <div class="article-h1"    role="heading" aria-level="1">酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 17 分鐘閱讀</span>
+    <span>📝 約 6,640 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/sensory">感官與品飲</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 17 分鐘</span></div></div>
+<p>咖啡圈的人很愛這樣形容一杯咖啡：「這支是檸檬酸型的明亮」「那支偏蘋果酸，像青蘋果」。聽起來很專業，但你有沒有想過：檸檬酸、蘋果酸、酒石酸放在舌頭上，真的喝得出差別嗎？還是大家只是在借水果的名字說話？</p>
+<p>先把分工講清楚：咖啡裡有哪些酸、pH 是多少、烘焙如何改變酸的組成，那是化學面的問題，我們在<a href="/articles/coffee-acidity-complete-science">咖啡酸質的完整科學</a>裡已經完整談過。這一篇不重複化學，只談感官面：三種酸在嘴裡的性格有什麼不同、你的舌頭分不分得出來、以及在家怎麼一步一步把這個分辨力練起來。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：分得出「不一樣」，但別急著替咖啡指認是哪種酸</strong><p>在清水裡，三種酸除了酸，還各自帶著不同的質地與聯想，經過練習確實可以分辨；但回到咖啡裡，酸的濃度低、又混在一起，連受測的咖啡專家都無法可靠指認單一酸種。所以這篇教你的分辨，是為了把「酸」說得更準、喝得更明白，不是為了背出化學答案。</p><ul><li>清水練習有效：酸的性格差異（明亮、清脆、偏乾）先在水裡學最清楚</li><li>純酸度其實很接近：只比「有多酸」，三種酸的差距比想像中小</li><li>咖啡裡是指標語言：說「像檸檬酸」是溝通用的描述，不是化學鑑定</li></ul></div>
+
+<h2>三種酸，三種性格：先認識你要找的東西</h2>
+<p>把三種酸想成三種你早就認識的水果酸，就容易多了。它們在自然界各有一個最具代表性的家：</p>
+<table><thead><tr><th>酸</th><th>天然代表</th><th>常被形容的性格（描述語言）</th><th>在嘴裡的線索</th></tr></thead><tbody><tr><td>檸檬酸</td><td>檸檬、萊姆等柑橘</td><td>明亮、直接、柑橘感</td><td>酸來得快又清楚，唾液被大量喚起，收尾俐落</td></tr><tr><td>蘋果酸</td><td>蘋果（尤其青蘋果）</td><td>清脆、青綠、像咬青蘋果</td><td>酸感較持久、帶一點青澀的邊緣感</td></tr><tr><td>酒石酸</td><td>葡萄（葡萄酒的代表酸）、羅望子</td><td>偏硬、葡萄感、酒感</td><td>酸之外容易伴隨乾、緊的收斂感</td></tr></tbody></table>
+<p>這些「性格」不是編出來的形容詞遊戲。檸檬汁確實是檸檬酸的富來源：Penniston 等人以離子層析實測，新鮮檸檬汁每公升約含 48 克檸檬酸，是受測果汁中最高的一群。蘋果那邊，蘋果成分研究指出，成熟蘋果裡約九成的有機酸是蘋果酸——你咬青蘋果時那個清脆的酸，主角就是它。酒石酸則幾乎是葡萄的專利：葡萄酒化學的經典教科書《Handbook of Enology》直說酒石酸在自然界並不普遍、幾乎專屬於葡萄，德文甚至直接叫它「葡萄酒酸」；羅望子的酸味也主要來自酒石酸。</p>
+<p>咖啡圈借用這些名字，是有制度依據的。世界咖啡研究（WCR）的《感官詞彙典》（Sensory Lexicon，第二版）把「檸檬酸」和「蘋果酸」正式列為咖啡的酸類屬性，各自配好參考標準，讓全世界的人說同一個詞時指同一種感覺。不過要留意：詞彙典的酸類清單裡並沒有酒石酸——「酒石酸型」這個說法更多是從葡萄酒世界借來的描述語言。知道這條界線，你就不會把借來的詞講得比證據還肯定。</p>
+
+<h2>只比「酸不酸」，三種酸其實很接近</h2>
+<p>這裡要先破一個迷思：三種酸的差別，主要不在「誰比較酸」。</p>
+<p>Neta 等人研究酸味的化學基礎，結論很乾脆：在相同的莫耳濃度下，帶著質子的有機酸分子，帶來的酸味強度大致相等——酸味的強弱主要由氫離子和未解離酸分子的數量決定，而不是由「是哪一種酸」決定。Sowalsky 與 Noble 比較檸檬酸、蘋果酸、酒石酸與乳酸時也發現，酸味強度同時受濃度、pH 和酸的種類影響，但單就酸的種類來看，彼此的酸味差距有限；倒是那種嘴巴發乾、發緊的收斂感，主要跟著 pH 走，而不是跟著酸的種類走。</p>
+<p>那差別在哪？在酸以外的部分。Hartwig 與 McDaniel 讓品評者用自由描述的方式，評比等重（0.2%）的檸檬酸、蘋果酸、乳酸與醋酸水溶液，發現在三個 pH 條件下，不同的酸確實呈現出不同的風味性格，而且同一種酸的性格還會隨 pH 改變。換句話說，你要學的不是「哪個比較酸」，而是酸的「質地與走向」：來得快還是慢、收尾乾不乾、讓你聯想到哪種水果。這也是為什麼訓練要用一樣的濃度去比——先把「有多酸」這個變因固定住，你才看得見性格。</p>
+
+<h2>回到咖啡裡：一個必須知道的誠實修正</h2>
+<p>在水裡分得出，不代表在咖啡裡也指認得出。這一段是整篇最重要、也最少人願意講的。</p>
+<p>Rune 等人（2023–2024）量測了法式濾壓沖煮的精品咖啡裡各種酸的濃度，並做了兩組感官測試。結果是：受測酸種裡，只有檸檬酸的察覺門檻（低於 0.16 克／公升）低於它在咖啡裡的實際濃度（0.23–0.60 克／公升），也就是只有檸檬酸單獨存在時，有機會被喝出來；蘋果酸等其他酸的門檻則高於它們在杯中的濃度，單獨一味很難被察覺。更直接的是第二組測試：研究者請咖啡專家品飲被額外添加了單一酸種的咖啡，沒有任何一種酸被專家可靠地指認出來。</p>
+<p>這不是要澆你冷水，而是幫你把訓練目標放對位置：在咖啡裡說「這杯像檸檬酸」，正確的理解是「這杯的酸明亮、俐落，像檸檬給人的感覺」——這是描述語言，不是化學鑑定。Yeager 等人的咖啡酸綜述也提醒，咖啡裡的酸是一個團隊：多種有機酸共同參與整體風味，還會帶來苦、收斂與香氣層面的影響，從來不是單一酸種的獨角戲。把這條界線守住，你的品飲筆記會比硬背酸種名稱的人更可信。</p>
+
+<h2>在家訓練（一）：三杯對照水，先把性格喝進記憶</h2>
+<p>訓練從清水開始，因為清水裡沒有香氣和甜感來干擾，酸的性格最清楚。材料是食品級的檸檬酸、蘋果酸、酒石酸粉末（烘焙材料行就有），做法如下：</p>
+<ol><li><strong>由淡到濃自行校準：</strong>三種酸各準備一杯水，先從極少量開始加，喝到「明顯是酸的、但不刺激到皺眉」就停。三杯的目標不是數字一致，而是主觀酸度大致相當——這一步就是你的校準動作，每次練習都重做一次。</li><li><strong>盲喝前先建檔：</strong>不遮標籤，先各喝一口，邊喝邊寫下三個欄位：酸來得快還是慢、收尾是俐落還是拖著、嘴裡乾不乾。用你自己的話寫，不用急著套術語。</li><li><strong>配對水果校準：</strong>旁邊放一小碟檸檬片、青蘋果片和葡萄（或一小匙羅望子），喝一口酸水、咬一口水果，確認你寫下的「性格」和真實水果的酸對不對得上。</li><li><strong>再盲喝對答案：</strong>請家人幫你把三杯換位或貼上編號，喝完先寫判斷再對答案。錯了不要懊惱，回頭再喝一次正確的那杯，把差異補進筆記。</li></ol>
+<p>一個提醒：酸水練習請小口、漱口式品飲就好，不需要整杯喝完；連續練習時每杯之間用清水漱口、休息一下，舌頭疲勞了，什麼都分不出來。腸胃對酸敏感的人，先從食物對照（直接比較三種水果）開始就好。</p>
+
+<h2>在家訓練（二）：三角測試在家版，測你是不是真分得出</h2>
+<p>「我覺得這兩杯不一樣」和「我真的分得出來」是兩回事，三角測試就是用來分開這兩者的。它是感官科學的標準方法，ISO 4120:2021 專門規範這個流程，也明說它可用於品評者的挑選、訓練與監測。在家版這樣做：</p>
+<ol><li><strong>準備三杯：</strong>兩杯同一種酸水、一杯另一種（例如兩杯蘋果酸、一杯檸檬酸），濃度用前一個練習校準好的版本，三杯外觀、溫度、份量一致。</li><li><strong>編號並打亂：</strong>杯底貼上隨機編號，請家人排列組合（兩同的可以是 AAB、ABA、BAA 等不同位置），你不能看到準備過程。</li><li><strong>只回答一個問題：</strong>「哪一杯跟另外兩杯不一樣？」不准說「不知道」——強迫選擇正是這個方法的設計，猜對的機率本來就是三分之一。</li><li><strong>累積回合再判讀：</strong>一回合猜對什麼都不代表。做滿 9 到 12 回合再看成績：若只是隨機猜，答對約三分之一；能穩定答對到三分之二以上，才算你的舌頭真的抓到了差異。沒過也沒關係，回到對照水練習，把那一組酸的性格再建檔一次。</li></ol>
+<p>先從「檸檬酸對蘋果酸」這種性格差距比較大的組合開始，通過了再挑戰「檸檬酸對酒石酸」。如果你發現某一組永遠分不出來，那本身就是有用的資訊：它告訴你，你在咖啡裡聽到別人分這兩種酸時，該抱持多少信心。</p>
+
+<h2>把訓練接回咖啡：描述，不是鑑定</h2>
+<p>練完水，最後一步是把感覺接回杯子裡。下次喝咖啡，試著把「酸」這個字拆成三個問題來寫筆記：酸來得快還是慢？收尾俐落還是帶乾緊感？它讓你想到柑橘、青蘋果，還是葡萄？這三個問題的答案，就是你從酸水訓練裡帶回來的東西，而且不需要指認任何化學成分就成立。</p>
+<p>想把整套感官基本功系統化練起來，可以接著看<a href="/articles/cup-tasters-palate-training-guide">感官訓練篇</a>的完整練習設計；想理解為什麼酸退一步、甜就浮出來，則可以搭配<a href="/articles/coffee-sweetness-perception-guide">咖啡的甜感從哪來</a>一起讀——酸的性格，從來都是和甜與香氣一起被感知的。</p>
+<p>最後留一句話給你：喝得出差別嗎？在水裡，練過就分得出；在咖啡裡，誠實的答案是「分得出酸的性格，指認不了酸的名字」。把這兩句分清楚，你就比大多數把酸種講得斬釘截鐵的人，更接近真相。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">檸檬酸、蘋果酸、酒石酸，哪一種最酸？</summary><div class="faq-answer"><p>只比酸味強度，差距比想像中小。研究顯示在相同莫耳濃度下，不同有機酸帶來的酸味強度大致相等，強弱主要由濃度與 pH 決定。它們真正的差別在質地與走向：檸檬酸明亮俐落、蘋果酸清脆持久、酒石酸較容易伴隨乾緊的收斂感——分辨要找的是性格，不是名次。</p></div></details><details class="faq-item"><summary class="faq-question">咖啡裡真的能喝出是哪一種酸嗎？</summary><div class="faq-answer"><p>可靠地指認，目前證據說不行。Rune 等人的測試中，只有檸檬酸在咖啡裡的濃度高於其察覺門檻；被額外添加單一酸種的咖啡，連咖啡專家也無法可靠指認。所以「這杯是蘋果酸型」應理解為描述語言（像青蘋果的酸感），不是化學鑑定結果。</p></div></details><details class="faq-item"><summary class="faq-question">在家練習的酸水要調多濃？</summary><div class="faq-answer"><p>本文不給固定配方數字，因為那不是任何標準規定的「訓練濃度」。正確做法是自行校準：從極少量開始加，調到「明顯是酸的、但不刺激」，並讓三杯的主觀酸度大致相當。研究中品評者用過 0.2% 等重的酸水做自由描述，那是實驗室條件，不必照搬成家庭標準。</p></div></details><details class="faq-item"><summary class="faq-question">三角測試做幾回合才算數？</summary><div class="faq-answer"><p>一回合猜對的機率本來就有三分之一，單回合沒有意義。在家版建議累積 9 到 12 回合再判讀：成績接近三分之一就是還沒分出來；能穩定達到三分之二以上，才表示你真的抓到了兩種酸的差異。這正是 ISO 4120 三角測試用來訓練與監測品評者的邏輯。</p></div></details><details class="faq-item"><summary class="faq-question">為什麼風味描述裡常聽到酒石酸，但咖啡詞彙典裡好像沒有？</summary><div class="faq-answer"><p>因為「酒石酸型」的說法主要借自葡萄酒世界——酒石酸是葡萄與葡萄酒的代表酸。WCR《感官詞彙典》正式列入的酸類屬性包含檸檬酸與蘋果酸，並沒有酒石酸。用它形容咖啡的葡萄感、酒感沒有問題，但要記得那是借來的描述語言，不是咖啡感官詞彙的正式條目。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://doi.org/10.1111/j.1365-2621.1995.tb05678.x" target="_blank" rel="noopener">Hartwig, P., & McDaniel, M. R. (1995). Flavor Characteristics of Lactic, Malic, Citric, and Acetic Acids at Various pH Levels. Journal of Food Science. DOI: 10.1111/j.1365-2621.1995.tb05678.x</a> — 以自由選擇描述法評比 0.2%（w/v）酸水溶液於 pH 3.5／4.5／6.5 下的風味：不同酸呈現不同風味性格，且性格隨 pH 改變；經出版者（Wiley）頁面核對標題、作者、年份與摘要，查核日期 2026-12-03。</li>
+<li><a href="https://doi.org/10.1093/chemse/23.3.343" target="_blank" rel="noopener">Sowalsky, R. A., & Noble, A. C. (1998). Comparison of the Effects of Concentration, pH and Anion Species on Astringency and Sourness of Organic Acids. Chemical Senses, 23(3), 343–349. DOI: 10.1093/chemse/23.3.343</a> — 酸味強度受濃度、pH 與酸種類獨立影響，種類間酸味差距有限；收斂感主要為 pH 的函數；經 PubMed（PMID: 9669047）核對，查核日期 2026-12-03。</li>
+<li><a href="https://doi.org/10.1111/j.1750-3841.2007.00400.x" target="_blank" rel="noopener">da Conceicao Neta, E. R., Johanningsmeier, S. D., Drake, M. A., & McFeeters, R. F. (2007). A Chemical Basis for Sour Taste Perception of Acid Solutions and Fresh-Pack Dill Pickles. Journal of Food Science, 72(6), S352–S359. DOI: 10.1111/j.1750-3841.2007.00400.x</a> — 相同莫耳濃度下，質子化有機酸的酸味強度大致相等，酸味可由氫離子與質子化酸分子數量預測；經 PubMed（PMID: 17995690）核對，查核日期 2026-12-03。</li>
+<li><a href="https://doi.org/10.1016/j.sctalk.2024.100348" target="_blank" rel="noopener">Rune, C. J. B., Giacalone, D., Steen, I., Duelund, L., Münchow, M., & Clausen, M. P. (2024). Acids in brewed coffee: Chemical composition and sensory threshold. Science Talks, 10, 100348. DOI: 10.1016/j.sctalk.2024.100348</a> — 法式濾壓咖啡中僅檸檬酸濃度（0.23–0.60 g/L）高於其察覺門檻（&lt;0.16 g/L）；添加單一酸種的咖啡，專家無法可靠指認酸種；經南丹麥大學研究者頁面所載正式引文核對，查核日期 2026-12-03。</li>
+<li><a href="https://doi.org/10.1080/10408398.2021.1957767" target="_blank" rel="noopener">Yeager, S. E., Batali, M. E., Guinard, J.-X., & Ristenpart, W. D. (2023). Acids in coffee: A review of sensory measurements and meta-analysis of chemical composition. Critical Reviews in Food Science and Nutrition. DOI: 10.1080/10408398.2021.1957767</a> — 彙整 129 篇文獻、8,634 筆數據的咖啡酸綜述：多種有機酸與綠原酸共同參與咖啡的整體感官表現，不只是酸味；經出版引文核對，查核日期 2026-12-03。</li>
+<li><a href="https://doi.org/10.1089/end.2007.0304" target="_blank" rel="noopener">Penniston, K. L., Nakada, S. Y., Holmes, R. P., & Assimos, D. G. (2008). Quantitative Assessment of Citric Acid in Lemon Juice, Lime Juice, and Commercially-Available Fruit Juice Products. Journal of Endourology, 22(3), 567–570. DOI: 10.1089/end.2007.0304</a> — 新鮮檸檬汁檸檬酸約 48.0 g/L、萊姆汁約 45.8 g/L，為受測果汁中最高的一群；經 PMC（PMC2637791）全文核對，查核日期 2026-12-03。</li>
+<li><a href="https://doi.org/10.3390/foods10122950" target="_blank" rel="noopener">Effects of Genetic Background and Altitude on Sugars, Malic Acid and Ascorbic Acid in Fruits of Wild and Cultivated Apples (Malus sp.). Foods, 10(12), 2950 (2021). DOI: 10.3390/foods10122950</a> — 蘋果酸約佔成熟蘋果總有機酸的九成，為蘋果最主要的有機酸；經 MDPI 期刊頁面核對，查核日期 2026-12-03。</li>
+<li>Ribéreau-Gayon, P., Glories, Y., Maujean, A., & Dubourdieu, D. Handbook of Enology, Volume 2（Wiley）第 1 章 Organic Acids — 酒石酸為葡萄與葡萄酒中最普遍的酸之一、在自然界不普遍而幾乎專屬於葡萄；葡萄汁中濃度隨氣候而異；經 Wiley 公開章節摘錄核對，查核日期 2026-12-03。</li>
+<li><a href="https://worldcoffeeresearch.org/resources/sensory-lexicon" target="_blank" rel="noopener">World Coffee Research. Sensory Lexicon（第二版，2017）</a> — Sour/Acid 類屬性收錄檸檬酸（Citric acid）與蘋果酸（Malic acid）並各配參考標準；清單中未列酒石酸；經 WCR 官方詞彙典文件核對，查核日期 2026-12-03。</li>
+<li><a href="https://www.iso.org/standard/76666.html" target="_blank" rel="noopener">ISO 4120:2021. Sensory analysis — Methodology — Triangle test.</a> — 三角測試為強迫選擇程序，用於判定兩產品間是否存在可察覺差異，並可用於品評者的挑選、訓練與監測；經 ISO 官方頁面核對，查核日期 2026-12-03。</li>
+</ol><p class="ref-note">本文的分辨訓練建立在水溶液的感官研究上；研究一致顯示酸的「性格」差異存在，但純酸味強度差異有限，且在咖啡基質中單一酸種無法被可靠指認——文中凡涉及咖啡杯中的酸種說法，一律以描述語言定位，不作化學鑑定宣稱。家庭練習不設標準濃度，文中研究數字（0.2% 酸水、咖啡中檸檬酸濃度與門檻）均為特定研究條件下的量測值，不作家庭配方使用。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/coffee-acidity-complete-science"><span class="related-kicker">沖煮科學</span><span class="related-card-title">咖啡酸質的完整科學：為什麼有人愛，有人怕，以及如何找到你的「對的酸」</span></a><a class="related-card" href="/articles/coffee-sweetness-perception-guide"><span class="related-kicker">感官與品飲</span><span class="related-card-title">咖啡的甜感從哪來：沒有加糖，為什麼喝得到甜</span></a><a class="related-card" href="/articles/cup-tasters-palate-training-guide"><span class="related-kicker">感官訓練</span><span class="related-card-title">Cup Tasters 感官訓練：如何練出更穩定的味覺判斷</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
