@@ -7,7 +7,7 @@
     <link>https://bnotescoffee.com</link>
     <description>讓喜好咖啡的人免費享受與世界沒有落差的專業咖啡知識庫</description>
     <language>zh-TW</language>
-    <lastBuildDate>Wed, 02 Dec 2026 00:27:43 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 05:04:03 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://bnotescoffee.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -15,6 +15,24 @@
       <title>BNotes 焙學·原豆誌</title>
       <link>https://bnotescoffee.com</link>
     </image>
+
+  <item>
+    <title>磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味</title>
+    <link>https://bnotescoffee.com/articles/grinder-burr-science-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/grinder-burr-science-guide.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>家用義式機選購框架：加熱系統、泵壓與預浸，先懂這三件再看價格</title>
+    <link>https://bnotescoffee.com/articles/home-espresso-machine-buying-framework.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/home-espresso-machine-buying-framework.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>買義式機不用先背規格表。先想你每天喝幾杯、喝不喝奶，再依序弄懂加熱系統、壓力與預浸這三件事，就能把預算花在真正影響每天那一杯的地方。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/home-espresso-machine-buying-framework-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
 
   <item>
     <title>杯測入門：在家做你的第一次 Cupping</title>
@@ -176,24 +194,6 @@
     <pubDate>Sun, 31 May 2026 00:00:00 GMT</pubDate>
     <description>手沖咖啡太酸不一定是豆子不好。用酸質、口感與尾韻三個訊號，判斷是否萃取不足，並學會研磨、水溫與接觸時間的調整順序。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/pour-over-under-extraction-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>手沖變數試飲筆記：反覆試飲後，哪些變數真正影響你的那杯咖啡</title>
-    <link>https://bnotescoffee.com/articles/pour-over-variable-complete-experiment.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/pour-over-variable-complete-experiment.html</guid>
-    <pubDate>Mon, 18 May 2026 00:00:00 GMT</pubDate>
-    <description>網路上有無數版本的最佳手沖配方，它們給出了看似精確的數字，但從未解釋為什麼。這篇文章是編輯部的試飲筆記：反覆試飲同一支豆子、一次只改一個變數，記錄哪些變數真正影響杯中風味。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/pour-over-variable-complete-experiment-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>臺灣國際咖啡展展前學習攻略：如何有效看懂品牌、器材與風味趨勢</title>
-    <link>https://bnotescoffee.com/articles/taipei-coffee-expo-2026-complete-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/taipei-coffee-expo-2026-complete-guide.html</guid>
-    <pubDate>Mon, 18 May 2026 00:00:00 GMT</pubDate>
-    <description>把咖啡展當成一場高密度學習：從品牌、豆款、器材與動線判斷，整理出適合華人咖啡愛好者的展前準備方法。相對應調整已完成，本篇以已可驗證的咖啡知識為主。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/taipei-coffee-expo-2026-complete-guide-hero.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>
