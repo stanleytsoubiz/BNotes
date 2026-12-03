@@ -1,0 +1,743 @@
+---
+title: "濾杯流速對照：V60、Kalita、Origami 的萃取性格差異"
+date: 2026-12-03
+status: published
+category: gear
+description: "同支豆子換個濾杯就變味，關鍵在水怎麼流。這篇用白話對照 V60、Kalita Wave、Origami 的粉床深淺、出口限制與容錯度，告訴你每個濾杯會放大哪個沖煮變數，以及該盯注水、鋪粉還是選濾紙。"
+cover_image: "https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero.webp"
+reading_time: 9
+b1_reviewed_at: 2026-12-03T15:02:00+08:00
+b3_self_checked_at: 2026-12-03T15:02:30+08:00
+gm_approved_at: 2026-12-03T15:03:00+08:00
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>濾杯流速對照：V60、Kalita、Origami 的萃取性格差異 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="同支豆子換個濾杯就變味，關鍵在水怎麼流。這篇用白話對照 V60、Kalita Wave、Origami 的粉床深淺、出口限制與容錯度，告訴你每個濾杯會放大哪個沖煮變數，以及該盯注水、鋪粉還是選濾紙。">
+<meta name="keywords" content="濾杯流速,V60,Kalita Wave,Origami,手沖濾杯,粉床,萃取,容錯度,手沖咖啡,濾杯比較">
+<meta property="og:title" content="濾杯流速對照：V60、Kalita、Origami 的萃取性格差異">
+    <meta property="og:description" content="同支豆子換個濾杯就變味，關鍵在水怎麼流。這篇用白話對照 V60、Kalita Wave、Origami 的粉床深淺、出口限制與容錯度，告訴你每個濾杯會放大哪個沖煮變數，以及該盯注水、鋪粉還是選濾紙。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="濾杯流速對照：V60、Kalita、Origami 的萃取性格差異 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="同支豆子換個濾杯就變味，關鍵在水怎麼流。這篇用白話對照 V60、Kalita Wave、Origami 的粉床深淺、出口限制與容錯度，告訴你每個濾杯會放大哪個沖煮變數，以及該盯注水、鋪粉還是選濾紙。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"濾杯流速對照：V60、Kalita、Origami 的萃取性格差異","description":"同支豆子換個濾杯就變味，關鍵在水怎麼流。這篇用白話對照 V60、Kalita Wave、Origami 的粉床深淺、出口限制與容錯度，告訴你每個濾杯會放大哪個沖煮變數，以及該盯注水、鋪粉還是選濾紙。","url":"https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami.html","datePublished":"2026-12-03T00:00:00+08:00","dateModified":"2026-12-03T15:03:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami.html"},"keywords":"濾杯流速,V60,Kalita Wave,Origami,手沖濾杯,粉床,萃取,容錯度,手沖咖啡,濾杯比較","citation":["HARIO. V60 透過ドリッパー原廠產品說明（圓錐形／單一大孔／螺旋肋三大特徵）.","Kalita. ウェーブシリーズ原廠說明（20 個波浪／波浪區／カリタ式三つ穴）與 155／185 規格.","ORIGAMI. ORIGAMI Dripper official product page (20 vertical ribs; conical and wave filter compatibility).","HARIO. Official English Catalogue 2024 (V60 spiral ribs)."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "器材素養",
+      "item": "https://bnotescoffee.com/category/gear"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "濾杯流速對照：V60、Kalita、Origami 的萃取性格差異",
+      "item": "https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "哪個濾杯流速最快？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沒有固定答案，因為流速同時被研磨粗細和注水速度決定。可以這樣理解：V60 和 Origami 的單一大孔幾乎不限制水流，你注多快、粉磨多細，流速就多快；Kalita Wave 的三個小孔會先幫你收斂，水離開的速度有個結構上的上限。與其記排名，不如記「誰在決定流速」。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼我的 V60 常常忽快忽慢？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為 V60 幾乎不幫你管流速，研磨裡的細粉比例、注水力道、液面高度都會直接反映出來。先固定兩件事：研磨刻度不要每次換、注水盡量維持穩定的小水流。如果還是忽快忽慢，多半是細粉太多塞住粉床，刻度放粗一點點通常比改手法有效。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kalita Wave 比較適合新手嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "通常是。平底讓粉床厚度均勻，三個小孔幫你限制流速，注水偏一點也不容易整杯崩壞。它放大的變數是粉床均不均勻，所以新手只要把粉鋪平、搖勻，就能先穩定喝到甜感，再慢慢練注水。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Origami 用波浪濾紙和圓錐濾紙，味道差在哪？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "依原廠說明：波浪濾紙的粉層較薄，熱水通過得快，萃取比較均勻穩定，味道偏圓潤；圓錐濾紙的粉層較厚，上下層萃取狀態有落差，味道的層次和明亮度比較明顯。同一個濾杯換張紙就能比較，是它最大的樂趣。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "換濾杯之後，原來的研磨刻度可以沿用嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以當起點，但不要期待直接到位。三個濾杯的粉床深度和出口限制不同，同樣的刻度會跑出不同的流速。做法是先沿用、沖一杯，觀察液面下降的感覺再微調：流太快就調細一點，卡住就放粗一點，一次只動一小格。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-03T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-03T15:03:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="器材素養" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="9 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="器材素養" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero.webp" srcset="https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero-480.webp 480w, https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero-960.webp 960w, https://bnotescoffee.com/images/ai/dripper-flow-comparison-v60-kalita-origami-hero.webp 1408w" sizes="100vw" alt="三款手沖濾杯並排特寫：圓錐單孔濾杯、平底三孔濾杯與直肋摺紋濾杯，濾紙微微撐起，晨光下金屬與陶瓷質感清晰，無品牌文字無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">器材素養</div>
+    <div class="article-h1"    role="heading" aria-level="1">濾杯流速對照：V60、Kalita、Origami 的萃取性格差異</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 9 分鐘閱讀</span>
+    <span>📝 約 3,720 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/gear">器材素養</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">濾杯流速對照：V60、Kalita、Origami 的萃取性格差異</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">濾杯流速對照：V60、Kalita、Origami 的萃取性格差異</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 9 分鐘</span></div></div>
+<p>同一支豆子、同樣的粉和水，換一個濾杯，沖出來的味道就是不一樣。上一篇我們談過濾杯的「長相」：角度、形狀、濾紙貼不貼合。這一篇往裡面看一層，談水在濾杯裡「怎麼流」：粉層有多深、水走得快還是慢、你的手抖一下會不會整杯毀掉。</p>
+<p>先講一個觀念：濾杯不會自己決定流速。真正決定水走多快的，是研磨粗細、你注水的速度，再加上濾杯給水的「出口」長什麼樣子。三個濾杯的差別，就在於它們把這件事的決定權，分多少給你的手。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">流速性格一句話：V60 交給你、Kalita 幫你踩煞車、Origami 讓你選</strong><p>V60 的出口幾乎不設限，水走多快主要看你的注水和研磨，所以它最誠實也最不留情；Kalita Wave 用平底和三個小孔先幫你把流速收斂，注水偏一點也不容易出大事；Origami 本身走得順暢，還能靠換濾紙在兩種性格之間切換。</p><ul><li>V60 放大的是注水手法：注快注慢，杯子立刻誠實回報</li><li>Kalita Wave 放大的是粉床均不均勻：床平、水散得開，失誤被稀釋</li><li>Origami 放大的是濾紙選擇：同一台濾杯，換張紙就換一種流法</li></ul></div>
+
+<h2>先搞懂：水在濾杯裡，到底被什麼擋住</h2>
+<p>把濾杯想成一個漏斗，咖啡粉就是塞在漏斗裡的沙。水往下走，會被三件事影響。第一是粉磨得多細：粉越細，縫隙越小，水越難通過，這和我們在刀盤那篇講的細粉塞住粉床是同一件事。第二是你倒水的速度：倒得比流得快，水就積在上面，粉泡在水裡的時間變長。第三才是濾杯本身：出口有幾個、多大，決定水離開之前要不要「排隊」。</p>
+<p>所以談流速，不能只說「某濾杯比較快」。比較正確的問法是：這個濾杯的出口設了多少限制？限制越少，你的手和研磨就越是主角；限制越多，濾杯越會幫你把結果拉回一個平均值。接下來三個濾杯，就是這條光譜上的三個位置。想先複習形狀和濾紙貼合的基本盤，可以回看<a href="/articles/v60-vs-kalita-filter-geometry">V60 與 Kalita 的濾杯幾何比較</a>，這篇專心談流動。</p>
+
+<h2>V60：出口全開，你的手就是流速</h2>
+<p>Hario 官方對 V60 的說明很直白：圓錐形讓粉層變深，水往中心集中、和粉接觸得久；底部只有一個大孔，水流「不受濾杯限制」，注水的速度就能改變味道；內壁的螺旋肋（濾杯內側一圈圈凸起的紋路）一路做到頂部，撐開濾紙留出空氣通道，讓悶蒸時粉能好好膨脹。</p>
+<p>翻成白話：V60 幾乎不幫你管流速。你注得快，它就流得快；你磨得細，它就慢慢滴。好處是自由度最高，同一支豆子可以靠手法沖出不同表情。代價是它會放大你的每個小失誤：水柱太衝、繞圈偏到一邊、研磨裡細粉太多，杯子都會直接告訴你。這也是為什麼很多人說 V60「難」——不是它挑剔，是它不幫你遮掩。</p>
+<p>實務上，用 V60 時最值得盯的變數是注水：水流穩不穩、液面高度維持得一不一致。研磨則是你的煞車皮：整體流太快，先把刻度調細一點點，而不是急著改手法。注水的手感怎麼練，我們在<a href="/articles/pour-over-pouring-control-guide">手沖注水控制指南</a>裡有拆解練習。</p>
+
+<h2>Kalita Wave：出口先幫你踩了一腳煞車</h2>
+<p>Kalita Wave 走的是完全相反的路。它的底是平的，粉鋪上去是一層厚度大致相同的淺床，不像圓錐那樣往中間堆深。底部是三個小孔，水要離開得先分散到三個出口。原廠對 Wave 系列的說明也圍繞著「均勻」打轉：平底的「波浪區」讓你就算注水偏了一點，熱水還是容易均勻沾濕整層粉；專用波浪濾紙有 20 個波浪皺褶，把濾紙和杯壁的接觸面變小，留出空氣通道，水比較不會卡在某個角落。</p>
+<p>這組設計的效果，是把流速的決定權從你的手上收回一部分。三個小孔像三個小小的閘門：你注得再急，水離開的速度也有個上限；粉床又淺又平，水通過每條路徑的距離差不多，比較不會出現「中間泡太久、邊邊沒泡到」的落差。所以 Kalita 放大的不是手法，而是粉床本身均不均勻：粉有沒有鋪平、搖勻，影響比你繞圈漂不漂亮更大。</p>
+<p>尺寸上，155 是 1 到 2 人用、185 是 2 到 4 人用（這是原廠標示的對應人數）。要注意的是，粉量變多、床變厚，流速性格也會跟著變，所以換尺寸時，研磨刻度通常要重新微調一次，不能整套參數直接搬過去。</p>
+
+<h2>Origami：肋骨放行，再用濾紙選性格</h2>
+<p>Origami 的本體是圓錐形，底部同樣是一個大出口，但內壁是 20 條筆直的直肋（像摺紙的摺痕，這也是它名字的由來）。原廠說，這些等距的直肋在濾紙和杯壁之間留出空氣通道，讓熱水下降的速度保持穩定。直肋不像 V60 的螺旋肋那樣引導水旋轉，它做的事情比較單純：把路打通、讓水順順地往下走，不被貼死的濾紙拖住。</p>
+<p>Origami 真正特別的地方，是它能用兩種濾紙。原廠自己把差別講得很清楚：用波浪濾紙時，粉層比較薄，熱水通過粉層的時間比較短，萃取比較均勻穩定；用圓錐濾紙時，粉層比較厚，上下層的萃取狀態會拉開差距。換句話說，同一台 Origami，裝波浪紙時性格往 Kalita 那邊靠，裝圓錐紙時往 V60 那邊靠——被放大的變數，是你選哪張紙。</p>
+<p>這讓 Origami 成了一個很好的實驗台：其他條件都不動，只換濾紙，你就能親口喝到「床深」對味道的影響。想清亮一點，用圓錐紙把層次拉開；想穩一點，用波浪紙把粉床攤平。</p>
+
+<h2>對照總表：每個濾杯會放大哪個變數</h2>
+<table><thead><tr><th>項目</th><th>V60</th><th>Kalita Wave</th><th>Origami</th></tr></thead><tbody><tr><td>粉床形狀</td><td>圓錐，往中心堆深</td><td>平底，薄而均勻</td><td>圓錐，但可隨濾紙改變</td></tr><tr><td>出口</td><td>單一大孔，幾乎不設限</td><td>三個小孔，先收斂流速</td><td>單一大孔，直肋保持通暢</td></tr><tr><td>流速主要由誰決定</td><td>你的注水與研磨</td><td>濾杯結構分走一部分</td><td>你選的濾紙與研磨</td></tr><tr><td>最會放大的變數</td><td>注水手法</td><td>粉床均勻度</td><td>濾紙種類</td></tr><tr><td>容錯度（定性）</td><td>低：失誤直接進杯子</td><td>高：失誤容易被稀釋</td><td>中：看你用哪張紙</td></tr></tbody></table>
+<p>想把這張表變成自己的經驗，做一次小小的觀察練習就好：</p>
+<ol><li><strong>固定其他條件：</strong>同一支豆子、同樣的粉量和水量（粉水比怎麼抓，可參考<a href="/articles/coffee-brew-ratio-guide">粉水比指南</a>）、同一個研磨刻度。</li><li><strong>只換濾杯沖三杯：</strong>注水方式盡量照平常的來，不要刻意配合濾杯。</li><li><strong>看液面，不看秒數：</strong>觀察每段注水後，液面下降是快、是慢、還是中途卡住。先用眼睛建立感覺，比背數字有用。</li><li><strong>喝三個點：</strong>酸會不會尖、甜感完不完整、尾韻乾不乾淨，對照表格回推是哪個變數被放大。</li></ol>
+<p>選濾杯的結論也因此很簡單：你喜歡動手、享受把變數握在自己手裡，V60 會陪你練很久；你想要每天早上穩定好喝、少一點驚嚇，Kalita Wave 更省心；你喜歡做實驗、想用一台濾杯玩兩種玩法，Origami 是為你這種人設計的。沒有哪一台比較高級，只有哪一台的性格跟你比較合。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">哪個濾杯流速最快？</summary><div class="faq-answer"><p>沒有固定答案，因為流速同時被研磨粗細和注水速度決定。可以這樣理解：V60 和 Origami 的單一大孔幾乎不限制水流，你注多快、粉磨多細，流速就多快；Kalita Wave 的三個小孔會先幫你收斂，水離開的速度有個結構上的上限。與其記排名，不如記「誰在決定流速」。</p></div></details><details class="faq-item"><summary class="faq-question">為什麼我的 V60 常常忽快忽慢？</summary><div class="faq-answer"><p>因為 V60 幾乎不幫你管流速，研磨裡的細粉比例、注水力道、液面高度都會直接反映出來。先固定兩件事：研磨刻度不要每次換、注水盡量維持穩定的小水流。如果還是忽快忽慢，多半是細粉太多塞住粉床，刻度放粗一點點通常比改手法有效。</p></div></details><details class="faq-item"><summary class="faq-question">Kalita Wave 比較適合新手嗎？</summary><div class="faq-answer"><p>通常是。平底讓粉床厚度均勻，三個小孔幫你限制流速，注水偏一點也不容易整杯崩壞。它放大的變數是粉床均不均勻，所以新手只要把粉鋪平、搖勻，就能先穩定喝到甜感，再慢慢練注水。</p></div></details><details class="faq-item"><summary class="faq-question">Origami 用波浪濾紙和圓錐濾紙，味道差在哪？</summary><div class="faq-answer"><p>依原廠說明：波浪濾紙的粉層較薄，熱水通過得快，萃取比較均勻穩定，味道偏圓潤；圓錐濾紙的粉層較厚，上下層萃取狀態有落差，味道的層次和明亮度比較明顯。同一個濾杯換張紙就能比較，是它最大的樂趣。</p></div></details><details class="faq-item"><summary class="faq-question">換濾杯之後，原來的研磨刻度可以沿用嗎？</summary><div class="faq-answer"><p>可以當起點，但不要期待直接到位。三個濾杯的粉床深度和出口限制不同，同樣的刻度會跑出不同的流速。做法是先沿用、沖一杯，觀察液面下降的感覺再微調：流太快就調細一點，卡住就放粗一點，一次只動一小格。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://www.monotaro.com/s/c-131928/?fpu=1&si=3" target="_blank" rel="noopener">HARIO V60 透過ドリッパー原廠產品說明（經銷頁面轉載原廠文案）</a> — 圓錐形使粉層變深、水往中心集中；單一大孔使水流不受濾杯限制、注水速度可改變味道；螺旋肋做到頂部、防濾紙貼合並留空氣通道；查核日期 2026-12-03。</li>
+<li><a href="https://www.monotaro.com/s/b-5916/q-%E3%82%A6%E3%82%A7%E3%83%BC%E3%83%96%E3%83%89%E3%83%AA%E3%83%83%E3%83%91%E3%83%BC/" target="_blank" rel="noopener">Kalita ウェーブシリーズ原廠說明與產品規格（經銷頁面轉載原廠文案）</a> — 波浪濾紙 20 個波浪減少接觸面、水不滯留；平底波浪區使粉均勻沾濕；カリタ式三つ穴；155 為 1–2 人用、185 為 2–4 人用；查核日期 2026-12-03。</li>
+<li><a href="https://origami-kai.com/en/products/rework-dripper-m" target="_blank" rel="noopener">ORIGAMI 官方產品頁：ORIGAMI Dripper</a> — 20 條等距直肋在濾紙與杯壁間留出空氣通道、穩定熱水下降速度；可使用圓錐與波浪兩種濾紙，波浪型粉層較薄、水通過較快、萃取較均勻穩定，圓錐型粉層較厚、上下層萃取有落差；查核日期 2026-12-03。</li>
+<li><a href="https://www.hario.cc/PDF/pdf2024Eng/1.2024_NEW_Product_P10-39.pdf" target="_blank" rel="noopener">HARIO 官方英文型錄（2024）</a> — V60 系列以螺旋肋為標誌特徵；查核日期 2026-12-03。</li>
+</ol><p class="ref-note">本篇流速敘述全為定性描述：三家原廠皆未公布可比較的流速量測數據，文中不引用任何秒數或流量數字；「放大哪個變數」為依結構特徵所作的編輯判斷，已於文中標明歸屬。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/v60-vs-kalita-filter-geometry"><span class="related-kicker">器材比較</span><span class="related-card-title">V60 vs Kalita Wave：濾杯幾何如何改變手沖風味</span></a><a class="related-card" href="/articles/pour-over-pouring-control-guide"><span class="related-kicker">注水練習</span><span class="related-card-title">手沖注水控制指南：水流、繞圈與液面高度的練習法</span></a><a class="related-card" href="/articles/coffee-brew-ratio-guide"><span class="related-kicker">沖煮基礎</span><span class="related-card-title">咖啡粉水比指南：先把比例固定，再談其他變數</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>

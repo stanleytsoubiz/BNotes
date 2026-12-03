@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>被低估的穩定器：咖啡電子秤與溫度計的選購科學 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="電子秤和溫度計不會讓咖啡自動變好喝，但會讓每次沖煮留下能比較的數字。這篇用白話教你讀規格：解析度不等於準度、精度要連適用範圍一起看、流速顯示練的是手感，原廠沒公布的數字就不要拿賣場文案來補。">
+<meta name="keywords" content="咖啡電子秤,溫度計,解析度,重複性,流速顯示,Acaia Pearl,Acaia Lunar,Timemore,Thermapen,選購規格">
+<meta property="og:title" content="被低估的穩定器：咖啡電子秤與溫度計的選購科學">
+    <meta property="og:description" content="電子秤和溫度計不會讓咖啡自動變好喝，但會讓每次沖煮留下能比較的數字。這篇用白話教你讀規格：解析度不等於準度、精度要連適用範圍一起看、流速顯示練的是手感，原廠沒公布的數字就不要拿賣場文案來補。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional"></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/coffee-scale-thermometer-buying-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/coffee-scale-thermometer-buying-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="被低估的穩定器：咖啡電子秤與溫度計的選購科學 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="電子秤和溫度計不會讓咖啡自動變好喝，但會讓每次沖煮留下能比較的數字。這篇用白話教你讀規格：解析度不等於準度、精度要連適用範圍一起看、流速顯示練的是手感，原廠沒公布的數字就不要拿賣場文案來補。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"被低估的穩定器：咖啡電子秤與溫度計的選購科學","description":"電子秤和溫度計不會讓咖啡自動變好喝，但會讓每次沖煮留下能比較的數字。這篇用白話教你讀規格：解析度不等於準度、精度要連適用範圍一起看、流速顯示練的是手感，原廠沒公布的數字就不要拿賣場文案來補。","url":"https://bnotescoffee.com/articles/coffee-scale-thermometer-buying-guide.html","datePublished":"2026-12-03T00:00:00+08:00","dateModified":"2026-12-03T15:13:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/coffee-scale-thermometer-buying-guide.html"},"keywords":"咖啡電子秤,溫度計,解析度,重複性,流速顯示,Acaia Pearl,Acaia Lunar,Timemore,Thermapen,選購規格","citation":["Acaia. Pearl Model S product page (incl. Pearl comparison table).","Acaia. Lunar product page and specifications.","Acaia. Pearl user manual (specifications).","TIMEMORE. Basic 2.0 Electronic Espresso Scale product page.","ThermoWorks. Thermapen ONE product specifications."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "器材素養",
+      "item": "https://bnotescoffee.com/category/gear"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "被低估的穩定器：咖啡電子秤與溫度計的選購科學",
+      "item": "https://bnotescoffee.com/articles/coffee-scale-thermometer-buying-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "解析度 0.1 克，是不是就代表量得很準？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。解析度只代表螢幕顯示到多細；準不準要看原廠有沒有同時公布重複性等項目。同一個重量量好幾次結果都一致，才是你每天沖煮真正需要的穩定。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "秤的反應時間為什麼查不到？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為多數咖啡秤原廠沒有公布這個項目。我們查核的機型都未在原廠規格表列出反應時間，因此文中只做定性描述，不引用賣場或部落格的秒數當規格。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "流速顯示有必要嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "看你在練什麼。它把注水快慢變成看得見的數字，練手沖繞圈時很有幫助；但如果你沖煮已經穩定、也不做紀錄比較，它就只是多一個畫面，不是必需品。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "溫度計寫「快速測溫」就可以信嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "先找原廠規格表。像 Thermapen ONE 這類產品會明寫反應時間與精度範圍；只在賣場文案寫形容詞、原廠查不到數字的，就當作原廠未公布，不要拿來比較。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "秤寫防水，就可以直接沖水洗嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不建議。原廠若未公布正式防護等級，「防水」多半只是防潑濺的描述。日常以擦拭清潔為主，充電孔保持乾燥，矽膠墊照常用，這樣最保險。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-03T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-03T15:13:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="器材素養" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="10 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="器材素養" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero.webp" srcset="https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero-480.webp 480w, https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero-960.webp 960w, https://bnotescoffee.com/images/ai/coffee-scale-thermometer-buying-guide-hero.webp 1408w" sizes="100vw" alt="木質吧台上咖啡電子秤與探針溫度計的特寫，秤面上放著手沖濾杯，數字顯示清晰，畫面無品牌文字、無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">器材素養</div>
+    <div class="article-h1"    role="heading" aria-level="1">被低估的穩定器：咖啡電子秤與溫度計的選購科學</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 10 分鐘閱讀</span>
+    <span>📝 約 3,890 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/gear">器材素養</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">被低估的穩定器：咖啡電子秤與溫度計的選購科學</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">被低估的穩定器：咖啡電子秤與溫度計的選購科學</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 10 分鐘</span></div></div>
+<p>你有沒有遇過這種事：食譜寫得清清楚楚，粉量、水量、時間都照著做，味道卻一天一個樣。問題常常不在你手不穩，而是你根本沒有工具能告訴你「今天和昨天差在哪裡」。電子秤和溫度計就是做這件事的：它們不會讓咖啡自動變好喝，但會讓每一次沖煮都留下可以比較的數字。</p>
+<p>問題是，器材頁面上的數字寫得一個比一個漂亮，卻不是每個數字都和你想的一樣。這篇不排名次、不比價格，我們只做一件事：教你讀懂規格——哪些數字有用、哪些數字要連同它的適用條件一起看、哪些數字原廠根本沒公布，看到時該怎麼想。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先看懂規格，再決定要不要花錢升級</strong><p>先講結論：電子秤先看解析度、最大秤重和反應跟不跟得上你的注水；溫度計先看精度有沒有寫明適用範圍、反應時間有沒有原廠出處。規格寫得越敢附條件的，通常越值得信任。</p><ul><li>解析度是「顯示到多細」，不等於「量得有多準」，兩個數字要分開看</li><li>流速顯示和自動計時是幫你練手感的功能，不是每個人都需要</li><li>原廠沒公布的數字就當它不存在，不要拿賣場文案來補</li></ul></div>
+
+<h2>電子秤先看三件事：顯示多細、能秤多重、重不重複</h2>
+<p>第一個詞是解析度（秤能顯示的最小刻度，也就是數字跳動的最小單位）。咖啡秤常見的解析度是零點一克，意思是螢幕上的數字以零點一克為單位跳動。但請注意：顯示到零點一克，不保證每次量出來的都是真實重量。就像手錶顯示到秒，不代表它走得準。</p>
+<p>所以要配著看第二個觀念：重複性（同一個東西放上去量好幾次，結果有多一致）。原廠規格表裡如果同時列出解析度和重複性，代表它願意為「量了又量還是一樣」背書。第三件事是最大秤重：手沖壺加水加下壺，重量會一路往上疊，先想清楚你最重的組合是什麼，再看秤裝不裝得下，別買回家才發現超重跳警告。</p>
+<p>還有一個很容易被廣告混過去的數字：最小偵測重量。有的秤解析度寫得很細，但太輕的東西放上去它根本沒反應。原廠有寫就照原廠的看；沒寫，就別自己猜。</p>
+
+<h2>反應速度與流速顯示：幫你練手感，不是裝飾品</h2>
+<p>沖手沖的時候，你眼睛看著秤，心裡想的是「我剛剛倒水倒得快不快」。反應跟得上的秤，數字會幾乎同步地跟著水流動；反應慢的秤，你停手了數字還在爬，你就會忍不住多倒一點，下一壺又修正過頭。原廠多半不會直接公布秤的反應時間（我們查的幾款都沒有），所以這一項在家只能靠使用感受判斷，這也是它該被老實寫成「原廠未公布」的原因。</p>
+<p>流速顯示（每秒增加了幾克水，幫你看注水快慢的功能）是進階版的同一件事：它把「感覺倒得有點快」變成看得見的變化，練繞圈注水時特別有用。有的機型把它做成獨立模式，有的和計時、重量一起同框顯示。下表把幾款常見機型的原廠規格並排，全部數字都回到原廠產品頁查核；原廠沒寫的，我們就照實寫沒寫。</p>
+<table class="spec-table"><thead><tr><th>機型（原廠規格）</th><th>解析度</th><th>最大秤重</th><th>重複性</th><th>流速顯示</th></tr></thead><tbody>
+<tr><td>Acaia Pearl</td><td>0.1 g</td><td>2,000 g</td><td>0.1 g</td><td>原廠模式清單未列流速模式</td></tr>
+<tr><td>Acaia Pearl Model S</td><td>0.1 g</td><td>3,000 g</td><td>0.1 g</td><td>有，即時流速顯示</td></tr>
+<tr><td>Acaia Lunar</td><td>0.1 g（另有 0.01 g 高解析選項）</td><td>2,000 g</td><td>0.1 g</td><td>原廠產品頁未特別標示</td></tr>
+<tr><td>TIMEMORE Basic 2.0</td><td>0.1 g 起量測</td><td>2,000 g</td><td>原廠未公布</td><td>有，流速測試功能（原廠用語）</td></tr>
+</tbody></table>
+<p>讀這張表的方法很簡單：先看你缺的是哪一格。如果你只沖手沖、從不看流速，那有沒有流速模式對你完全不重要；如果你在練義式，秤放不放得進滴水盤、身高會不會卡住杯子，反而比規格表上的任何數字都先決定。順帶一提，市面上另一類常見品牌如 Felicita，我們這次查不到可定位的原廠規格頁，因此不把它的數字放進表裡——查不到原廠出處的規格，我們寧可不寫。</p>
+
+<h2>溫度計看兩件事：誤差有沒有附條件、反應有沒有出處</h2>
+<p>溫度計的規格讀法和秤很像，關鍵一樣是「條件」。先看精度（量測值和真實溫度之間，最大可能差多少）。好的原廠寫法會連範圍一起給：例如 ThermoWorks 的 Thermapen ONE，原廠標示在最常用的那段溫度範圍內誤差較小、超出那段範圍誤差放寬，而且附可追溯的校正證書。這種「敢寫條件」的標示，比只寫一個漂亮誤差數字、卻不說在哪段溫度成立的，更值得信。</p>
+<p>再看反應時間（探針放進熱水後，多久能顯示到接近真實溫度）。Thermapen ONE 的原廠數字是約一秒，關鍵在於這是原廠規格表上明寫的項目。反過來，很多平價探針溫度計和壺嘴溫度計，賣場頁面寫著「快速測溫」，原廠規格表卻找不到反應時間——這種就只能當廣告詞，不能當規格。挑溫度計時可以照這個順序檢查：</p>
+<ol><li>先找原廠規格表，確認精度有沒有寫明適用範圍。</li><li>再找反應時間，有原廠數字才算數，沒有就當原廠未公布。</li><li>最後看防水等級有沒有正式標示（例如 IP67 這類國際防護等級代號，代表防塵且可短時間浸水的測試結果），只寫「防水設計」四個字的，先打個問號。</li></ol>
+<p>還有一件比買哪一支更重要的事：量哪裡。探針插在壺裡量到的是壺裡的水溫；水一離開壺、接觸到空氣和濾杯，就會開始降溫。所以固定在同一個位置量、每次都同一個量法，你的紀錄才比得下去。工具的任務是讓你每次量的都是同一件事，不是給你一個看起來很精確的錯覺。</p>
+
+<h2>防水這件事：寫等級的才算數，寫感覺的先保留</h2>
+<p>吧台上最常弄濕秤的不是意外，是日常：下壺溢水、濾杯滴漏、沖完隨手一放。於是每台秤都說自己防水，但說法差很多。有的原廠只寫「防水表面」或「防潑水設計」，沒有給國際防護等級；有的溫度計則明寫 IP67，連測試條件都有標準可查。這兩種寫法不能混為一談：前者是描述，後者是規格。</p>
+<p>實務上這樣自保就夠了：第一，買之前先查原廠有沒有公布防護等級，沒公布就當它只能防潑濺。第二，不管等級多高，充電孔和按鍵縫都是弱點，秤面有水先擦乾再充電。第三，矽膠墊不只是防滑，也能隔熱和擋下第一波溢水，原廠有附就用，別嫌它醜收進抽屜。把秤當成「怕水的電子產品」來照顧，通常比研究它能泡多久更實際。</p>
+
+<h2>回到你的吧台：照沖煮方式挑，不照廣告挑</h2>
+<p>最後把選購順序排出來，照著走就不容易買錯。主攻手沖的你：先確認最大秤重裝得下你最重的組合，再看反應跟不跟得上注水，想練注水穩定度再考慮流速顯示；溫度計則先求量法固定，精度有原廠出處的優先。主攻義式的你：先量滴水盤的空間和杯高，秤進不去，再好的規格都用不上；再看自動計時和自動歸零這類省步驟的功能合不合你的流程。</p>
+<p>還在用廚房秤和甩一甩的溫度計的新手，也不用急著一次買齊。先買一台規格透明的秤，把粉量和水量固定下來沖兩週，你會發現味道的起伏變小了；等你開始好奇「水溫差一點點，味道真的有差嗎」，再補一支規格查得到的溫度計。器材是一格一格補的，順序對了，每一格都買得心安。想把整套器材邏輯接起來，可以接著看<a href="/articles/home-espresso-machine-buying-framework">家用義式機選購框架</a>，以及買回家之後的<a href="/articles/coffee-equipment-cleaning-bible">咖啡器材清潔完全指南</a>。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">解析度 0.1 克，是不是就代表量得很準？</summary><div class="faq-answer"><p>不是。解析度只代表螢幕顯示到多細；準不準要看原廠有沒有同時公布重複性等項目。同一個重量量好幾次結果都一致，才是你每天沖煮真正需要的穩定。</p></div></details><details class="faq-item"><summary class="faq-question">秤的反應時間為什麼查不到？</summary><div class="faq-answer"><p>因為多數咖啡秤原廠沒有公布這個項目。我們查核的機型都未在原廠規格表列出反應時間，因此文中只做定性描述，不引用賣場或部落格的秒數當規格。</p></div></details><details class="faq-item"><summary class="faq-question">流速顯示有必要嗎？</summary><div class="faq-answer"><p>看你在練什麼。它把注水快慢變成看得見的數字，練手沖繞圈時很有幫助；但如果你沖煮已經穩定、也不做紀錄比較，它就只是多一個畫面，不是必需品。</p></div></details><details class="faq-item"><summary class="faq-question">溫度計寫「快速測溫」就可以信嗎？</summary><div class="faq-answer"><p>先找原廠規格表。像 Thermapen ONE 這類產品會明寫反應時間與精度範圍；只在賣場文案寫形容詞、原廠查不到數字的，就當作原廠未公布，不要拿來比較。</p></div></details><details class="faq-item"><summary class="faq-question">秤寫防水，就可以直接沖水洗嗎？</summary><div class="faq-answer"><p>不建議。原廠若未公布正式防護等級，「防水」多半只是防潑濺的描述。日常以擦拭清潔為主，充電孔保持乾燥，矽膠墊照常用，這樣最保險。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://acaia.co/products/pearl-model-s" target="_blank" rel="noopener">Acaia 官方產品頁：Pearl Model S（含 Pearl 對照表）</a> — Pearl 解析度 0.1 g、最大秤重 2,000 g、重複性 0.1 g；Pearl Model S 最大秤重 3,000 g、即時流速顯示與 Flowrate 模式；查核日期 2026-12-03。</li>
+<li><a href="http://acaia.co/products/lunar_2021?srsltid=AfmBOoo6GTOmZ1sox3K-34fNu5YifMU0bCKw8i4ZENtOYIfoGRacMJ4-" target="_blank" rel="noopener">Acaia 官方產品頁：Lunar</a> — 原廠述 Lunar 為防水陽極氧化鋁機身、為義式沖煮設計；規格（解析度 0.1 g／高解析選項 0.01 g、最大秤重 2,000 g、重複性 0.1 g）見同站規格對照；查核日期 2026-12-03。</li>
+<li><a href="https://cdn.acaia.co/web/doc/manuals/pearl/manual/Pearl_MAN_AE7F0906_EN.pdf" target="_blank" rel="noopener">Acaia 官方手冊：Pearl</a> — 規格表：最大秤重 2,000 g、最小重量 0.1 g、解析度 0.1 g、重複性 0.1 g；查核日期 2026-12-03。</li>
+<li><a href="https://www.timemore.com/products/timemore-basic-2-0-electronic-espresso-scale-with-timer?_pos=12&_sid=709c0e6be&_ss=r" target="_blank" rel="noopener">TIMEMORE 官方產品頁：Basic 2.0 Electronic Espresso Scale</a> — 原廠述量測自 0.1 g 至 2 kg、最小偵測重量 0.5 g、具自動計時與流速測試功能、秤面防水（未公布 IP 等級）；查核日期 2026-12-03。</li>
+<li><a href="https://www.thermoworks.com/products/thermapen-one?tw=LEXI" target="_blank" rel="noopener">ThermoWorks 官方產品頁：Thermapen ONE</a> — 反應時間 1 秒；精度 ±0.3 °C（−20 至 120 °C 範圍）、其餘範圍 ±1.0 °C；量測範圍 −50 至 300 °C；IP67；附 NIST 可追溯校正證書；查核日期 2026-12-03（查核時原廠同網址已改版為後繼機型頁面，ONE 規格以原廠規格表紀錄為準）。</li>
+</ol><p class="ref-note">本文規格以原廠產品頁與官方手冊為準；原廠未公布之項目（各秤反應時間、TIMEMORE 重複性與 IP 等級、Acaia 之 IP 等級、Felicita 全規格）均於文中與查證紀錄中明示，不引用零售商數字充當規格。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/grinder-burr-science-guide"><span class="related-kicker">器材科學</span><span class="related-card-title">磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味</span></a><a class="related-card" href="/articles/home-espresso-machine-buying-framework"><span class="related-kicker">選購框架</span><span class="related-card-title">家用義式機選購框架：加熱系統、泵壓與預浸，先懂這三件再看價格</span></a><a class="related-card" href="/articles/coffee-equipment-cleaning-bible"><span class="related-kicker">清潔保養</span><span class="related-card-title">你的磨豆機，上次清潔是什麼時候？</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
