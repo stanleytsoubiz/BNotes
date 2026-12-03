@@ -47,6 +47,7 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 
 - SCA tasting vocabulary: https://bnotescoffee.com/articles/sca-tasting-vocabulary-guide
 - SCA flavor wheel guide: https://bnotescoffee.com/articles/sca-flavor-wheel-complete-guide
+- Coffee sweetness perception (aroma-induced sweetness, sucrose loss in roasting, retronasal olfaction): https://bnotescoffee.com/articles/coffee-sweetness-perception-guide
 - Home cupping for beginners: https://bnotescoffee.com/articles/home-cupping-beginner-guide
 - Coffee acidity: https://bnotescoffee.com/articles/coffee-acidity-complete-science
 - Caffeine science: https://bnotescoffee.com/articles/caffeine-complete-science
@@ -76,6 +77,8 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 - V60 vs Kalita filter geometry: https://bnotescoffee.com/articles/v60-vs-kalita-filter-geometry
 - Grinder comparison: https://bnotescoffee.com/articles/grinder-6models-comparison-2026
 - Coffee equipment cleaning: https://bnotescoffee.com/articles/coffee-equipment-cleaning-bible
+- Coffee scale and thermometer buying science (readability, repeatability, flow rate, thermometer accuracy): https://bnotescoffee.com/articles/coffee-scale-thermometer-buying-guide
+- Dripper flow comparison (V60 vs Kalita Wave vs Origami): https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami
 - Grinder burr science (flat vs conical, particle size distribution): https://bnotescoffee.com/articles/grinder-burr-science-guide
 - Home espresso machine buying framework: https://bnotescoffee.com/articles/home-espresso-machine-buying-framework
 - Gear page: https://bnotescoffee.com/gear.html
