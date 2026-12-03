@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>杯測師養成：Q Grader 制度、校正機制與日常校準訓練 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="Q Grader 不是比誰舌頭厲害，而是比誰的分數對得齊全世界的標準。這篇用白話講清：證照由 CQI 創立、2025 年起改由 SCA 經營、六天九項評量全過才發照；舊制「校正」如何在三年到期時用三場杯測對答案；以及一般玩家如何把校正邏輯變成在家的日常校準訓練。">
+<meta name="keywords" content="Q Grader,杯測師,校正,Calibration,咖啡鑑定師,CQI,SCA,CVA,杯測校準,三角測驗,證照續照,感官校準">
+<meta property="og:title" content="杯測師養成：Q Grader 制度、校正機制與日常校準訓練">
+    <meta property="og:description" content="Q Grader 不是比誰舌頭厲害，而是比誰的分數對得齊全世界的標準。這篇用白話講清：證照由 CQI 創立、2025 年起改由 SCA 經營、六天九項評量全過才發照；舊制「校正」如何在三年到期時用三場杯測對答案；以及一般玩家如何把校正邏輯變成在家的日常校準訓練。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional"></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="杯測師養成：Q Grader 制度、校正機制與日常校準訓練 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="Q Grader 不是比誰舌頭厲害，而是比誰的分數對得齊全世界的標準。這篇用白話講清：證照由 CQI 創立、2025 年起改由 SCA 經營、六天九項評量全過才發照；舊制「校正」如何在三年到期時用三場杯測對答案；以及一般玩家如何把校正邏輯變成在家的日常校準訓練。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"杯測師養成：Q Grader 制度、校正機制與日常校準訓練","description":"Q Grader 不是比誰舌頭厲害，而是比誰的分數對得齊全世界的標準。這篇用白話講清：證照由 CQI 創立、2025 年起改由 SCA 經營、六天九項評量全過才發照；舊制「校正」如何在三年到期時用三場杯測對答案；以及一般玩家如何把校正邏輯變成在家的日常校準訓練。","url":"https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html","datePublished":"2026-12-03T00:00:00+08:00","dateModified":"2026-12-03T17:03:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html"},"keywords":"Q Grader,杯測師,校正,Calibration,咖啡鑑定師,CQI,SCA,CVA,杯測校準,三角測驗,證照續照,感官校準","citation":["Specialty Coffee Association. Education — Q Grader (sca.coffee/education/q-grader).","SCA & CQI. The Specialty Coffee Association and the Coffee Quality Institute Announce Historic Partnership (2025-04-22, sca.coffee).","Coffee Quality Institute. Q Grader Calibration and Recertification Policy and Procedures, v4.6 (March 2020).","Specialty Coffee Association. The SCA Officially Adopts CVA Descriptive and Affective Assessments as New Cupping Standards (sca.coffee).","Specialty Coffee Association. Coffee Value Assessment (sca.coffee/value-assessment).","SCA Education. How to Prepare for the Q Grader Course (education.sca.coffee)."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "感官與品飲",
+      "item": "https://bnotescoffee.com/category/sensory"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "杯測師養成：Q Grader 制度、校正機制與日常校準訓練",
+      "item": "https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Q Grader 現在到底是 CQI 還是 SCA 發的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "現在是 SCA。Q Grader 由 CQI 創立並經營多年，但 SCA 與 CQI 在 2025 年 4 月宣布合作，自 2025 年 10 月 1 日起 Q Grader 計畫改由 SCA 經營、CQI 不再參與營運，新版證照以 CVA 評鑑框架為核心。2025 年 10 月之前拿到的 Q Arabica／Q Robusta 證照是舊制 CQI 核發，官方有提供轉換銜接安排。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Q Grader 考試考幾天、幾項？沒全過怎麼辦？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "依 SCA 現行課程頁：連續六天，共九項評量（八項實作加一項筆試），每一項在課程期間有兩次機會，九項全部通過才能取得證照；從 2026 年起，個別實作評量在課後另開放第三次機會。坊間流傳的舊制項目數與及格分數屬於 CQI 時期版本，本文不引用未經現行官方頁面確認的數字。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "「校正」跟重新考一次有什麼不同？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目的不同。考試是確認你「會不會評」，校正是確認你的評分「還跟不跟得上群體標準」。舊制 CQI 的校正是一天、三場杯測的對答案活動，在證照到期前後六個月的窗口內完成；新制 SCA 則改以持續專業發展作為三年續照的方式，同樣不需要重上完整六天課程。兩者的共同點是：證照會過期，判斷要定期被確認。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "不是從業人員，學這套校正概念有什麼用？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "用在檢查自己的判斷有沒有漂移。你不需要證照，但可以借三個動作：固定一支參考豆當標準答案、盲測時先寫分再對答案、把每次偏差記下來回溯。這會讓你的品飲筆記從「今天覺得好喝」進步到「跟我上個月的基準比，差在哪裡」——這正是專業制度在做的事，只是規模不同。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在家校準訓練要多久做一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沒有官方規定，這是家庭版的編輯建議：每月一次完整練習（參考樣對照＋三角盲測＋紀錄回顧）就足夠。專業制度是三年校正一次，因為校準的目的是抓長期漂移、不是追求短期表現；做得太頻繁，舌頭疲勞反而讓紀錄失真。其餘時間正常喝、正常記筆記即可。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-03T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-03T17:03:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="感官與品飲" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="14 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="感官與品飲工具" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.webp" srcset="https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero-480.webp 480w, https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero-960.webp 960w, https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.webp 1408w" sizes="100vw" alt="杯測校正場合的長桌上整齊排列著編號的白色杯測碗與評分表，旁邊放著杯測匙與熱水壺，其中一排杯子貼著盲測用的數字貼紙，光線明亮乾淨，無品牌文字無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">感官與品飲工具</div>
+    <div class="article-h1"    role="heading" aria-level="1">杯測師養成：Q Grader 制度、校正機制與日常校準訓練</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 14 分鐘閱讀</span>
+    <span>📝 約 5,790 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/sensory">感官與品飲</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">杯測師養成：Q Grader 制度、校正機制與日常校準訓練</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">杯測師養成：Q Grader 制度、校正機制與日常校準訓練</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 14 分鐘</span></div></div>
+<p>同一支咖啡，在台北被打 86 分、在首爾被打 82 分，交易還做不做？咖啡是農產品，產地、買家、烘豆師隔著半個地球，彼此能成交，靠的就是一套讓「分數」跨國對得起來的制度——而撐起這套制度的人，叫 Q Grader（咖啡品質鑑定師）。這篇要談的不是他們多會喝，而是更少人講的那一面：這張證照怎麼考、考上之後為什麼還要定期「校正」、以及一般玩家怎麼把校正的邏輯偷回家，變成自己的日常校準訓練。</p>
+<p>先把分工講清楚：如果你還沒在家做過杯測，先看<a href="/articles/home-cupping-beginner-guide">在家杯測入門</a>，那篇帶你把第一次杯測的桌子擺好；個人的味覺穩定度怎麼練，我們在<a href="/articles/cup-tasters-palate-training-guide">感官訓練篇</a>談過。這一篇不教沖煮動作、也不重複個人訓練，而是往上一層：看制度如何讓一群人的舌頭「對齊同一個標準答案」，而你又如何借用同一個邏輯，檢查自己的判斷有沒有漂移。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：Q Grader 的核心不是天賦，是「可被校正的舌頭」</strong><p>Q Grader 是國際認可的咖啡評鑑證照，重點不在喝得多厲害，而在於你的分數能不能跟全世界其他持照者對得起來。所以它有三個設計：考試全項都要過、證照只有三年效期、到期前要用校正或持續進修證明你的判斷沒有漂移。把這套「對齊標準答案」的邏輯搬回家，就是一般玩家最值得學的校準訓練。</p><ul><li>制度現況：Q Grader 由 CQI 創立，2025 年 10 月起改由 SCA 經營，考試改以 CVA 評鑑框架為核心</li><li>校正的意義：不是重學，而是定期檢查你的評分跟群體標準差了多少，差太多就得修正</li><li>家庭版做法：固定一支參考樣、盲測找差異、把每次偏差寫下來回溯——借的是邏輯，不是官方課程</li></ul></div>
+
+<h2>先更新一個現況：Q Grader 現在是 SCA 在管</h2>
+<p>很多人還停留在「Q Grader 是 CQI（Coffee Quality Institute，咖啡品質研究所）發的證照」——這句話曾經完全正確。Q 制度由 CQI 創立並經營了二十年左右，分成評阿拉比卡的 Q Arabica 與評羅布斯塔的 Q Robusta 兩條軌道，是咖啡業界最廣為人知的評鑑證照。</p>
+<p>但制度在 2025 年換了管家。SCA（Specialty Coffee Association，精品咖啡協會）與 CQI 在 2025 年 4 月共同宣布合作：自 2025 年 10 月 1 日起，Q Grader 計畫由 SCA 接手經營與進化，CQI 不再參與 Q Grader 的營運；新版證照改以 SCA 的 CVA（Coffee Value Assessment，咖啡價值評鑑）為核心框架。原本持有 Q Arabica／Q Robusta 證照的人，官方有給轉換銜接的安排。所以今天你去查「Q Grader 課程」，看到的會是 SCA 的課程頁——這不是山寨，是現行正本。寫這一段是想先示範本篇的態度：制度會變，查證要回到官方現行頁面，不能憑舊印象寫。</p>
+
+<h2>考什麼：六天、九項評量，全部要過</h2>
+<p>依 SCA 現行 Q Grader 課程頁，課程連續六天，內容圍繞感官評鑑、杯測與生豆分級，並以 CVA 的四個面向——物理（生豆外觀、瑕疵、水分等）、描述（香氣與風味的客觀記錄）、情感（品質印象評分）、外在資訊（產地、認證等杯外資訊）——組織評量。評量共九項：八項實作評量加一項筆試，每一項在課程期間有兩次機會，而且九項全部通過才能拿到證照（SCA 官方課程頁）。從 2026 年起，個別實作評量在課後還開放第三次機會。</p>
+<p>九項實作大致在考這幾種能力（依 SCA 官方備考頁）：</p>
+<table><thead><tr><th>評量類型</th><th>白話說在考什麼</th></tr></thead><tbody><tr><td>物理評量（生豆分級）</td><td>看生豆、數瑕疵、量水分與豆目大小，判斷這批豆的物理品質</td></tr><tr><td>描述式評量</td><td>把喝到的香氣、風味、口感用標準語言客觀記錄下來，不帶個人好惡</td></tr><tr><td>情感式評量</td><td>在描述之外，給出「品質印象」的評分——這杯到底好到什麼程度</td></tr><tr><td>三角測驗</td><td>三杯裡有兩杯相同、一杯不同，盲喝找出不一樣那杯，考的是分辨力下限</td></tr><tr><td>嗅覺類別、主要味覺溶液</td><td>辨認標準香氣類別，以及酸、甜等基本味覺溶液的種類與強度</td></tr><tr><td>烘焙問題、杯測技能</td><td>喝出樣品烘焙有沒有出問題，並在整場杯測中維持專注與規範動作</td></tr></tbody></table>
+<p>看出來了嗎？這些項目沒有一項在考「你覺得好不好喝」。考的是：給你一個已知標準，你的判斷能不能落在標準附近。這就是「校正」概念第一次出現的地方——它不是考完試才有的東西，而是整套制度的地基。</p>
+
+<h2>校正是什麼：證照為什麼會「過期」</h2>
+<p>人的味覺會漂移（你的判斷會隨經驗、健康、飲食習慣慢慢偏離原本的基準），這不是態度問題，是生理事實。Q 制度的回應很直接：證照有三年效期，到期要證明自己還對得齊標準，才准續照。</p>
+<p>舊制 CQI 的作法，就是本篇標題裡的「校正（Calibration）」。依 CQI 公布的《Q Grader Calibration and Recertification Policy》（v4.6，2020 年），舊制證照效期為 36 個月，持照者要在到期前後各六個月的一年窗口內完成校正測試：由合格講師主持、為期一天，內容是先做一場參考杯測對答案，再進行三場正式杯測、每場六款咖啡（分別涵蓋水洗中南美、非洲或亞洲、以及日曬處理的咖啡），三場中至少兩場達到及格門檻（校正評分 86 分以上）並正確回報瑕疵，才算續照成功。沒過可以重測一次；再沒過，就得走更完整的重新認證（Recertification），拖太久的人甚至要整門課重上。注意這個設計的用詞：它不假設你「退步了」，它只檢查一件事——你給的分數，跟同場其他杯測師給的分數，還對不對得起來。</p>
+<p>新制 SCA 的續照方式換了語言：SCA 課程頁寫明，證照效期三年，續照透過「持續專業發展（continued professional development）」完成，且不需要重上完整的六天課程。形式從「回來考一場校正」轉向「持續進修」，但背後的邏輯沒有變：這張證照不是考到就永久有效，制度預設你的判斷需要被定期確認。</p>
+
+<h2>分數為什麼能跨國比較：先有標準協議，才有標準答案</h2>
+<p>校正要有「標準答案」，標準答案要先有「標準做法」。杯測桌上那一套——每杯用多少粉、多少水、幾度——就是 SCA 的杯測標準在管的。SCA 在 2024 年正式採用 CVA 三份標準取代 2004 年的舊杯測協議，其中 SCA-102 管樣品製備與品飲 mechanics（做法本身）：每 150 ml 杯容量用 8.25 克咖啡、注水溫度 93°C（±3°C）、粉先聞乾香、靜置數分鐘後破渣撈浮沫、降到約 70°C 開始品飲（SCA 官方標準與 CVA 頁面）。條件全部鎖死，你我的差異才只剩下舌頭——這正是可以被校正的前提。</p>
+<p>分數語言也要對齊。傳統 SCA 杯測表把一支咖啡評成一百分制總分，業界與本站的定版分帶是：80–84.99 分 Very Good、85–89.99 分 Excellent、90 分以上 Outstanding，80 分是精品等級的門檻。CVA 上路後，評鑑從「一張表一個總分」擴充為物理、描述、情感、外在四份表並行，但舊表累積的分數語言至今仍是市場溝通的共同貨幣——你在咖啡袋上看到的 86 分、88 分，指的就是這套語言。想把風味詞彙那一側補齊，可以接著看<a href="/articles/sca-flavor-wheel-complete-guide">SCA 風味輪使用指南</a>。</p>
+
+<h2>把校正搬回家：日常校準訓練（家庭版）</h2>
+<p>先講清楚界線：下面這套練習是我們把制度的校正邏輯轉譯成的家庭版設計，不是 CQI 或 SCA 的官方課程內容，官方也沒有公布什麼「日常訓練菜單」。它的骨架只有三件事：準備一個你信任的參考答案、定期盲測比對、把偏差寫下來。做法如下：</p>
+<ol><li><strong>先釘住一支參考樣：</strong>挑一支你喝過很多次、風味穩定的豆子當「家用標準樣」，每次練習都用同一套條件沖它（就用 SCA-102 的粉水比與水溫當固定條件）。它就是你的標準答案本體——校正的第一步，永遠是先有一個不動的對照。</li><li><strong>三角盲測找差異：</strong>兩杯參考樣、一杯另一支豆（或同一支豆改一個變因，例如水溫），請家人編號打亂，你只回答「哪一杯不一樣」。這正是 Q 考試與校正都在用的三角邏輯：在家版不用湊滿回合數，先求你能穩定找出差異杯、並說得出差在哪裡。</li><li><strong>先寫分，再對答案：</strong>喝新豆子之前，先盲喝參考樣並寫下你給它的描述與分數，再翻出你過去給它的紀錄比對。如果同一支豆在你筆下忽高忽低，先別懷疑豆子——那是你的基準在漂移，這正是專業校正要抓的東西。</li><li><strong>建一本偏差紀錄：</strong>每次練習只記三欄：日期、我給的分數或描述、跟參考答案差在哪。一個月回頭看一次，你會看出自己的固定偏差（例如永遠把酸質打太高、或對發酵感特別寬容）。知道自己的偏差方向，比多喝十支豆更能讓判斷變準。</li><li><strong>定期重跑，不要天天測：</strong>校準是定期健檢，不是每日作業。給自己一個固定節奏（例如每月一次完整的參考樣＋三角練習），其餘時間就好好喝咖啡。制度三年才校正一次，道理一樣：頻率太高只會疲勞，疲勞的舌頭給不出可信的答案。</li></ol>
+<p>這套練習不需要任何證照門檻，也不會讓你變成 Q Grader——它給你的是同一個工作習慣：不信任「我覺得」，只信任「我跟標準對過了」。</p>
+<p>最後留一句話：Q Grader 最值得學的，從來不是那張證照，而是他們對待自己舌頭的態度——預設它會漂移，所以定期校正。你把這個態度帶回家，你的品飲筆記就已經比大多數人可靠了。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">Q Grader 現在到底是 CQI 還是 SCA 發的？</summary><div class="faq-answer"><p>現在是 SCA。Q Grader 由 CQI 創立並經營多年，但 SCA 與 CQI 在 2025 年 4 月宣布合作，自 2025 年 10 月 1 日起 Q Grader 計畫改由 SCA 經營、CQI 不再參與營運，新版證照以 CVA 評鑑框架為核心。2025 年 10 月之前拿到的 Q Arabica／Q Robusta 證照是舊制 CQI 核發，官方有提供轉換銜接安排。</p></div></details><details class="faq-item"><summary class="faq-question">Q Grader 考試考幾天、幾項？沒全過怎麼辦？</summary><div class="faq-answer"><p>依 SCA 現行課程頁：連續六天，共九項評量（八項實作加一項筆試），每一項在課程期間有兩次機會，九項全部通過才能取得證照；從 2026 年起，個別實作評量在課後另開放第三次機會。坊間流傳的舊制項目數與及格分數屬於 CQI 時期版本，本文不引用未經現行官方頁面確認的數字。</p></div></details><details class="faq-item"><summary class="faq-question">「校正」跟重新考一次有什麼不同？</summary><div class="faq-answer"><p>目的不同。考試是確認你「會不會評」，校正是確認你的評分「還跟不跟得上群體標準」。舊制 CQI 的校正是一天、三場杯測的對答案活動，在證照到期前後六個月的窗口內完成；新制 SCA 則改以持續專業發展作為三年續照的方式，同樣不需要重上完整六天課程。兩者的共同點是：證照會過期，判斷要定期被確認。</p></div></details><details class="faq-item"><summary class="faq-question">不是從業人員，學這套校正概念有什麼用？</summary><div class="faq-answer"><p>用在檢查自己的判斷有沒有漂移。你不需要證照，但可以借三個動作：固定一支參考豆當標準答案、盲測時先寫分再對答案、把每次偏差記下來回溯。這會讓你的品飲筆記從「今天覺得好喝」進步到「跟我上個月的基準比，差在哪裡」——這正是專業制度在做的事，只是規模不同。</p></div></details><details class="faq-item"><summary class="faq-question">在家校準訓練要多久做一次？</summary><div class="faq-answer"><p>沒有官方規定，這是家庭版的編輯建議：每月一次完整練習（參考樣對照＋三角盲測＋紀錄回顧）就足夠。專業制度是三年校正一次，因為校準的目的是抓長期漂移、不是追求短期表現；做得太頻繁，舌頭疲勞反而讓紀錄失真。其餘時間正常喝、正常記筆記即可。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://sca.coffee/education/q-grader" target="_blank" rel="noopener">Specialty Coffee Association. Education — Q Grader（SCA 官方課程頁）</a> — 支撐現行制度主張：證照由 SCA 核發、以 CVA 為核心、課程連續六天、九項評量（八項實作＋一項筆試）全過才發照、每項兩次機會、2026 年起實作可有第三次機會、證照效期三年、續照透過持續專業發展且不需重上全程；查核日期 2026-12-03。</li>
+<li><a href="https://sca.coffee/sca-news/2025/4/22/the-specialty-coffee-association-and-the-coffee-quality-institute-announce-historic-partnership-to-provide-better-support-and-education-to-the-coffee-industrynbsp-ng7ff" target="_blank" rel="noopener">SCA & CQI. The Specialty Coffee Association and the Coffee Quality Institute Announce Historic Partnership（2025-04-22，SCA 官方新聞）</a> — 支撐移交主張：自 2025 年 10 月 1 日起 SCA 經營進化版 Q Grader 計畫、CQI 不再參與營運、既有 Q Arabica／Q Robusta 持照者有快速銜接安排；查核日期 2026-12-03。</li>
+<li><a href="https://database.coffeeinstitute.org/api/s3proxy/get/coffee/files/7dz2gv3ws5/Q%20Grader%20Calibration%20%26%20Recertification%20Policy%20v4.6%20March%202020.pdf" target="_blank" rel="noopener">Coffee Quality Institute. Q Grader Calibration and Recertification Policy and Procedures, v4.6（March 2020，CQI 官方資料庫文件）</a> — 支撐舊制校正主張：證照效期 36 個月、校正須於到期前後各六個月窗口內完成、校正為一天活動（一次參考杯測＋三場杯測、每場六款）、至少兩場校正評分達 86 分且瑕疵回報正確才續照、未過可重測一次、再未過須重新認證；文件適用 Q Arabica 與 Q Robusta 兩軌；查核日期 2026-12-03。</li>
+<li><a href="https://sca.coffee/sca-news/sca-new-cva-cupping-standards-7ga28" target="_blank" rel="noopener">Specialty Coffee Association. The SCA Officially Adopts CVA Descriptive and Affective Assessments as New Cupping Standards（SCA 官方新聞）</a> — 支撐標準主張：SCA-102（樣品製備與品飲 mechanics）、SCA-103（描述式）、SCA-104（情感式）三份 CVA 標準正式採用並取代 2004 年杯測協議與表格；查核日期 2026-12-03。</li>
+<li><a href="https://sca.coffee/value-assessment" target="_blank" rel="noopener">Specialty Coffee Association. Coffee Value Assessment（SCA 官方 CVA 頁面）</a> — 支撐 CVA 四面向主張：物理、描述、情感、外在四種評鑑並行，而非單一總分；查核日期 2026-12-03。</li>
+<li><a href="https://education.sca.coffee/how-to-prepare-for-the-q-grader-course" target="_blank" rel="noopener">SCA Education. How to Prepare for the Q Grader Course（SCA 官方備考頁）</a> — 支撐評量類型主張：實作評量涵蓋杯測技能、物理評量（生豆分級）、烘焙問題、描述式、情感式、嗅覺類別、三角測驗、主要味覺溶液與筆試；查核日期 2026-12-03。</li>
+</ol><p class="ref-note">制度現況以 2026-12-03 查核當日的官方頁面為準：Q Grader 已於 2025-10-01 由 CQI 移交 SCA，本文凡涉舊制 CQI 的校正細節（36 個月效期、三場杯測、86 分門檻）均標明為舊制規則，用於解釋「校正」機制的原始設計，不代表現行續照方式。SCA-102 的具體數字（8.25 g／150 ml、93±3°C）依 SCA 標準文件記載，經多個引用該標準的專業來源交叉核對；精品分帶 80／85／90 為本站定版口徑。家庭版校準訓練為編輯依校正邏輯設計的練習，非任何官方課程內容。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/home-cupping-beginner-guide"><span class="related-kicker">感官與品飲入門</span><span class="related-card-title">杯測入門：在家做你的第一次 Cupping</span></a><a class="related-card" href="/articles/cup-tasters-palate-training-guide"><span class="related-kicker">感官訓練</span><span class="related-card-title">Cup Tasters 感官訓練：如何練出更穩定的味覺判斷</span></a><a class="related-card" href="/articles/sca-flavor-wheel-complete-guide"><span class="related-kicker">感官與品飲工具</span><span class="related-card-title">SCA 風味輪使用指南：從中心到外圈，讀懂每一層</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
