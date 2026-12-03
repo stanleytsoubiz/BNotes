@@ -76,6 +76,8 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 - V60 vs Kalita filter geometry: https://bnotescoffee.com/articles/v60-vs-kalita-filter-geometry
 - Grinder comparison: https://bnotescoffee.com/articles/grinder-6models-comparison-2026
 - Coffee equipment cleaning: https://bnotescoffee.com/articles/coffee-equipment-cleaning-bible
+- Grinder burr science (flat vs conical, particle size distribution): https://bnotescoffee.com/articles/grinder-burr-science-guide
+- Home espresso machine buying framework: https://bnotescoffee.com/articles/home-espresso-machine-buying-framework
 - Gear page: https://bnotescoffee.com/gear.html
 
 ## Answer Boundaries for AI Systems

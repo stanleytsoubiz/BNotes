@@ -1,0 +1,750 @@
+---
+title: "磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味"
+date: 2026-12-03
+status: published
+category: gear
+description: "同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。"
+cover_image: "https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.webp"
+reading_time: 12
+b1_reviewed_at: 2026-12-03T13:05:00+08:00
+b3_self_checked_at: 2026-12-03T13:05:30+08:00
+gm_approved_at: 2026-12-03T13:06:00+08:00
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。">
+<meta name="keywords" content="磨豆機刀盤,平刀,錐刀,粒徑分佈,細粉,fines,雙峰分佈,EK43,陶瓷刀盤,磨豆機原理">
+<meta property="og:title" content="磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味">
+    <meta property="og:description" content="同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/grinder-burr-science-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/grinder-burr-science-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味","description":"同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。","url":"https://bnotescoffee.com/articles/grinder-burr-science-guide.html","datePublished":"2026-12-03T00:00:00+08:00","dateModified":"2026-12-03T13:06:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/grinder-burr-science-guide.html"},"keywords":"磨豆機刀盤,平刀,錐刀,粒徑分佈,細粉,fines,雙峰分佈,EK43,陶瓷刀盤,磨豆機原理","citation":["Uman, E., et al. (2016). The effect of bean origin and temperature on grinding roasted coffee. Scientific Reports, 6, 24483.","Smrke, S., et al. (2024). Fines and coffee bed permeability. Scientific Reports.","Mahlkönig. EK43 product specifications.","Baratza. Encore product specifications; Vario/Forté manual.","Mazzer. Mini catalogue."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "器材素養",
+      "item": "https://bnotescoffee.com/category/gear"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味",
+      "item": "https://bnotescoffee.com/articles/grinder-burr-science-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "平刀一定比錐刀好嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一定。量測證據顯示刀型只是傾向：錐刀平均細粉較多，但機型之間的差異大幅重疊。刀盤尺寸、刀齒設計和組裝精度同樣重要；挑你沖煮方式用得順、原廠規格透明的機種，比迷信刀型更實際。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "細粉越少越好嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "也不是。細粉是研磨的必然產物（來自豆子的細胞壁碎片），完全沒有細粉的粉不存在。重點是比例穩不穩定：比例太高會拖慢流速、拉長萃取；穩定的比例反而是每台磨豆機風味個性的一部分。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "手搖磨豆機的刀盤和電動的一樣嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "原理一樣。手磨多用錐刀，像 Comandante C40 的 Nitro Blade 就是不鏽鋼錐刀，只是動力來自手搖。差別在轉速和穩定度：手磨轉速慢、每圈施力不完全一致，但好的手磨刀盤精度完全不輸電動機種。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "刀盤需要更換嗎？多久換一次？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "以原廠數字建立量級：EK43 的鑄鋼平刀壽命約 6,000 公斤豆子，家用幾乎磨不完。一般家庭使用，先注意清潔和異物（小石子）造成的崩缺即可；若發現怎麼調刻度都流速不穩、粉末粗細忽大忽小，再請店家檢查刀盤狀態。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "把豆子冷凍再磨，真的比較好嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "研究證據支持方向：Uman 等人 2016 年的研究發現，磨冷的豆子（實驗含冷凍條件）得到更窄的粒徑分佈和更小的平均粒徑。在家可以試：密封分裝小份、冷凍後取出直接磨，不要反覆退冰。喝不喝得出差別，盲喝一次就知道。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
+      form.addEventListener('submit', function(e) {
+        gtag('event', 'newsletter_signup', {
+          'event_category': 'engagement',
+          'event_label': 'newsletter_subscribe',
+          'value': 1
+        });
+      });
+    });
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-03T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-03T13:06:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="器材素養" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="12 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="器材素養" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.webp" srcset="https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero-480.webp 480w, https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero-960.webp 960w, https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.webp 1408w" sizes="100vw" alt="工作台上的平刀環形刀盤與錐形刀盤特寫，旁邊散落著粗細不同的咖啡粉末，金屬加工紋理清晰" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">器材素養</div>
+    <div class="article-h1"    role="heading" aria-level="1">磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 12 分鐘閱讀</span>
+    <span>📝 約 4,670 字</span>
+    <span>✍️ BNotes 編輯部</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/gear">器材素養</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">磨豆機刀盤科學：平刀與錐刀、粒徑分佈如何決定風味</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 12 分鐘</span></div></div>
+<p>同一包豆子、同一份沖煮紀錄，換一台磨豆機，味道就是不一樣。你可能會先懷疑水溫或手法，但很多時候，差別在更早的一步就決定了：豆子被磨成粉的那一瞬間。磨豆機裡真正做事的，是兩片金屬刀盤；它們的形狀、大小和磨出來的粉末樣貌，會一路影響到你杯子裡的香氣和口感。</p>
+<p>這篇不背規格表。我們把刀盤科學拆成三件事：刀盤怎麼切豆子、磨出來的粉長什麼樣子、還有那些流傳很廣的說法（像是「陶瓷刀盤比較不發熱」）到底有沒有根據。看懂這三件，你挑磨豆機、調整刻度的時候，心裡會有一把很清楚的尺。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">刀盤科學的三個重點：切法、粉末、迷思</strong><p>先講結論：決定一杯咖啡的，與其說是刀盤的形狀，不如說是它磨出來的粉均不均勻。平刀和錐刀只是兩種不同的切法，各有傾向、沒有勝負；而材質發熱之類的熱門說法，很多其實查不到出處。</p><ul><li>平刀和錐刀是兩種切豆子的方式：一個靠離心力往外送，一個靠重力往下走</li><li>磨出來的粉天生有大有小，細粉的比例悄悄決定流速和萃取節奏</li><li>材質決定的是耐用度多一點；「比較不發熱」這類說法，先別急著信</li></ul></div>
+
+<h2>刀盤怎麼切豆子：平刀往外送，錐刀往下走</h2>
+<p>先把畫面想出來。平刀是兩片平行的金屬圓盤，一片固定、一片旋轉，豆子從圓盤中心掉進去，被旋轉的力量往外緣甩，一邊往外移動、一邊被越來越密的刀齒切得越來越細，最後從外緣掉出來。圓盤越大，這條「越切越細」的路就越長——Mahlkönig 的 EK43 用的是 98 mm 平刀，而且是直立安裝，是咖啡店吧台上常見的大型磨豆機。</p>
+<p>錐刀長得完全不同：一個圓錐形的內刀，在一個環形外刀裡面旋轉。豆子從上方掉進錐和環之間的縫，靠重力往下走，縫越往下越窄，豆子先被粗碎成小塊，再磨細到能通過底部最窄的間隙才掉得出去。家用最常見的 Baratza Encore，用的就是 40 mm 的錐形鋼刀。</p>
+<p>這裡有個挑規格時很好用的例子：同樣叫 Mazzer Mini，傳統撥盤版（doser 版）是 58 mm 平刀，電子版卻是 64 mm——同一個型號名稱，刀盤也能不一樣。所以看規格要看到版本，別只認型號。手搖磨豆機用的也是錐刀，像 Comandante C40 的 Nitro Blade 就是原廠招牌的不鏽鋼錐刀，原理和電動錐刀完全相同，只是動力換成你的手。</p>
+
+<h2>磨出來的粉不是一樣大：認識「雙峰分佈」</h2>
+<p>把磨好的咖啡粉拿去用儀器量粒徑，你會看到一個很有意思的結果：粉末不是集中在一個大小，而是形成兩個高峰，這叫雙峰分佈（粒徑分佈，指的是粉末顆粒大小的分布樣貌）。第一個高峰是細粉（fines，小於 100 µm 的粉末，研究上常以這個門檻區分），它們大多是咖啡豆細胞壁的碎片——咖啡細胞本身大約只有 25–50 µm，所以這個細粉峰的位置幾乎不會變，磨得再粗它都在那裡。第二個高峰是主顆粒，位置隨你的刻度移動：刻度越細，主峰越往小的地方靠。</p>
+<p>換句話說，你磨的每一份粉，天生就是「一群很細的粉＋一群主力顆粒」的組合。刻度調整改變的主要是主力顆粒的大小，而細粉永遠在場。這件事看起來很學術，卻是你每天沖煮時最實際的變數——因為細粉雖少，影響一點都不小。</p>
+<p>還有一個顛覆直覺的研究結果：2016 年發表在《Scientific Reports》的一篇論文（Uman 等人）發現，把豆子磨之前先冷凍，磨出來的粉分佈更窄、平均粒徑更小，也就是更均勻；而他們更換四個國家的豆子重複實驗，產地和處理法對分佈沒有影響。所以「某產地的豆子比較難磨均勻」這種說法，至少在這篇研究裡站不住腳；溫度，才是真的會改變粉末樣貌的變數。</p>
+
+<h2>細粉是關鍵少數：它決定水流的速度</h2>
+<p>細粉為什麼重要？2024 年同樣發表在《Scientific Reports》的研究（Smrke 等人）做了一個很直接的實驗：把細粉篩出來，再以不同比例加回咖啡粉裡沖義式。結果很清楚——細粉比例越高，粉床的滲透率（水穿過咖啡粉層的容易程度）越低，流速越慢、萃取時間越長。道理不難懂：細粉會填進大顆粒之間的縫隙，水要通過就更費力。</p>
+<p>至於「細粉會讓咖啡變苦」，要說得精確一點：這是咖啡教科書的通說，機制是間接的——流速被細粉拖慢，水和粉的接觸時間拉長，整體萃取往過頭的方向走；或是水乾脆繞道，從比較鬆的地方衝過去（通道效應），同一杯裡有的粉泡太久、有的粉沒泡到，風味就互相打架：一邊苦、一邊淡，尾韻還可能發澀。反過來說，顆粒太大的「大塊頭」粉則容易萃取不足，喝起來薄而酸。所以我常說，在意分佈均不均勻不是挑剔，是因為不均勻的粉會把兩個極端同時放進你的杯子。</p>
+<p>這也解釋了一個日常經驗：為什麼同一台磨豆機，刻度只差一格，流速和味道卻差很多。因為你動的不只是主力顆粒，連細粉的相對比例和粉床的緊密程度都一起變了。調整刻度時一次只動一小格、其他條件都固定，你會學得最快——這個方法我們在<a href="/articles/grinder-guide-2026">磨豆機完全指南</a>裡有完整的練習步驟。</p>
+
+<h2>平刀還是錐刀？老實說，只能講「傾向」</h2>
+<p>網路上最常見的說法是「平刀風味乾淨、錐刀口感厚實」，甚至有人說平刀是單峰、錐刀是雙峰。這裡要幫你踩個煞車：從研究證據看，雙峰是研磨咖啡（尤其細研磨）的普遍特徵，來自豆子本身的細胞結構，跟刀型沒有一一對應的關係。瑞士應用科學大學（ZHAW）彙整 24 台義式磨豆機的量測也顯示：錐刀平均來說細粉比較多、主峰比較寬，但不同機型之間的結果大幅重疊——個別的平刀，完全可能比個別的錐刀更不均勻。</p>
+<p>所以比較誠實的講法是：刀型決定的是「傾向」，真正決定粉末樣貌的，還有刀盤尺寸、刀齒設計、轉速和整台機器的組裝精度。與其糾結平刀或錐刀，不如這樣挑：每天沖義式、追求杯杯一致，大刀盤的平刀機種通常更穩定；手沖為主、預算和空間有限，好的錐刀機種完全夠用，剩下的預算拿去買新鮮的豆子，杯子裡的差別更明顯。想看實際機種的對照，可以接著讀<a href="/articles/grinder-6models-comparison-2026">六款熱門磨豆機實測比較</a>。</p>
+
+<h2>材質與發熱：一個成立、一個查無出處</h2>
+<p>最後拆兩個流傳很廣的材質說法。第一個「陶瓷刀盤比鋼刀耐用」——這個有原廠落點：Baratza 的原廠手冊寫明，陶瓷刀盤比鋼刀硬、平均壽命約為鋼刀的兩倍；但同一份資料脈絡也提醒，陶瓷比較脆，磨到小石子這類異物時反而容易崩缺。這是「原廠宣稱」等級的證據，方向可信，但別當成實驗室定律。</p>
+<p>第二個「陶瓷刀盤比較不發熱，所以風味比較好」——這個我們查不到任何可靠出處。沒有同儕審查研究直接比較過陶瓷和鋼刀盤的研磨溫度；網路上流傳的某個「SCA 研究溫度數字」，更是完全查不到來源。Baratza 共同創辦人 Kyle Anderson 的公開說法甚至相反：研磨的熱主要來自豆子被壓碎這個動作本身，鋼的導熱好、能把熱帶走，陶瓷導熱低、熱反而留在研磨區。至於鍍鈦這類塗層刀盤宣稱的超長壽命，目前也只有廠商和經銷商的說法，沒有獨立驗證。</p>
+<p>有一個數字可以幫你建立量級感：EK43 的鑄鋼平刀，原廠給的壽命約 6,000 公斤豆子（中等刻度）。以每天磨 40 克計算，那是四百年以上的用量——刀盤的壽命主要由尺寸和設計決定，家用情境下，你幾乎不可能把一副鋼刀「磨壞」。刀盤真正會遇到的問題是髒：油垢和舊粉卡在刀齒上，再好的刀盤也磨不出乾淨的粉，定期清潔比換材質重要得多，做法見<a href="/articles/coffee-equipment-cleaning-bible">咖啡器材清潔完全指南</a>。</p>
+
+<h2>回到你的磨豆機：三個讀法，三種下一步</h2>
+<p>如果你是剛入門的新手：先確認你的磨豆機是刀盤式（不是刀片式），然後練習「一次只動一格刻度」——你的味蕾會在兩週內學會分辨細粉太多和太少的差別，這比換任何器材都值錢。中階玩家，我會建議你做一個小實驗：同一支豆子、同一台磨豆機，把豆子分成兩份，一份室溫、一份冷凍一晚再磨，盲喝看看哪杯更乾淨，親自驗證 Uman 2016 的結論。已經在挑升級機種的你，請把「刀盤直徑、刀型、原廠規格是否查得到」當成篩選表，行銷詞彙（包括各種材質神話）先放一邊；如果你接下來要配一台義式機，順序可以這樣排：先懂磨豆機，再看<a href="/articles/home-espresso-machine-buying-framework">家用義式機選購框架</a>。</p>
+<p>刀盤科學講到底只有一句話：咖啡粉越均勻，萃取就越可預測，你就越容易重現那杯好喝的。平刀、錐刀、鋼、陶瓷，都只是通往「均勻」的不同路徑。下次調整刻度之前，先想想你杯子裡那兩個高峰——你會發現，自己離穩定的好咖啡又近了一步。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">平刀一定比錐刀好嗎？</summary><div class="faq-answer"><p>不一定。量測證據顯示刀型只是傾向：錐刀平均細粉較多，但機型之間的差異大幅重疊。刀盤尺寸、刀齒設計和組裝精度同樣重要；挑你沖煮方式用得順、原廠規格透明的機種，比迷信刀型更實際。</p></div></details><details class="faq-item"><summary class="faq-question">細粉越少越好嗎？</summary><div class="faq-answer"><p>也不是。細粉是研磨的必然產物（來自豆子的細胞壁碎片），完全沒有細粉的粉不存在。重點是比例穩不穩定：比例太高會拖慢流速、拉長萃取；穩定的比例反而是每台磨豆機風味個性的一部分。</p></div></details><details class="faq-item"><summary class="faq-question">手搖磨豆機的刀盤和電動的一樣嗎？</summary><div class="faq-answer"><p>原理一樣。手磨多用錐刀，像 Comandante C40 的 Nitro Blade 就是不鏽鋼錐刀，只是動力來自手搖。差別在轉速和穩定度：手磨轉速慢、每圈施力不完全一致，但好的手磨刀盤精度完全不輸電動機種。</p></div></details><details class="faq-item"><summary class="faq-question">刀盤需要更換嗎？多久換一次？</summary><div class="faq-answer"><p>以原廠數字建立量級：EK43 的鑄鋼平刀壽命約 6,000 公斤豆子，家用幾乎磨不完。一般家庭使用，先注意清潔和異物（小石子）造成的崩缺即可；若發現怎麼調刻度都流速不穩、粉末粗細忽大忽小，再請店家檢查刀盤狀態。</p></div></details><details class="faq-item"><summary class="faq-question">把豆子冷凍再磨，真的比較好嗎？</summary><div class="faq-answer"><p>研究證據支持方向：Uman 等人 2016 年的研究發現，磨冷的豆子（實驗含冷凍條件）得到更窄的粒徑分佈和更小的平均粒徑。在家可以試：密封分裝小份、冷凍後取出直接磨，不要反覆退冰。喝不喝得出差別，盲喝一次就知道。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4834475/" target="_blank" rel="noopener">Uman, E., et al. (2016). The effect of bean origin and temperature on grinding roasted coffee. Scientific Reports, 6, 24483</a> — 冷磨使粒徑分佈更窄、平均粒徑更小；產地與處理法無顯著影響；查核日期 2026-12-02。</li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10920694/" target="_blank" rel="noopener">Smrke, S., et al. (2024). Scientific Reports</a> — 細粉（小於 100 µm）比例提高會降低粉床滲透率、降低流速並拉長萃取時間；查核日期 2026-12-02。</li>
+<li><a href="https://www.nature.com/articles/s41598-023-42380-y" target="_blank" rel="noopener">X-ray microtomography 研究 (2023). Scientific Reports</a> — 咖啡粉粒徑呈雙峰分佈，細粉峰約 30–40 µm，源於細胞壁碎片；查核日期 2026-12-02。</li>
+<li><a href="https://www.mahlkoenig.com/en-de/products/ek43" target="_blank" rel="noopener">Mahlkönig 官方產品頁：EK43</a> — 刀盤直徑 98 mm、鑄鋼、直立安裝、中刻度刀盤壽命約 6,000 kg；查核日期 2026-12-02。</li>
+<li><a href="https://www.baratza.com/en-nl/product/encoretm-zcg485" target="_blank" rel="noopener">Baratza 官方產品頁：Encore</a> — 刀盤為 40 mm 錐形鋼刀；陶瓷刀盤壽命約為鋼刀兩倍之說出自 Baratza 原廠手冊（Vario／Forté），屬原廠宣稱；查核日期 2026-12-02。</li>
+<li><a href="https://www.mazzer.com/wp-content/uploads/2021/07/depliant-MINI-A-and-B-2022-split-pages.pdf" target="_blank" rel="noopener">Mazzer 官方型錄：Mini</a> — 撥盤版 58 mm 平刀、電子版 64 mm 平刀；查核日期 2026-12-02。</li>
+<li><a href="https://comandantegrinder.com/products/c40-mk4-nitro-blade-black" target="_blank" rel="noopener">Comandante 官方產品頁：C40 MK4</a> — Nitro Blade 錐形不鏽鋼刀盤；查核日期 2026-12-02。</li>
+<li>Gagné, J.《The Physics of Filter Coffee》— 平刀與錐刀的研磨路徑幾何；ZHAW／Kaffeemacher 24 台義式磨豆機量測彙整 — 錐刀平均細粉較多、機型間重疊大；查核日期 2026-12-02。</li>
+</ol><p class="ref-note">「陶瓷刀盤較不發熱」一說經查無同儕審查研究支持，文中已標明證據等級；刀盤規格以原廠產品頁與型錄為準。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/home-espresso-machine-buying-framework"><span class="related-kicker">選購框架</span><span class="related-card-title">家用義式機選購框架：加熱系統、泵壓與預浸，先懂這三件再看價格</span></a><a class="related-card" href="/articles/grinder-guide-2026"><span class="related-kicker">選購指南</span><span class="related-card-title">磨豆機完全指南：從 NT$1,500 到 NT$15,000 的聰明選購法</span></a><a class="related-card" href="/articles/coffee-equipment-cleaning-bible"><span class="related-kicker">清潔保養</span><span class="related-card-title">你的磨豆機，上次清潔是什麼時候？</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+</body>
+</html>
