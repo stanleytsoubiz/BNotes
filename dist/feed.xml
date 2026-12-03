@@ -7,7 +7,7 @@
     <link>https://bnotescoffee.com</link>
     <description>讓喜好咖啡的人免費享受與世界沒有落差的專業咖啡知識庫</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:35:45 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:46:39 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://bnotescoffee.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -23,6 +23,15 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <description>檸檬酸、蘋果酸、酒石酸，舌頭真的分得出差別嗎？這篇用白話拆解：純酸味強度其實很接近，差別在質地與走向；在水裡練得出分辨，回到咖啡裡卻連專家都指認不了單一酸種。附三杯對照水與三角測試在家版，一步一步練。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/acid-tasting-training-citric-malic-tartaric-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>咖啡標章判讀：雨林聯盟、公平貿易、有機，包裝上的標章到底保證了什麼</title>
+    <link>https://bnotescoffee.com/articles/coffee-certification-labels-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-certification-labels-guide.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>包裝上的青蛙、有機與公平貿易標章到底保證什麼？這篇逐個拆解雨林聯盟、Fairtrade、有機（USDA／EU／台灣）與 Smithsonian Bird Friendly：各自保證什麼、不保證什麼、誰在驗證、含量門檻是多少（雨林聯盟 90%、有機 95%、Fairtrade 水洗阿拉比卡最低價 2026-12-01 起 US$2.00／lb），以及消費者自己能怎麼查。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-certification-labels-guide-hero.jpg" type="image/jpeg" length="0"/>
   </item>
 
   <item>
@@ -71,6 +80,15 @@
   </item>
 
   <item>
+    <title>手搖磨豆機進階選購：軸承、刀盤與研磨手感，先懂結構再看型號</title>
+    <link>https://bnotescoffee.com/articles/hand-grinder-buying-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/hand-grinder-buying-guide.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>手搖磨豆機的型號表數字很多，但真正決定穩定度的是結構：軸心怎麼固定、刀盤怎麼切、刻度找不找得回來。這篇教你判讀軸承、刀盤型式與材質、刻度步進與容量握感，並以五款主流型號的原廠規格對照示範——原廠沒公布的欄位，就照實標未公布。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/hand-grinder-buying-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
     <title>家用義式機選購框架：加熱系統、泵壓與預浸，先懂這三件再看價格</title>
     <link>https://bnotescoffee.com/articles/home-espresso-machine-buying-framework.html</link>
     <guid isPermaLink="true">https://bnotescoffee.com/articles/home-espresso-machine-buying-framework.html</guid>
@@ -86,6 +104,15 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <description>同一杯拿鐵，在台北、新加坡、吉隆坡和香港茶餐廳是四種日常。這篇用有官方落點的價錢對照台港星馬：星巴克與路易莎的兩種定價、亞坤一套早餐的價錢、ZUS 椰糖拿鐵的活動價，再用各地工資當尺，讀懂價錢背後的咖啡文化。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/latte-price-comparison-taiwan-hongkong-singapore-malaysia-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>杯測師養成：Q Grader 制度、校正機制與日常校準訓練</title>
+    <link>https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html</guid>
+    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Q Grader 不是比誰舌頭厲害，而是比誰的分數對得齊全世界的標準。這篇用白話講清：證照由 CQI 創立、2025 年起改由 SCA 經營、六天九項評量全過才發照；舊制「校正」如何在三年到期時用三場杯測對答案；以及一般玩家如何把校正邏輯變成在家的日常校準訓練。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.jpg" type="image/jpeg" length="0"/>
   </item>
 
   <item>
@@ -167,33 +194,6 @@
     <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
     <description>一杯咖啡有多少咖啡因？EFSA 每日 400mg 安全線怎麼來？半衰期約 5 小時代表什麼？用 USDA、EFSA 與 Drake 等人（2013）的實測數據，把咖啡因一次算清楚。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/caffeine-complete-science-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>咖啡訂閱制完全指南：如何挑選適合你的台灣精品咖啡訂閱服務</title>
-    <link>https://bnotescoffee.com/articles/taiwan-coffee-subscription-guide-2026.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/taiwan-coffee-subscription-guide-2026.html</guid>
-    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-    <description>每個月收到一包精心挑選的新鮮烘焙豆，還附上沖煮建議卡——咖啡訂閱制已成為台灣咖啡愛好者的新選擇。這篇文章整理咖啡訂閱制的選購方法：評估標準、新鮮度與價格怎麼看，幫你挑到適合自己的訂閱服務。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/taiwan-coffee-subscription-guide-2026-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>雲林古坑咖啡農的一天：從採收到杯中，一個百年咖啡鄉的堅持與轉型</title>
-    <link>https://bnotescoffee.com/articles/yunlin-gukeng-coffee-farmer-story.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/yunlin-gukeng-coffee-farmer-story.html</guid>
-    <pubDate>Thu, 05 Nov 2026 00:00:00 GMT</pubDate>
-    <description>古坑，這個台灣最早種植咖啡的鄉鎮，已有超過百年的咖啡種植歷史。這篇深度報導帶你走進一個古坑咖啡農家庭的一天，了解他們如何在氣候變遷與市場競爭中堅守這片土地。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/yunlin-gukeng-coffee-farmer-story-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>台灣咖啡師的 2026：從世界賽場到街角咖啡館，這一年我們看見了什麼？</title>
-    <link>https://bnotescoffee.com/articles/taiwan-barista-2026-annual-review.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/taiwan-barista-2026-annual-review.html</guid>
-    <pubDate>Thu, 15 Oct 2026 00:00:00 GMT</pubDate>
-    <description>2026 年台灣咖啡師年度觀察：從 WBrC 世界賽的實際成績，到在地咖啡師文化的多元發展，記錄台灣咖啡師生態的完整樣貌。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/taiwan-barista-2026-annual-review-hero.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>
