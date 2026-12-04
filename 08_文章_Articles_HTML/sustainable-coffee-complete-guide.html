@@ -370,6 +370,46 @@ footer a{color:var(--coffee-light)}
 }
 </style>
   <meta property="og:description" content="氣候變遷正在威脅全球50%的咖啡產區。我們作為消費者能做什麼？從選購認證豆到咖啡渣再利用，這份永續咖啡完全指南告訴你，每一個微小選擇如何積累成改變。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "什麼是永續咖啡（Sustainable Coffee）？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "永續咖啡是指在種植、採收、後製、運輸和銷售各個環節，盡量降低環境衝擊、確保農民獲得合理報酬、並維護當地生態系的咖啡。通常以第三方認證（雨林聯盟、公平貿易、有機認證）或直接貿易關係作為可信度的依據。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "有機咖啡比較好嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有機認證保證農藥和化肥的限制，對土壤健康和農民的職業暴露風險有正面影響。但有機認證不代表農民獲得公平報酬，也不代表生態保護。選購時，有機認證是一個正面加分項，但不是衡量永續性的唯一標準。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "咖啡渣可以直接加進土壤嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建議先曬乾再使用，大量未乾燥的咖啡渣直接加入土壤容易產生黴菌。每次加入少量，混合均勻。咖啡渣大致呈微酸性，較適合喜酸性的植物；中性或鹼性土壤的植物需謹慎使用量。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "台灣本土咖啡算永續咖啡嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "台灣本土咖啡（阿里山、古坑、霧台等）的碳足跡因運輸距離短而顯著低於進口豆，且多數小農採用低農藥或有機管理方式。雖然未必持有國際認證，但短供應鏈、透明產地和直接貿易關係，使台灣本土豆在永續面向上具有相當的競爭力。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -507,8 +547,8 @@ footer a{color:var(--coffee-light)}
   <strong style="display:block;margin-bottom:.8em;color:#1a0a00;">參考來源</strong>
   <ol style="margin:0;padding-left:1.4em;color:oklch(35% .02 30);">
     <li>World Coffee Research. <em>WCR Annual Report 2024: Climate Change and Coffee</em>. WCR, 2024. <a href="https://worldcoffeeresearch.org" style="color:#c8922a;" target="_blank" rel="noopener">worldcoffeeresearch.org</a></li>
-    <li>Moat, J. et al. (2017). "Resilience potential of the Ethiopian coffee sector under climate change." <em>Nature Plants</em>, 3, 17081. DOI: 10.1038/nplants.2017.81.</li>
-    <li>Bunn, C. et al. (2015). "A bitter cup: climate change profile of global production of Arabica and Robusta coffee." <em>Climatic Change</em>, 129(1–2), 89–101. DOI: 10.1007/s10584-014-1306-x.</li>
+    <li>Moat, J. et al. (2017). "Resilience potential of the Ethiopian coffee sector under climate change." <em>Nature Plants</em>, 3, 17081. DOI: <a href="https://doi.org/10.1038/nplants.2017.81" style="color:#c8922a;" target="_blank" rel="noopener">10.1038/nplants.2017.81</a>.</li>
+    <li>Bunn, C. et al. (2015). "A bitter cup: climate change profile of global production of Arabica and Robusta coffee." <em>Climatic Change</em>, 129(1–2), 89–101. DOI: <a href="https://doi.org/10.1007/s10584-014-1306-x" style="color:#c8922a;" target="_blank" rel="noopener">10.1007/s10584-014-1306-x</a>.</li>
     <li>Rainforest Alliance. <em>Sustainable Agriculture Standard</em>. Rainforest Alliance, 2020.</li>
     <li>Fairtrade International. <em>Fairtrade Standard for Small Producer Organizations</em>. FI, 2023.</li>
     <li>Poore, J. &amp; Nemecek, T. (2018). "Reducing food's environmental impacts through producers and consumers." <em>Science</em>, 360(6392), 987–992.</li>
@@ -608,7 +648,7 @@ footer a{color:var(--coffee-light)}
     var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
-    headerHtml+='<h1 class="bnotes-title">'+title+'</h1>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
     headerHtml+='<div class="bnotes-meta">';
     if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
     headerHtml+='<span>✍️ BNotes 編輯部</span>';

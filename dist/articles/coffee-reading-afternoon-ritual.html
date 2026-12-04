@@ -462,8 +462,8 @@ footer a{color:var(--coffee-light)}
 <div class="references">
   <h3>參考資料</h3>
   <ol>
-    <li>Smith, A. P. (2002). Effects of caffeine on human behavior. <em>Food and Chemical Toxicology</em>, 40(9), 1243–1255.</li>
-    <li>Norton, M. I., Gino, F. (2014). Rituals alleviate grieving for loved ones, lovers, and lotteries. <em>Journal of Experimental Psychology: General</em>, 143(1), 266–272.</li>
+    <li>Smith, A. P. (2002). Effects of caffeine on human behavior. <em>Food and Chemical Toxicology</em>, 40(9), 1243–1255. <a href="https://doi.org/10.1016/S0278-6915(02)00096-0" target="_blank" rel="noopener">doi.org</a></li>
+    <li>Norton, M. I., Gino, F. (2014). Rituals alleviate grieving for loved ones, lovers, and lotteries. <em>Journal of Experimental Psychology: General</em>, 143(1), 266–272. <a href="https://doi.org/10.1037/a0031772" target="_blank" rel="noopener">doi.org</a></li>
     <li>Reyes-Izquierdo, T. et al. (2013). Modulatory effect of coffee fruit extract on plasma levels of brain-derived neurotrophic factor in healthy subjects. <em>British Journal of Nutrition</em>, 110(3), 420–425. DOI: 10.1017/S0007114512005338.</li>
   </ol>
 </div>
@@ -563,7 +563,7 @@ footer a{color:var(--coffee-light)}
     var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
-    headerHtml+='<h1 class="bnotes-title">'+title+'</h1>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
     headerHtml+='<div class="bnotes-meta">';
     if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
     headerHtml+='<span>✍️ BNotes 編輯部</span>';

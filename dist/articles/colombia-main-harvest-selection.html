@@ -166,6 +166,54 @@ footer a{color:var(--coffee-light)}
     }
   ]
 }</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "哥倫比亞咖啡有什麼特色？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "哥倫比亞咖啡以明亮酸質（檸檬酸與蘋果酸層次）、焦糖甜感與絲滑口感著稱。安地斯高海拔（1,200–2,200m）造就豆體密實，SCA 主產季微批次均分 86–89 分，是全球最穩定的精品咖啡產地之一。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "哥倫比亞有哪些知名產區？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最知名的四大精品產區是 Huila（台灣市場最常見的產區之一）、Nariño（高海拔產區，以水洗處理為主）、Cauca（花香優雅）、Sierra Nevada（加勒比海微氣候）。每個產區的風味個性有明顯差異。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "哥倫比亞咖啡和衣索比亞咖啡的差別？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "哥倫比亞以焦糖、核果、柑橘調為主，口感圓潤平衡；衣索比亞以花香、熱帶水果、茶感聞名，風味更野性複雜。哥倫比亞是品種改良種（穩定），衣索比亞多為野生種（多樣但難以預測）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什麼是哥倫比亞 Huila 咖啡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Huila 是哥倫比亞南部安地斯山區產區，海拔 1,200–2,000m，複雜微地形造就多元微氣候。Huila 是台灣市場最常見的哥倫比亞精品產區之一，風味典型為紅莓、焦糖、太妃糖，是入門哥倫比亞豆的最佳起點。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "哥倫比亞主季是幾月？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "哥倫比亞沒有全國統一的主產季：中部產區主產季約 9–12 月採收，新豆通常在 12 月至隔年 3 月大量抵達台灣市場；南部產區（Cauca、Nariño、Huila）主產季約 3–6 月，抵台約 6–9 月。各產區另有副產季（Mitaca），品質與主產季相比稍遜，但仍有精品批次。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -299,7 +347,7 @@ footer a{color:var(--coffee-light)}
     var rt='';var bodyEl=document.querySelector('.article-body,.article-content,article');if(bodyEl){var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';}
     var h='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow)h+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
-    h+='<h1 class="bnotes-title">'+title+'</h1><div class="bnotes-meta">';
+    h+='<h2 class="bnotes-title">'+title+'</h2><div class="bnotes-meta">';
     if(dateStr)h+='<span>📅 '+dateStr+'</span>';
     h+='<span>✍️ BNotes 編輯部</span>';
     if(rt)h+='<span>⏱ '+rt+'</span>';
