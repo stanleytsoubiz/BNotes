@@ -287,6 +287,7 @@ img { aspect-ratio: attr(width) / attr(height); }
     <p class="nl-desc">每週日收到精選咖啡知識，與 1,200+ 咖啡愛好者一起深入咖啡世界。完全免費，隨時可退訂。</p>
     <form class="nl-form" id="nl-form" novalidate>
       <input class="nl-input" id="nl-email" type="email" name="email" placeholder="your@email.com" required aria-label="電子郵件" autocomplete="email">
+      <input type="text" id="nl-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
       <button class="nl-btn" id="nl-btn" type="submit">免費訂閱</button>
     </form>
     <p class="nl-note" id="nl-note">🔒 不發垃圾郵件。你的信箱安全無虞。</p>
@@ -352,7 +353,7 @@ img { aspect-ratio: attr(width) / attr(height); }
         const res = await fetch('/api/subscribe', {
           method: 'POST',
           headers: {'Content-Type':'application/json'},
-          body: JSON.stringify({email: val})
+          body: JSON.stringify({email: val, source: 'homepage_footer', website: (document.getElementById('nl-website')||{}).value || ''})
         });
         const data = await res.json();
         if(data.ok){

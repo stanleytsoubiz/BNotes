@@ -1,3 +1,8 @@
 name = "bnotes"
 pages_build_output_dir = "./dist"
 
+
+[[d1_databases]]
+binding = "DB"
+database_name = "bnotes"
+database_id = "3e466b3c-d541-406b-a1ef-e97c04e81797"
