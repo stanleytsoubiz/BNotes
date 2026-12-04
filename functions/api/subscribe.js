@@ -1,27 +1,21 @@
 /**
- * POST /api/subscribe
- * Accepts { email } → saves to Supabase newsletter_subscribers table
- * Env vars (set in Cloudflare Pages dashboard):
- *   SUPABASE_URL              — https://hfyeujaimruzsnmvkqdk.supabase.co
- *   SUPABASE_SERVICE_ROLE_KEY — server-side secret key (bypasses RLS)
- *
- * P4 Security: In-memory rate limiting (3 requests / 10 min / IP)
- * Prevents email-list flooding and Supabase write-abuse.
+ * POST /api/subscribe — BNotes 電子報訂閱（Cloudflare Pages Function）
+ * 後端：BNotes 專屬 Cloudflare D1（binding: DB，database "bnotes"）
+ * 行為標準（比照知橄 /api/subscribe，兩站名單完全分開）：
+ *   - Honeypot：body.website 有值 → 回假成功，不寫入
+ *   - 伺服器端 email 格式驗證
+ *   - 冪等：已訂閱（active）→ 回成功不重複寫入；已退訂 → 恢復 active 並記 resubscribed 事件
+ *   - 每筆狀態變化寫入 subscriber_events
+ *   - Rate limit：3 次 / 10 分鐘 / IP（in-memory）
+ * Env: DB (D1 binding，見 wrangler.toml [[d1_databases]])
  */
 
-// ── P4: In-memory rate limiter ───────────────────────────────────────────────
-// Map: ip → { count: number, resetAt: timestamp }
 const _subRateMap = new Map();
 
-/**
- * Returns true if the IP is within the allowed subscribe rate.
- * Limit: 3 attempts per 10-minute window per IP.
- */
 function checkSubRate(ip, limit = 3, windowSec = 600) {
-  const now      = Date.now();
+  const now = Date.now();
   const windowMs = windowSec * 1000;
-  const entry    = _subRateMap.get(ip);
-
+  const entry = _subRateMap.get(ip);
   if (!entry || now > entry.resetAt) {
     _subRateMap.set(ip, { count: 1, resetAt: now + windowMs });
     return true;
@@ -30,19 +24,6 @@ function checkSubRate(ip, limit = 3, windowSec = 600) {
   entry.count++;
   return true;
 }
-
-
-function jsonResp(data, status = 200, extra = {}) {
-  return new Response(JSON.stringify(data), {
-    status,
-    headers: {
-      'Content-Type': 'application/json; charset=utf-8',
-      'Cache-Control': 'no-store, no-cache',
-      ...extra,
-    },
-  });
-}
-// ── CORS ─────────────────────────────────────────────────────────────────────
 
 const CORS_ORIGIN = 'https://bnotescoffee.com';
 
@@ -54,79 +35,91 @@ function corsHeaders(origin) {
     'Access-Control-Allow-Methods': 'POST, OPTIONS',
     'Access-Control-Allow-Headers': 'Content-Type',
     'Content-Type': 'application/json; charset=utf-8',
+    'Cache-Control': 'no-store, no-cache',
   };
 }
 
-
-// fetch with 15s timeout
-async function timeoutFetch(url, opts = {}) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), 15000);
-  try { return await timeoutFetch(url, { ...opts, signal: ctrl.signal }); }
-  finally { clearTimeout(t); }
+function jsonResp(data, status, hdrs) {
+  return new Response(JSON.stringify(data), { status, headers: hdrs });
 }
+
+const ALLOWED_SOURCES = new Set(['homepage_footer', 'footer', 'article', 'test']);
+
 export async function onRequestOptions({ request }) {
   return new Response(null, { status: 204, headers: corsHeaders(request.headers.get('Origin') || '') });
 }
 
 export async function onRequestPost({ request, env }) {
-  const origin = request.headers.get('Origin') || '';
-  const hdrs = corsHeaders(origin);
+  const hdrs = corsHeaders(request.headers.get('Origin') || '');
 
-  // ── P4: Rate limit check ─────────────────────────────────────────────────
   const clientIp = request.headers.get('CF-Connecting-IP')
-                || request.headers.get('X-Forwarded-For')?.split(',')[0]?.trim()
-                || 'unknown';
+    || request.headers.get('X-Forwarded-For')?.split(',')[0]?.trim()
+    || 'unknown';
   if (!checkSubRate(clientIp, 3, 600)) {
-    return new Response(
-      JSON.stringify({ ok: false, error: '訂閱太頻繁，請 10 分鐘後再試' }),
-      { status: 429, headers: { ...hdrs, 'Retry-After': '600' } },
-    );
+    return jsonResp({ ok: false, error: '訂閱太頻繁，請 10 分鐘後再試' }, 429, { ...hdrs, 'Retry-After': '600' });
   }
 
   let body;
   try { body = await request.json(); } catch {
-    return new Response(JSON.stringify({ ok: false, error: 'Invalid JSON' }), { status: 400, headers: hdrs });
+    return jsonResp({ ok: false, error: 'Invalid JSON' }, 400, hdrs);
+  }
+
+  // Honeypot: hidden field "website" must stay empty. Bots fill it → fake success, no write.
+  if (body.website) {
+    return jsonResp({ ok: true, message: '訂閱成功！每週日見 ☕' }, 200, hdrs);
   }
 
   const email = (body.email || '').trim().toLowerCase();
-  if (!email || !/^[^@]+@[^@]+\.[^@]+$/.test(email)) {
-    return new Response(JSON.stringify({ ok: false, error: '請輸入有效的電子郵件' }), { status: 422, headers: hdrs });
+  if (!email || email.length > 254 || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
+    return jsonResp({ ok: false, error: '請輸入有效的電子郵件' }, 422, hdrs);
   }
 
-  // ── Supabase insert ──────────────────────────────────────────────────────
-  const supabaseUrl  = env.SUPABASE_URL;
-  const supabaseKey  = env.SUPABASE_SERVICE_ROLE_KEY;
+  const source = ALLOWED_SOURCES.has(body.source) ? body.source : 'footer';
+  const country = request.cf?.country || null;
+  const now = new Date().toISOString();
 
-  if (!supabaseUrl || !supabaseKey) {
-    // Fallback: log and return success so front-end works even before env is set
-    console.warn('[subscribe] SUPABASE env not configured — email logged only:', email);
-    return new Response(JSON.stringify({ ok: true, message: '訂閱成功！每週日見 ☕' }), { status: 200, headers: hdrs });
+  if (!env.DB) {
+    console.error('[subscribe] D1 binding DB not configured');
+    return jsonResp({ ok: false, error: '伺服器錯誤，請稍後再試' }, 500, hdrs);
   }
 
   try {
-    const res = await timeoutFetch(`${supabaseUrl}/rest/v1/newsletter_subscribers`, {
-      method: 'POST',
-      headers: {
-        'apikey': supabaseKey,
-        'Authorization': `Bearer ${supabaseKey}`,
-        'Content-Type': 'application/json',
-        'Prefer': 'return=minimal,resolution=ignore-duplicates',
-      },
-      body: JSON.stringify({ email, source: 'website', subscribed_at: new Date().toISOString() }),
-    });
+    const existing = await env.DB
+      .prepare('SELECT id, status FROM subscribers WHERE email = ?')
+      .bind(email)
+      .first();
 
-    if (res.status === 201 || res.status === 200) {
-      return new Response(JSON.stringify({ ok: true, message: '訂閱成功！每週日見 ☕' }), { status: 200, headers: hdrs });
+    if (existing && existing.status === 'active') {
+      // Idempotent: already subscribed → success, no duplicate write, no event.
+      return jsonResp({ ok: true, message: '你已經是 BNotes 讀者了 🎉' }, 200, hdrs);
     }
-    if (res.status === 409) {
-      return new Response(JSON.stringify({ ok: true, message: '你已經是 BNotes 讀者了 🎉' }), { status: 200, headers: hdrs });
+
+    if (existing && existing.status === 'unsubscribed') {
+      const token = crypto.randomUUID();
+      await env.DB.batch([
+        env.DB.prepare(
+          'UPDATE subscribers SET status = ?, unsubscribe_token = ?, source = ?, updated_at = ? WHERE id = ?'
+        ).bind('active', token, source, now, existing.id),
+        env.DB.prepare(
+          'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
+        ).bind(crypto.randomUUID(), existing.id, 'resubscribed', JSON.stringify({ source }), now),
+      ]);
+      return jsonResp({ ok: true, message: '歡迎回來！訂閱已恢復，每週日見 ☕' }, 200, hdrs);
     }
-    const errText = await res.text();
-    console.error('[subscribe] Supabase error', res.status, errText);
-    return new Response(JSON.stringify({ ok: false, error: '伺服器錯誤，請稍後再試' }), { status: 500, headers: hdrs });
+
+    const id = crypto.randomUUID();
+    const token = crypto.randomUUID();
+    await env.DB.batch([
+      env.DB.prepare(
+        'INSERT INTO subscribers (id, email, status, source, unsubscribe_token, ip_country, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)'
+      ).bind(id, email, 'active', source, token, country, now, now),
+      env.DB.prepare(
+        'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
+      ).bind(crypto.randomUUID(), id, 'subscribed', JSON.stringify({ source }), now),
+    ]);
+    return jsonResp({ ok: true, message: '訂閱成功！每週日見 ☕' }, 201, hdrs);
   } catch (err) {
-    console.error('[subscribe] fetch error', err);
-    return new Response(JSON.stringify({ ok: false, error: '網路錯誤，請稍後再試' }), { status: 500, headers: hdrs });
+    console.error('[subscribe] D1 error', err);
+    return jsonResp({ ok: false, error: '伺服器錯誤，請稍後再試' }, 500, hdrs);
   }
 }
