@@ -105,6 +105,7 @@ function changefreqFor(url) {
 function shouldSkip(file, html, publishedDate) {
   const rel = path.relative(DIST, file).replace(/\\/g, '/');
   if (rel === '404.html') return true;
+  if (/^google[0-9a-f]+\.html$/.test(rel)) return true; // GSC verification file is not a content page
   if (rel === 'articles/index.html') return true;
   if (/noindex/i.test(html)) return true;
   if (rel.startsWith('articles/') && publishedDate && publishedDate > TODAY) return true;

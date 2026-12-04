@@ -387,6 +387,54 @@ footer a{color:var(--coffee-light)}
 }
 </style>
   <meta property="og:description" content="從第一波、第二波到第三波精品咖啡，理解產地透明、烘焙、手沖、風味與咖啡館文化如何改變世界，也如何成為華語讀者進入世界咖啡文化史的入口。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "第三波咖啡是什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "第三波咖啡是一種重視產地、品種、處理法、烘焙與風味透明度的咖啡文化，強調咖啡本身的品質與可追溯性。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "第三波咖啡一定比較酸嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一定。第三波常使用較淺或中淺烘焙來保留產地風味，因此酸質更容易被感知，但好的酸質應該有甜感支撐。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "精品咖啡和第三波咖啡一樣嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不完全一樣。精品咖啡通常指品質與評分系統，第三波則是圍繞精品咖啡形成的文化、技術與消費理解方式。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "華語讀者要從哪裡開始學？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以先從豆種、烘焙度、處理法、水質、手沖與感官語言開始。先建立地圖，再慢慢深入產地和進階風味。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "第三波之後還有第四波嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "有人會用第四波描述科技、永續、資料化與更精準的產地連結，但這不是固定共識。比起追名詞，更重要的是理解咖啡如何變得更透明、更可學習。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -502,7 +550,7 @@ footer a{color:var(--coffee-light)}
     var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
-    headerHtml+='<h1 class="bnotes-title">'+title+'</h1>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
     headerHtml+='<div class="bnotes-meta">';
     if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
     headerHtml+='<span>✍️ BNotes 編輯部</span>';

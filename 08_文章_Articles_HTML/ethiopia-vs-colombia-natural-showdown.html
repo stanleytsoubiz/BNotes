@@ -176,6 +176,54 @@ footer a{color:var(--coffee-light)}
     }
   ]
 }</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "衣索比亞和哥倫比亞咖啡哪個好？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沒有哪個更好，只有哪個更適合你。衣索比亞日曬適合喜歡熱帶水果爆發感、花香複雜度的人；哥倫比亞日曬適合偏好葡萄乾甜香、圓潤可可口感的人。建議兩杯對照試飲再做判斷。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "日曬豆的風味特徵是什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "日曬豆（Natural Process）帶果皮整顆乾燥，發酵代謝物遷移影響豆子風味，風味偏向莓果甜香、發酵果酒感、較高甜度。相比水洗豆，日曬豆口感更厚實、風味更複雜，但也需要更精準的溫控才能避免過度發酵帶來的雜味。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼非洲豆和美洲豆的風味不同？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "根本差異在基因。衣索比亞是咖啡原產地，野生品種（Heirloom）遺傳多樣性無與倫比；哥倫比亞以人工改良種為主，穩定但多樣性低。土壤與氣候進一步放大這種差異——衣索比亞的紅棕色砂壤、哥倫比亞的安地斯火山灰土，造就截然不同的礦物質結構。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何選擇衣索比亞或哥倫比亞豆？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "想要「驚喜感」選衣索比亞，想要「穩定優雅」選哥倫比亞。如果是手沖入門者，衣索比亞日曬的爆發性風味較容易辨識；進階者可以試哥倫比亞日曬，感受火山土壤與精密後製帶來的細膩甜感層次。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "什麼是 Terroir 風土？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Terroir（風土）源自法文，指一個產地的地理環境總和：土壤類型、海拔高度、日夜溫差、降雨量、遮蔭度等。在精品咖啡中，風土決定了豆子的基礎特質，是任何烘焙或後製技術都無法完全取代的本質差異。衣索比亞高原與哥倫比亞安地斯山脈的風土，是各自咖啡個性的終極來源。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -430,7 +478,7 @@ footer a{color:var(--coffee-light)}
     var rt='';var bodyEl=document.querySelector('.article-body,.article-content,article');if(bodyEl){var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';}
     var h='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow)h+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
-    h+='<h1 class="bnotes-title">'+title+'</h1><div class="bnotes-meta">';
+    h+='<h2 class="bnotes-title">'+title+'</h2><div class="bnotes-meta">';
     if(dateStr)h+='<span>📅 '+dateStr+'</span>';
     h+='<span>✍️ BNotes 編輯部</span>';
     if(rt)h+='<span>⏱ '+rt+'</span>';

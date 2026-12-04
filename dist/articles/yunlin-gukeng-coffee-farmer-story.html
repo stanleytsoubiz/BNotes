@@ -358,6 +358,46 @@ footer a{color:var(--coffee-light)}
 }
 </style>
   <meta property="og:description" content="古坑，這個台灣最早種植咖啡的鄉鎮，已有超過百年的咖啡種植歷史。這篇深度報導帶你走進一個古坑咖啡農家庭的一天，了解他們如何在氣候變遷與市場競爭中堅守這片土地。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "古坑咖啡是什麼等級？跟精品咖啡一樣嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "古坑咖啡以阿拉比卡種為主，部分農家的精選批次已達精品咖啡（Specialty Coffee）標準，SCA 杯測分 80 分以上。整體而言，品質參差不齊，建議購買時確認農家名稱與採收批次，而非只看「古坑咖啡」產地標示。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "古坑咖啡節是什麼？值得去嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "古坑咖啡節每年 10 月底至 11 月初舉辦，是台灣具代表性的在地咖啡慶典，有農家直售、杯測體驗、烘豆示範等活動。對於想直接接觸台灣本土咖啡農、品嚐新鮮採收豆的愛好者，值得一去。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "古坑咖啡跟阿里山咖啡有什麼不同？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "阿里山咖啡海拔較高（800–1,200 公尺），溫差大，酸質更明亮、香氣更複雜；古坑海拔較低（300–800 公尺），風味圓潤醇厚、酸質溫和，更接近「日常飲用」的舒適感。兩者各有擁護者，不存在絕對優劣之分。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "怎麼沖煮古坑咖啡最能表現它的特色？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "建議水溫 88–92°C，粉水比 1:15–1:16，手沖或浸泡式（如 Hario Switch 浸泡模式）均適合。古坑豆醇厚度高，浸泡式能更完整萃取甜感；若用 V60 或 Kalita，注水速度放慢有助展現核果層次。避免水溫過高（超過 93°C），否則低海拔豆的苦感容易放大。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -466,7 +506,7 @@ footer a{color:var(--coffee-light)}
   <ol style="margin:0;padding-left:1.4em;color:oklch(35% .02 30);">
     <li>雲林縣政府農業處. 古坑咖啡產業相關推廣資料.</li>
     <li>World Coffee Research. 氣候變遷與咖啡生產相關研究資料. World Coffee Research.</li>
-    <li>Bunn, C., Läderach, P., Rivera, O. O., &amp; Kirschke, D. (2015). A bitter cup: climate change profile of global production of Arabica and Robusta coffee. <em>Climatic Change</em>, 129(1–2), 89–101.</li>
+    <li>Bunn, C., Läderach, P., Rivera, O. O., &amp; Kirschke, D. (2015). A bitter cup: climate change profile of global production of Arabica and Robusta coffee. <em>Climatic Change</em>, 129(1–2), 89–101. <a href="https://doi.org/10.1007/s10584-014-1306-x" style="color:#c8922a;" target="_blank" rel="noopener">doi.org</a></li>
     <li>BNotes 編輯部田野採訪. 雲林古坑咖啡農訪談紀錄. 2026-04.</li>
   </ol>
 </div>
@@ -564,7 +604,7 @@ footer a{color:var(--coffee-light)}
     var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
     var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
     if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
-    headerHtml+='<h1 class="bnotes-title">'+title+'</h1>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
     headerHtml+='<div class="bnotes-meta">';
     if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
     headerHtml+='<span>✍️ BNotes 編輯部</span>';
