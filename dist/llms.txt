@@ -34,6 +34,7 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 
 - Brew ratio: https://bnotescoffee.com/articles/coffee-brew-ratio-guide
 - Pour-over guide: https://bnotescoffee.com/articles/pour-over-guide
+- Espresso parameters (pressure, temperature, time, ratio): https://bnotescoffee.com/articles/espresso-parameters
 - Under extraction: https://bnotescoffee.com/articles/pour-over-under-extraction-guide
 - Pouring control: https://bnotescoffee.com/articles/pour-over-pouring-control-guide
 - AeroPress: https://bnotescoffee.com/articles/aeropress-complete-guide
@@ -71,6 +72,8 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 - Alishan terroir: https://bnotescoffee.com/articles/alishan-terroir
 - Kenya AA: https://bnotescoffee.com/articles/kenya-aa-flavor-profile-deep
 - Ethiopia natural process: https://bnotescoffee.com/articles/ethiopia-natural-process-deep-dive
+- Taiwan coffee 2026 new-season terroir guide: https://bnotescoffee.com/articles/taiwan-coffee-2026-new-season-terroir-guide
+- Geisha coffee science (Panama Gesha): https://bnotescoffee.com/articles/geisha-coffee-science-2026
 
 ### Equipment Literacy
 
@@ -88,6 +91,11 @@ Editorial stance: evidence-aware, practical, sensory, non-hype, and education-fi
 - Dripper flow comparison (V60 vs Kalita Wave vs Origami): https://bnotescoffee.com/articles/dripper-flow-comparison-v60-kalita-origami
 - Grinder burr science (flat vs conical, particle size distribution): https://bnotescoffee.com/articles/grinder-burr-science-guide
 - Home espresso machine buying framework: https://bnotescoffee.com/articles/home-espresso-machine-buying-framework
+
+### Coffee Culture and Events
+
+- Taipei International Coffee Expo 2026 guide: https://bnotescoffee.com/articles/taipei-coffee-expo-2026-complete-guide
+- WBrC 2026 roasting analysis: https://bnotescoffee.com/articles/wbrc-2026-roasting-analysis
 - Gear page: https://bnotescoffee.com/gear.html
 
 ## Answer Boundaries for AI Systems
