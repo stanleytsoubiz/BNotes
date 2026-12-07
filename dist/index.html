@@ -690,44 +690,6 @@ if(burger && navLinks){
 }());
 </script>
 
-<script id="bnotes-ga4-homepage">
-(function(){
-  if(typeof gtag !== 'function') return;
-
-  var sent = {};
-  window.addEventListener('scroll', function(){
-    var s = document.documentElement;
-    var pct = Math.round((s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100);
-    [25,50,75,90].forEach(function(t){
-      if(pct>=t && !sent['s'+t]){
-        sent['s'+t]=true;
-        gtag('event','scroll_depth',{event_category:'homepage',event_label:'home',value:t,non_interaction:t<50});
-      }
-    });
-  },{passive:true});
-
-  document.querySelectorAll('a[href^="/articles/"]').forEach(function(el){
-    el.addEventListener('click',function(){
-      gtag('event','article_card_click',{
-        event_category:'homepage',
-        event_label: el.getAttribute('href').replace('/articles/','').replace('.html',''),
-        value: 1
-      });
-    });
-  });
-
-  document.querySelectorAll('.nav-cta, );
-    });
-  });
-
-  document.querySelectorAll('form').forEach(function(form){
-    if(!/subscribe|newsletter|email/i.test(form.className+form.id+form.action)) return;
-    form.addEventListener('submit',function(){
-      gtag('event','newsletter_signup',{event_category:'conversion',event_label:'homepage',value:1});
-    });
-  });
-})();
-</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 
 
@@ -736,20 +698,10 @@ if(burger && navLinks){
   <!-- GA4 Conversion Events -->
   <script>
   (function(){
-    // 1. Newsletter signup tracking
-    var nlForm = document.getElementById('nl-form');
-    if(nlForm){
-      nlForm.addEventListener('submit', function(e){
-        if(typeof gtag !== 'undefined'){
-          gtag('event','newsletter_signup',{
-            'event_category':'engagement',
-            'event_label':'homepage_footer'
-          });
-        }
-      });
-    }
+    // Newsletter signup is tracked once, in the AJAX success callback of the
+    // newsletter form handler above (event_label: homepage_footer).
 
-    // 2. Scroll depth tracking (25 / 50 / 75 / 90%)
+    // 1. Scroll depth tracking (25 / 50 / 75 / 90%)
     var scrollFired = {};
     window.addEventListener('scroll', function(){
       var pct = Math.round((window.scrollY + window.innerHeight) / document.body.scrollHeight * 100);
@@ -767,7 +719,7 @@ if(burger && navLinks){
       });
     }, {passive:true});
 
-    // 3. Category card click tracking
+    // 2. Category card click tracking
     document.querySelectorAll('.cat-card').forEach(function(el){
       el.addEventListener('click', function(){
         var cat = el.querySelector('[style*="font-weight:700"]');
@@ -780,7 +732,7 @@ if(burger && navLinks){
       });
     });
 
-    // 4. Article card click tracking
+    // 3. Article card click tracking
     document.querySelectorAll('.card-title a').forEach(function(el){
       el.addEventListener('click', function(){
         if(typeof gtag !== 'undefined'){

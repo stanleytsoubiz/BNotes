@@ -138,15 +138,6 @@ footer a{color:var(--coffee-light)}
     'send_page_view': true
   });
   document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
-      form.addEventListener('submit', function(e) {
-        gtag('event', 'newsletter_signup', {
-          'event_category': 'engagement',
-          'event_label': 'newsletter_subscribe',
-          'value': 1
-        });
-      });
-    });
     if (document.querySelector('.article-body')) {
       var tracked = false;
       window.addEventListener('scroll', function() {
