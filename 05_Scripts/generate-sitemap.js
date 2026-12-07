@@ -8,6 +8,10 @@
  * - Prefer each page canonical URL when present.
  * - Exclude noindex pages, article index pages, admin/API paths, and future-dated articles.
  * - Keep URLs unique and deterministic.
+ * - Preserve lastmod: before rebuilding, read the existing sitemap.xml and
+ *   reuse its lastmod for every URL that already exists there. Only brand-new
+ *   URLs get a freshly derived lastmod. (Added 2026-12-07: a full rebuild
+ *   previously wiped 17 hand-maintained lastmod values.)
  */
 
 const fs = require('fs');
@@ -112,6 +116,20 @@ function shouldSkip(file, html, publishedDate) {
   return false;
 }
 
+function loadExistingLastmods() {
+  const map = new Map();
+  if (!fs.existsSync(OUT)) return map;
+  const xml = read(OUT);
+  const re = /<loc>([^<]+)<\/loc>\s*<lastmod>([^<]+)<\/lastmod>/g;
+  let m;
+  while ((m = re.exec(xml)) !== null) {
+    map.set(m[1], m[2]);
+  }
+  return map;
+}
+
+const existingLastmods = loadExistingLastmods();
+
 const urls = new Map();
 for (const file of walk(DIST)) {
   const html = read(file);
@@ -124,7 +142,8 @@ for (const file of walk(DIST)) {
 
   urls.set(url, {
     loc: url,
-    lastmod: extractLastmod(html, stat),
+    // Existing URLs keep their recorded lastmod; only new URLs derive one.
+    lastmod: existingLastmods.get(url) || extractLastmod(html, stat),
     changefreq: changefreqFor(url),
     priority: priorityFor(url),
   });
