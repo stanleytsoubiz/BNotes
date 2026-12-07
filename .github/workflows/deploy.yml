@@ -8,6 +8,9 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      issues: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -59,6 +62,43 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
 
+      - name: Post-deploy smoke test
+        run: |
+          # 部署後自動驗證：關鍵 URL 必須 200，sitemap 篇數不得低於守衛值。
+          # 這是「驗證」不是「發布閘門」——部署已完成，失敗會觸發下方自動開 issue 告警。
+          check() {
+            local url=$1
+            for i in 1 2 3 4 5 6; do
+              code=$(curl -s -o /dev/null -w "%{http_code}" --max-time 20 "$url" || echo 000)
+              [ "$code" = "200" ] && { echo "✅ $url"; return 0; }
+              echo "…等待傳播 $url（目前 $code，第 $i 次）"; sleep 15
+            done
+            echo "::error::❌ 部署後驗證失敗：$url（最後狀態 $code）"
+            return 1
+          }
+          check "https://bnotescoffee.com/"
+          check "https://bnotescoffee.com/llms.txt"
+          check "https://bnotescoffee.com/articles/pour-over-guide"
+          check "https://bnotescoffee.com/downloads/pour-over-cheat-sheet.pdf"
+          COUNT=$(curl -s --max-time 30 "https://bnotescoffee.com/sitemap.xml" | grep -c "<url>" || true)
+          echo "sitemap URL 數：$COUNT（守衛值 ≥ 100，目前基線 110）"
+          if [ "$COUNT" -lt 100 ]; then
+            echo "::error::❌ sitemap 篇數低於守衛值（$COUNT < 100），疑似大量頁面遺失"
+            exit 1
+          fi
+
+      - name: Collect changed article URLs (for IndexNow)
+        run: |
+          CHANGED=$(git diff --name-only HEAD~1 HEAD -- 'dist/articles/*.html' 2>/dev/null || true)
+          URLS=""
+          for f in $CHANGED; do
+            [ -f "$f" ] || continue
+            SLUG=$(basename "$f" .html)
+            URLS="${URLS:+$URLS,}https://bnotescoffee.com/articles/$SLUG"
+          done
+          echo "CHANGED_URLS=$URLS" >> "$GITHUB_ENV"
+          echo "IndexNow 待推送：${URLS:-（無文章變更，退回 sitemap）}"
+
       - name: Submit Sitemap to Google & Bing
         continue-on-error: true
         run: |
@@ -66,6 +106,7 @@ jobs:
           python3 05_Scripts/ci-submit-sitemap.py
         env:
           GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+          CHANGED_URLS: ${{ env.CHANGED_URLS }}
 
       - name: Write publish log
         continue-on-error: true
@@ -95,3 +136,13 @@ jobs:
           git add "$LOG_FILE"
           git diff --cached --quiet || git commit -m "log: 自動記錄文章發布 $DATE [$SHA]"
           git push origin main
+
+      - name: Open issue on failure (alert)
+        if: failure() && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "🚨 部署管線失敗告警 $(date '+%Y-%m-%d') ${GITHUB_SHA::7}" \
+            --body "Deploy workflow 失敗或部署後驗證未通過。\n\n- Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\n- Commit: ${{ github.sha }}\n\n請先看 run log 的失敗步驟：若為 Post-deploy smoke test 失敗，站點可能已部署但關鍵頁面異常；若為 Deploy 步驟失敗，站點維持上一版。Cloudflare Pages 回滾：Dashboard → Pages → bnotes → Deployments → 選擇上一版 → Rollback。" \
+            --label "deploy-alert" || echo "⚠️ issue 建立失敗（label 可能不存在），請至 Actions 頁查看"
