@@ -8,7 +8,10 @@
  *   - 每筆狀態變化寫入 subscriber_events
  *   - Rate limit：3 次 / 10 分鐘 / IP（in-memory）
  * Env: DB (D1 binding，見 wrangler.toml [[d1_databases]])
+ * 歡迎信序列：新增訂閱成功後以 waitUntil 背景觸發（見 _lib/welcome-send.js）；
+ *   第 0 封即時寄出、第 1–3 封以 Resend scheduled_at 預約。寄信失敗不影響訂閱結果。
  */
+import { runWelcomeSequence } from '../_lib/welcome-send.js';
 
 const _subRateMap = new Map();
 
@@ -49,7 +52,7 @@ export async function onRequestOptions({ request }) {
   return new Response(null, { status: 204, headers: corsHeaders(request.headers.get('Origin') || '') });
 }
 
-export async function onRequestPost({ request, env }) {
+export async function onRequestPost({ request, env, waitUntil }) {
   const hdrs = corsHeaders(request.headers.get('Origin') || '');
 
   const clientIp = request.headers.get('CF-Connecting-IP')
@@ -117,6 +120,11 @@ export async function onRequestPost({ request, env }) {
         'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
       ).bind(crypto.randomUUID(), id, 'subscribed', JSON.stringify({ source }), now),
     ]);
+    // 歡迎信序列（新訂閱才觸發；重複訂閱／恢復訂閱不重寄）。背景執行，不阻塞回應。
+    const seq = runWelcomeSequence(env, { id, email, unsubscribe_token: token }).catch((err) =>
+      console.error('[subscribe] welcome sequence failed', err)
+    );
+    if (typeof waitUntil === 'function') waitUntil(seq);
     return jsonResp({ ok: true, message: '訂閱成功！每週日見 ☕' }, 201, hdrs);
   } catch (err) {
     console.error('[subscribe] D1 error', err);
