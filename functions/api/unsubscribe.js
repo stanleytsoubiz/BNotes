@@ -4,7 +4,9 @@
  * 行為：token 有效 → subscribers.status 改為 'unsubscribed'、寫入 unsubscribed 事件、
  *       回一頁繁體中文確認頁（冪等：已退訂再點也回確認頁）。
  *       token 無效 → 404 說明頁。
+ * 退訂連動：同步取消尚未寄出的預約歡迎信（_lib/welcome-send.js），best-effort。
  */
+import { cancelPendingWelcome } from '../_lib/welcome-send.js';
 
 function htmlPage(title, heading, text, status = 200) {
   const html = `<!DOCTYPE html>
@@ -35,7 +37,7 @@ function htmlPage(title, heading, text, status = 200) {
   });
 }
 
-export async function onRequestGet({ request, env }) {
+export async function onRequestGet({ request, env, waitUntil }) {
   const url = new URL(request.url);
   const token = (url.searchParams.get('token') || '').trim();
 
@@ -62,6 +64,10 @@ export async function onRequestGet({ request, env }) {
           'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
         ).bind(crypto.randomUUID(), row.id, 'unsubscribed', JSON.stringify({ via: 'link' }), now),
       ]);
+      const cancel = cancelPendingWelcome(env, row.id).catch((err) =>
+        console.error('[unsubscribe] welcome cancel failed', err)
+      );
+      if (typeof waitUntil === 'function') waitUntil(cancel);
     }
 
     return htmlPage('已退訂', '你已退訂 BNotes 電子報', '我們不會再寄信給你。站上的文章一樣永久免費，隨時歡迎回來看。');
