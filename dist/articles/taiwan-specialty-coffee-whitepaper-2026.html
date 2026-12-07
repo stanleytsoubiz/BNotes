@@ -129,15 +129,6 @@ footer a{color:var(--coffee-light)}
     'send_page_view': true
   });
   document.addEventListener('DOMContentLoaded', function() {
-    document.querySelectorAll('.newsletter-form, .cta-form').forEach(function(form) {
-      form.addEventListener('submit', function(e) {
-        gtag('event', 'newsletter_signup', {
-          'event_category': 'engagement',
-          'event_label': 'newsletter_subscribe',
-          'value': 1
-        });
-      });
-    });
     if (document.querySelector('.article-body')) {
       var tracked = false;
       window.addEventListener('scroll', function() {
@@ -595,10 +586,12 @@ footer a{color:var(--coffee-light)}
 <div class="cta-box" style="margin-top:3rem">
     <h3>📬 喜歡這篇文章？訂閱 BNotes 週日電子報</h3>
     <p>每週日收到精選咖啡知識，與咖啡愛好者一起深入咖啡世界。</p>
-    <form class="cta-form" onsubmit="return false">
-      <input class="cta-input" type="email" placeholder="your@email.com" required>
-      <button class="cta-btn">免費訂閱</button>
+    <form class="bn-nl-form" data-source="article_cta" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
     </form>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
   </div>
 </main>
 
@@ -867,8 +860,8 @@ footer a{color:var(--coffee-light)}
 </style>
 <script>
 (function(){
-  var form=document.querySelector('.bn-nl-form');
-  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  document.querySelectorAll('.bn-nl-form').forEach(function(form){
+  if(form.dataset.bound)return;form.dataset.bound='1';
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var email=form.querySelector('.bn-nl-email').value.trim();
@@ -886,6 +879,7 @@ footer a{color:var(--coffee-light)}
       })
       .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
       .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';});
+  });
   });
 })();
 </script>
