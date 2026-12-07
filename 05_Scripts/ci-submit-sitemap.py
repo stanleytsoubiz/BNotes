@@ -41,11 +41,16 @@ else:
 # ── 2. Bing IndexNow ────────────────────────────────────────
 print("📡 [2/2] Bing IndexNow...")
 try:
+    # 優先推送本次部署實際變更的文章 URL（由 deploy.yml 以 CHANGED_URLS 傳入，逗號分隔）；
+    # 未提供時退回只推送 sitemap 本身（舊行為）。
+    changed = [u.strip() for u in os.environ.get("CHANGED_URLS", "").split(",") if u.strip()]
+    url_list = changed[:10000] if changed else [SITEMAP_URL]
+    print(f"  推送 URL 數：{len(url_list)}（{'變更文章' if changed else 'sitemap 預設'}）")
     payload = json.dumps({
         "host": "bnotescoffee.com",
         "key": INDEXNOW_KEY,
         "keyLocation": "https://bnotescoffee.com/" + INDEXNOW_KEY + ".txt",
-        "urlList": [SITEMAP_URL]
+        "urlList": url_list
     })
     result = subprocess.run([
         "curl", "-s", "-o", "/dev/null", "-w", "%{http_code}",
