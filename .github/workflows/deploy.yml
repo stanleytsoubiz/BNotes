@@ -45,6 +45,9 @@ jobs:
             exit 1
           fi
 
+      - name: AEO check — FAQ/schema sync (AEO §8.14 A3, added 2026-12-08)
+        run: python3 05_Scripts/check-faq-schema-sync.py
+
       - name: Deploy to Cloudflare Pages
         run: |
           # Use short SHA as commit-message to avoid Cloudflare API rejecting
