@@ -7,6 +7,14 @@ Language: zh-TW
 Primary audience: home brewers, specialty coffee beginners, coffee educators, cafe operators, and curious readers who want reliable coffee knowledge.
 Editorial stance: evidence-aware, practical, sensory, non-hype, and education-first.
 
+## Research Team (Author Entity)
+
+All articles on BNotes are authored by the BNotes Research Team (BNotes 研究團隊), a named Organization entity: https://bnotescoffee.com/#research-team
+The team is responsible for research and fact-checking for every article: only traceable authoritative primary and professional sources are used, every citation and figure is verified against the original source, claims without a verifiable source are not published, and errors are corrected publicly.
+- How we research (reader-friendly): https://bnotescoffee.com/how-we-research
+- Editorial methodology (full rules): https://bnotescoffee.com/methodology
+- About BNotes: https://bnotescoffee.com/about
+
 ## Best Entry Points
 
 - Home: https://bnotescoffee.com/
