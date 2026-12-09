@@ -922,6 +922,7 @@ footer a{color:var(--coffee-light)}
     headerHtml+='<div class="bnotes-meta">';
     if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
     headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    headerHtml+='<span>🔍 最後查核：2026-12-09</span>';
     if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
     headerHtml+='</div><div class="bnotes-divider"></div></header>';
     if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
