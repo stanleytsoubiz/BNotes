@@ -160,8 +160,7 @@ https://bnotescoffee.com/articles/grinder-guide-2026
 // ── 第 3 封 ─────────────────────────────────────────────────────────────────
 const L3_HTML = shellHtml(4, [
   P('嗨，這是歡迎序列的最後一封，之後我們就回到正常的寫信節奏。'),
-  P('先預告兩個 BNotes 會一直做下去的系列：'),
-  P('<strong>《世界咖啡週報》</strong> — 每週把精品咖啡世界的新知整理成一篇：新的研究、賽事結果、產區動態。咖啡世界變化很快，我們負責幫你讀完、查證，再用白話講給你聽。<br><a href="https://bnotescoffee.com/articles/world-coffee-weekly-vol1" style="color:#6f4420">https://bnotescoffee.com/articles/world-coffee-weekly-vol1</a>'),
+  P('先預告一個 BNotes 會一直做下去的系列：'),
   P('<strong>手沖變數實驗系列</strong> — 我們把水溫、研磨、注水這些變數，一個一個拆開實測，再把結果寫成你能在家重現的判斷法。第一篇完整紀錄在這裡：<br><a href="https://bnotescoffee.com/articles/pour-over-variable-complete-experiment" style="color:#6f4420;font-weight:700;text-decoration:none">〈手沖變數實驗完整紀錄：我們測試了 20 種配方後，告訴你什麼真正影響你的那杯咖啡〉</a>'),
   P('最後是一個小邀請：<strong>回覆這封信，跟我說你現在的沖法。</strong><br>哪一支豆、什麼比例、水溫幾度、最近卡在哪裡——酸？苦？還是每次都不一樣？你們回的信，是我們決定下一篇實驗要測什麼的最直接線索。寫得短也沒關係，一行也可以。'),
   P('謝謝你把 BNotes 放進你的咖啡日常。站上的文章永久免費、不用註冊就能讀；有新文章時，我們會寄信告訴你。'),
@@ -171,10 +170,7 @@ const L3_HTML = shellHtml(4, [
 
 const L3_TEXT = shellText(4, `嗨，這是歡迎序列的最後一封，之後我們就回到正常的寫信節奏。
 
-先預告兩個 BNotes 會一直做下去的系列：
-
-《世界咖啡週報》 — 每週把精品咖啡世界的新知整理成一篇：新的研究、賽事結果、產區動態。咖啡世界變化很快，我們負責幫你讀完、查證，再用白話講給你聽。
-https://bnotescoffee.com/articles/world-coffee-weekly-vol1
+先預告一個 BNotes 會一直做下去的系列：
 
 手沖變數實驗系列 — 我們把水溫、研磨、注水這些變數，一個一個拆開實測，再把結果寫成你能在家重現的判斷法。第一篇完整紀錄在這裡：
 〈手沖變數實驗完整紀錄：我們測試了 20 種配方後，告訴你什麼真正影響你的那杯咖啡〉

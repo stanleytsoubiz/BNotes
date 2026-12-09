@@ -48,6 +48,7 @@
 # Permanently removed with 410 Gone (served by functions/articles/[slug].js
 # GONE_SLUGS — _redirects cannot express 410):
 # /articles/solo-brewing-valentines (removed 2026-12-09, disposition review)
+# /articles/world-coffee-weekly-vol1 (removed 2026-12-09, disposition review)
 
 # Merged articles (2026-12-09 disposition audit): 301 to successor article
 /articles/wla-champion-2026-tech-breakdown            /articles/wlac-2026-champion-technique             301

@@ -11,7 +11,10 @@ export async function onRequestGet(context) {
     // redirects and 200 rewrites there), so the status is returned here.
     // solo-brewing-valentines: removed 2026-12-09 per article-disposition
     // review (GSC last-3-months 0 clicks / 27 impressions, gate passed).
-    const GONE_SLUGS = new Set(['solo-brewing-valentines']);
+    // world-coffee-weekly-vol1: removed 2026-12-09 per article-disposition
+    // review (GSC last-3-months 1 click / 61 impressions; Stanley approved
+    // removal 2026-12-09 — a single click is not a traffic asset).
+    const GONE_SLUGS = new Set(['solo-brewing-valentines', 'world-coffee-weekly-vol1']);
     if (GONE_SLUGS.has(slug)) {
       return new Response('410 Gone — this article has been permanently removed.', {
         status: 410,
