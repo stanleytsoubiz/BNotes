@@ -45,6 +45,16 @@
 /articles/winter-brewing-w04                            /404.html  404
 /articles/winter-brewing-w04.html                       /404.html  404
 
+# Merged articles (2026-12-09 disposition audit): 301 to successor article
+/articles/wla-champion-2026-tech-breakdown            /articles/wlac-2026-champion-technique             301
+/articles/wla-champion-2026-tech-breakdown.html       /articles/wlac-2026-champion-technique             301
+/articles/geisha-molecular-biology-2026               /articles/geisha-coffee-science-2026               301
+/articles/geisha-molecular-biology-2026.html          /articles/geisha-coffee-science-2026               301
+/articles/v60-vs-kalita-filter-geometry               /articles/dripper-flow-comparison-v60-kalita-origami  301
+/articles/v60-vs-kalita-filter-geometry.html          /articles/dripper-flow-comparison-v60-kalita-origami  301
+/articles/pour-over-variable-complete-experiment      /articles/pour-over-guide                          301
+/articles/pour-over-variable-complete-experiment.html /articles/pour-over-guide                          301
+
 # Retired duplicate/future articles
 /articles/taipei-specialty-cafes          /articles/taipei-coffee-map-2026        301
 /articles/taipei-specialty-cafes.html     /articles/taipei-coffee-map-2026.html   301
