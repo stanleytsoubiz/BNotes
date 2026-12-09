@@ -45,6 +45,10 @@
 /articles/winter-brewing-w04                            /404.html  404
 /articles/winter-brewing-w04.html                       /404.html  404
 
+# Permanently removed with 410 Gone (served by functions/articles/[slug].js
+# GONE_SLUGS — _redirects cannot express 410):
+# /articles/solo-brewing-valentines (removed 2026-12-09, disposition review)
+
 # Merged articles (2026-12-09 disposition audit): 301 to successor article
 /articles/wla-champion-2026-tech-breakdown            /articles/wlac-2026-champion-technique             301
 /articles/wla-champion-2026-tech-breakdown.html       /articles/wlac-2026-champion-technique             301

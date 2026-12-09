@@ -5,6 +5,20 @@ export async function onRequestGet(context) {
   try {
     const { request, params, env } = context;
     const slug = String(params.slug || '').replace(/\.html$/, '');
+
+    // Permanently removed articles (no successor): serve a real 410 Gone.
+    // _redirects cannot express 410 (Cloudflare Pages supports only 3xx
+    // redirects and 200 rewrites there), so the status is returned here.
+    // solo-brewing-valentines: removed 2026-12-09 per article-disposition
+    // review (GSC last-3-months 0 clicks / 27 impressions, gate passed).
+    const GONE_SLUGS = new Set(['solo-brewing-valentines']);
+    if (GONE_SLUGS.has(slug)) {
+      return new Response('410 Gone — this article has been permanently removed.', {
+        status: 410,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+      });
+    }
+
     const assetUrl = new URL(request.url);
     assetUrl.pathname = `/articles/${slug}.html`;
     assetUrl.search = '';
