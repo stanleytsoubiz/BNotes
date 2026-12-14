@@ -605,6 +605,7 @@ footer a{color:var(--coffee-light)}
     <form class="bn-nl-form" data-source="footer" novalidate>
       <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
       <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <div class="bn-nl-ts"></div>
       <button class="bn-nl-btn" type="submit">免費訂閱</button>
     </form>
     <p class="bn-nl-note" role="status" aria-live="polite"></p>
@@ -620,6 +621,7 @@ footer a{color:var(--coffee-light)}
 .bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
 .bn-nl-btn:disabled{opacity:.6;cursor:default}
 .bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-ts{display:flex;justify-content:center;margin-top:.5rem}
 </style>
 <script>
 (function(){
@@ -632,8 +634,11 @@ footer a{color:var(--coffee-light)}
     var note=form.parentElement.querySelector('.bn-nl-note');
     var btn=form.querySelector('.bn-nl-btn');
     if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    var tsInput=form.querySelector('input[name="cf-turnstile-response"]');
+    var tsToken=tsInput?tsInput.value:'';
+    if(form.dataset.tsRequired==='1'&&!tsToken){note.textContent='⚠️ 請完成人機驗證後再按訂閱';return;}
     btn.disabled=true;btn.textContent='訂閱中...';
-    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp})})
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp,turnstile_token:tsToken})})
       .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
       .then(function(x){
         if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();
@@ -641,8 +646,19 @@ footer a{color:var(--coffee-light)}
         }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
       })
       .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
-      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';});
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';if(window.turnstile&&form.dataset.tsWidget){try{turnstile.reset(form.dataset.tsWidget);}catch(e){}}});
   });
+
+  // Turnstile（sitekey 由 /api/subscribe-config 供應；未設定時不啟用，DOI 過渡模式）
+  fetch('/api/subscribe-config').then(function(r){return r.json();}).then(function(cfg){
+    if(!cfg||!cfg.turnstile_sitekey)return;
+    var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;sc.defer=true;
+    sc.onload=function(){
+      var box=form.querySelector('.bn-nl-ts');if(!box||!window.turnstile)return;
+      try{form.dataset.tsWidget=turnstile.render(box,{sitekey:cfg.turnstile_sitekey,theme:'light'});form.dataset.tsRequired='1';}catch(e){}
+    };
+    document.head.appendChild(sc);
+  }).catch(function(){});
 })();
 </script>
 <!-- /bn-nl-footer -->
