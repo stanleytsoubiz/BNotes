@@ -1,29 +1,27 @@
 User-agent: *
 Allow: /
 
-# Sitemap 宣告（讓所有搜尋引擎自動發現）
-Sitemap: https://bnotescoffee.com/sitemap.xml
-
-# 保護草稿與設定目錄（如有）
-Disallow: /drafts/
+# Admin area — not for indexing
 Disallow: /admin/
-Disallow: /.well-known/
+Disallow: /api/
 
-# GPTBot（OpenAI）— 允許以利 GEO 引用
+# AI crawlers — explicitly allowed (GEO)
 User-agent: GPTBot
 Allow: /
 
-# PerplexityBot — 允許 AI 搜尋引擎索引
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
 User-agent: PerplexityBot
 Allow: /
 
-# Claude-Web — 允許 Anthropic AI 索引
-User-agent: Claude-Web
+User-agent: CCBot
 Allow: /
 
-# Google Extended — 允許 Gemini 索引
 User-agent: Google-Extended
 Allow: /
 
-# RSS Feed
-Sitemap: https://bnotescoffee.com/feed.xml
+Sitemap: https://bnotescoffee.com/sitemap.xml
