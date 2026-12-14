@@ -7,8 +7,12 @@ Exit 1 (BLOCK) when:
   - an article has a visible FAQ section but no FAQPage schema, or vice versa
   - schema questions differ from visible questions (normalized comparison)
   - dist/llms.txt does not cover every published article slug in dist/articles
+  - a Product schema node lacks offers, review and aggregateRating
+    (GSC Product snippets critical issue, 2026-12-13; BNotes is a content
+    site and must never fabricate prices/ratings to satisfy schema —
+    use a plain ItemList/ListItem name instead)
 """
-import re, sys
+import json, re, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -44,6 +48,26 @@ for p in sorted(ART.glob("*.html")):
     elif schema_q and [clean(q) for q in schema_q] != visible_q:
         print(f"BLOCK {p.stem}: FAQ questions out of sync (schema vs visible)")
         blocks += 1
+    # Product snippets guard: every Product node (any nesting depth) must
+    # carry offers, review or aggregateRating, else GSC flags a critical
+    # issue. Content pages should not emit Product at all.
+    for raw in re.findall(r'<script type="application/ld\+json">(.*?)</script>', t, re.S):
+        try:
+            data = json.loads(raw)
+        except Exception:
+            continue
+        stack = [data]
+        while stack:
+            node = stack.pop()
+            if isinstance(node, dict):
+                if node.get("@type") == "Product" and not any(
+                        k in node for k in ("offers", "review", "aggregateRating")):
+                    print(f"BLOCK {p.stem}: Product schema without "
+                          f"offers/review/aggregateRating ({node.get('name', '?')})")
+                    blocks += 1
+                stack.extend(node.values())
+            elif isinstance(node, list):
+                stack.extend(node)
 
 llms = (ROOT / "dist" / "llms.txt").read_text(errors="ignore")
 missing = [p.stem for p in sorted(ART.glob("*.html"))
