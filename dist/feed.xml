@@ -7,7 +7,7 @@
     <link>https://bnotescoffee.com</link>
     <description>讓喜好咖啡的人免費享受與世界沒有落差的專業咖啡知識庫</description>
     <language>zh-TW</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:46:39 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 19:57:15 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://bnotescoffee.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -15,6 +15,33 @@
       <title>BNotes 焙學·原豆誌</title>
       <link>https://bnotescoffee.com</link>
     </image>
+
+  <item>
+    <title>咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習</title>
+    <link>https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>Body 不是味道、是觸感。這篇用 WCR Sensory Lexicon 的四個觸感詞與 SCA CVA 的五個勾選詞，把咖啡的口感與餘韻講清楚：厚度、油潤、口乾、金屬感各自是什麼、有哪些官方參考樣；TDS、多醣、油脂與濾材如何影響口感；再附一張在家可做的判讀練習表，用水、糖水、番茄汁與牛奶當錨點，分三欄記錄厚度、質地與餘韻觸感。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>一爆與二爆：烘焙關鍵決策點的科學</title>
+    <link>https://bnotescoffee.com/articles/first-crack-second-crack-science.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/first-crack-second-crack-science.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>一爆像爆米花、二爆像麥片泡牛奶，聲音背後是豆內壓力兩次撐裂細胞壁。這篇用聲學論文的逐聲量測（Wilson 2014：一爆內部豆溫約 200°C、頻譜尖峰 800 Hz 對 15,000 Hz、爆裂速率每分鐘 100 次對 500 次以上）與 2024 年烘焙實驗，拆解兩次爆裂的成因、發展期決策與 DTR 20–25% 經驗法則的證據等級，並把每個溫度數字的量測口徑標清楚。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>烘焙曲線判讀入門：升溫率、發展期與曲線語言</title>
+    <link>https://bnotescoffee.com/articles/roast-curve-analysis-basics.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/roast-curve-analysis-basics.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
 
   <item>
     <title>酸質分辨訓練：檸檬酸、蘋果酸、酒石酸，喝得出差別嗎</title>
@@ -167,33 +194,6 @@
     <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
     <description>低因不是把咖啡因「拿掉就好」。瑞士水處理、超臨界 CO₂、溶劑法與甘蔗乙酸乙酯法，移除效率、法規上限與風味代價各不相同；再加上 McCusker 等人（2006）的實測：一杯低因其實還剩多少咖啡因？</description>
     <enclosure url="https://bnotescoffee.com/images/ai/decaf-coffee-complete-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>法壓壺與全浸泡沖煮：被低估的浸泡科學</title>
-    <link>https://bnotescoffee.com/articles/french-press-immersion-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/french-press-immersion-guide.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>法壓壺沒有水流、沒有通道效應，只有浸泡與平衡——它可能是最誠實的沖煮法。這篇講浸泡動力學、1:12–1:15 的粉水比、粗研磨的理由，以及金屬濾網放行的咖啡醇（cafestol）與紙濾的差別。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/french-press-immersion-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>摩卡壺完整指南：壓力、粉水比與苦味控制</title>
-    <link>https://bnotescoffee.com/articles/moka-pot-complete-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/moka-pot-complete-guide.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>1933 年 Bialetti 的摩卡壺靠約 1.5 bar 的蒸氣壓力沖咖啡，只有義式機的六分之一。這篇拆解它的熱力學、1:10 粉水比與研磨刻度，並解釋苦味多半不是豆子的錯，而是最後那段過熱的水。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/moka-pot-complete-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>咖啡因完整科學：一杯咖啡到底有多少咖啡因，你的身體又怎麼處理它</title>
-    <link>https://bnotescoffee.com/articles/caffeine-complete-science.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/caffeine-complete-science.html</guid>
-    <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
-    <description>一杯咖啡有多少咖啡因？EFSA 每日 400mg 安全線怎麼來？半衰期約 5 小時代表什麼？用 USDA、EFSA 與 Drake 等人（2013）的實測數據，把咖啡因一次算清楚。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/caffeine-complete-science-hero.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>

@@ -1,0 +1,826 @@
+---
+title: "烘焙曲線判讀入門：升溫率、發展期與曲線語言"
+date: 2026-12-14
+status: published
+category: roasting
+description: "烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。"
+cover_image: "https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.webp"
+reading_time: 21
+b1_reviewed_at: 2026-12-14T19:50:00+08:00
+b3_self_checked_at: 2026-12-14T19:50:30+08:00
+gm_approved_at: 2026-12-14T19:51:00+08:00
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>烘焙曲線判讀入門：升溫率、發展期與曲線語言 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。">
+<meta name="keywords" content="烘焙曲線,升溫率,RoR,Rate of Rise,發展期,DTR,Development Time Ratio,回溫點,轉黃,一爆,Scott Rao,崩落,反彈,曲線判讀">
+<meta property="og:title" content="烘焙曲線判讀入門：升溫率、發展期與曲線語言">
+    <meta property="og:description" content="烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/roast-curve-analysis-basics">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/roast-curve-analysis-basics">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="烘焙曲線判讀入門：升溫率、發展期與曲線語言 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"烘焙曲線判讀入門：升溫率、發展期與曲線語言","description":"烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。","url":"https://bnotescoffee.com/articles/roast-curve-analysis-basics.html","datePublished":"2026-12-14T00:00:00+08:00","dateModified":"2026-12-14T19:51:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/roast-curve-analysis-basics.html"},"keywords":"烘焙曲線,升溫率,RoR,Rate of Rise,發展期,DTR,Development Time Ratio,回溫點,轉黃,一爆,Scott Rao,崩落,反彈,曲線判讀","citation":["Cropster. About Rate of Rise (RoR) (official help documentation, vendor document, help.cropster.com): RoR curve displays the increase/decrease of bean temperature over a time expression (e.g. 30s or 60s); mathematically the derivative of the temperature curve; overlaying live RoR with a reference can reveal deviations 30-60 seconds before they appear on the bean temperature curve.","Cropster. Discover the Benefits of Roasting with Rate of Rise (official blog, vendor document, cropster.com): an RoR of 5 over 30 seconds equals 5°C per 30 seconds or 10°C per minute; changing the time expression changes only the displayed unit, not the shape of the curve.","Rao, S. Roast Development Time and the Prerequisite for Any Successful Roast. Daily Coffee News, 2014-08-12: in all his great batches first crack began at 75-80% of total roast time, i.e. DTR 20-25%; achieving 20-25% DTR does not guarantee a brilliant roast, it is a prerequisite/marker of balance; first crack marked as hearing more than one or two isolated cracks.","Rao, S. Development Time Ratio. scottrao.com, 2016-08-25: 20-25% chosen as round numbers; of 20,000+ roasts tasted with bean-temperature data, about 18 of the best 20 had DTR 20-25%; author states this is not proof; scope = classic drum roaster, charge >60% of capacity, drop between end of first crack and beginning of second crack; DTR is one of many indicators, a breakable rule of thumb, not a guarantee of development.","Rao, S. What is Baked Coffee? scottrao.com, 2018-02-24: RoR = degrees per minute bean-pile temperature is increasing; ROR crash around beginning of first crack caused by beans releasing a great deal of moisture; main cause of baked coffee (hollower, flatter, less sweet) is a pronounced ROR crash / drastic change in ROR slope; probe diameter affects how crashy a curve looks, replace bean probes >4mm before forming strong opinions.","Rao, S. The Flick, Updated for 2021. Cropster Blog (vendor platform, named practitioner article): the flick indicates an acceleration in bean ROR, usually following a crash; flicked roasts offer less delicacy and sweetness and may taste baked/charred; Rao argues flicks, not high DTRs (20-25%), were the cause of roasty flavors in cases reported to him.","Rao, S. (2014). The Coffee Roaster's Companion. Scott Rao. Original book source of the DTR and declining-RoR framework; all Rao claims in the article were additionally verified against his public articles above.","Lindsey, Z. R., et al. (2024). Caffeine content in filter coffee brews as a function of degree of roast and extraction yield. Scientific Reports 14, 29126. DOI: 10.1038/s41598-024-80385-3 (peer-reviewed): on the same small drum roaster and same recipe, batches dropped at onset of first crack read about 196.1°C (natural Ethiopian) vs about 188°C (washed Ethiopian) bean-probe drop temperature (Supplementary Tables S1/S2, R0 batches) — landmark probe readings are machine- and coffee-dependent, not physical constants.","Münchow, M., Alstrup, J., Steen, I., & Giacalone, D. (2020). Roasting conditions and coffee flavor: A multi-study empirical investigation. Beverages 6(2), 29 (peer-reviewed review of eight descriptive sensory studies): roast colour was the strongest predictor of flavour; at the same colour, development time had a larger effect than time to first crack. Cited only for that finding; it does not support any specific DTR range."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "烘焙科學",
+      "item": "https://bnotescoffee.com/category/roasting"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "烘焙曲線判讀入門：升溫率、發展期與曲線語言",
+      "item": "https://bnotescoffee.com/articles/roast-curve-analysis-basics.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "RoR 的數字為什麼跟別人差一倍？是我烘錯了嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "多半不是烘錯，是單位不同。RoR 依軟體的「時間表達」計算：每 30 秒上升 5 °C 與每分鐘上升 10 °C 是同一件事，但數字看起來差一倍；若再混入 °F 與 °C 的差異，差距更大。比較前先確認兩邊的時間表達（30 秒或 60 秒）與溫度單位一致，再談形狀與高低。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "DTR 一定要落在 20–25% 才算烘得好嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一定。20–25% 是烘焙作家 Scott Rao 從他杯測過的兩萬多鍋批次中觀察到的經驗區間：最出色的約 20 鍋裡有 18 鍋落在這個範圍。但他本人明言這是「整數、好記」的相關性觀察、不保證成功，且適用情境是傳統滾筒機、入豆量大於六成容量、下豆點在一爆結束到二爆開始之間。超出這個情境，或你的杯測結果不支持時，不要硬套。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一爆到底是幾度？為什麼每個來源寫的都不一樣？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "因為探針讀數不是物理常數。探針的位置、粗細與反應速度都會改變讀數，豆子本身也有差：同行評審研究（Lindsey 等人，2024）在同一台烘豆機、同一烘法下，日曬豆一爆起點約 196 °C、水洗豆約 188 °C。正確做法是聽聲音標記一爆、記錄你這台機器當下的讀數，把它當成你自己的參考值，而不是去找一個通用溫度。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "曲線圖很漂亮，是不是就代表這鍋一定好喝？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。曲線是過程紀錄，風味的終審是杯測。研究回顧（Münchow 等人，2020）指出豆色是風味最強的預測因子，曲線形狀是在豆色之外調整發展程度的工具；而且 RoR 會受探針與軟體平滑設定影響，圖面平滑不等於杯中平順。判讀流程的最後一步永遠是喝，並把杯測結論寫回這鍋的紀錄裡。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "沒有烘焙軟體、只有紙筆紀錄，也能判讀曲線嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "可以，判讀需要的是「固定條件＋一致標記＋可比較的紀錄」，軟體只是幫你算得快。每 30 秒或 1 分鐘手抄一次豆溫，就能事後算出每段的 RoR；記下入豆、回溫點、轉黃、一爆開始與下豆的時間，就能算 DTR。重點是每鍋用同樣的抄寫間隔與一爆標記法，你的手抄表就是你的曲線。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-14T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-10T00:00:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="烘焙科學" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="21 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="烘焙科學" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.webp" srcset="https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero-480.webp 480w, https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero-960.webp 960w, https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.webp 1408w" sizes="100vw" alt="烘焙軟體螢幕上的咖啡烘焙曲線圖特寫：豆溫曲線緩升、升溫率曲線緩降，旁邊放著剛下豆冷卻中的咖啡豆，畫面無可辨識品牌文字、無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">烘焙科學</div>
+    <div class="article-h1"    role="heading" aria-level="1">烘焙曲線判讀入門：升溫率、發展期與曲線語言</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 21 分鐘閱讀</span>
+    <span>📝 約 8,350 字</span>
+    <span>✍️ BNotes 編輯部</span>
+    <span>🔍 最後查核：2026-12-10</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/roasting">烘焙科學</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">烘焙曲線判讀入門：升溫率、發展期與曲線語言</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">烘焙曲線判讀入門：升溫率、發展期與曲線語言</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 21 分鐘</span></div></div>
+<p>烘焙曲線圖看起來很專業：兩三條線在螢幕上爬升，旁邊還有一條上上下下的升溫率曲線。但判讀曲線其實只需要先抓住三件事——豆溫線告訴你「現在到哪裡」，升溫率（RoR）告訴你「正以多快的速度往前走」，發展期比例（DTR）告訴你「一爆之後你用了總時間的多少」。把這三件事分開看，曲線就不再是一團線，而是一鍋豆子的行車紀錄。</p>
+<p>先講分工：實際動手烘第一鍋、挑機器與操作流程，看<a href="/articles/home-roasting-beginners-complete">自家烘焙完整入門</a>；烘完之後這鍋算淺焙還是中焙、顏色怎麼對照，看<a href="/articles/roast-level-guide">咖啡烘焙度指南</a>；一爆與二爆本身的成因與聲音判讀，我們在<a href="/articles/first-crack-second-crack-science">一爆與二爆：烘焙關鍵決策點的科學</a>裡專篇處理，這篇只把一爆當作曲線上的計時地標引用，不重述成因。這一篇只做一件事：教你把一張曲線圖從左到右讀懂。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：曲線是紀錄工具，不是及格標準</strong><p>判讀曲線的順序是：先確認這鍋的基本條件（機器、探針、入豆量）跟上一鍋一樣，再看地標出現的時間與順序，接著看升溫率的形狀，最後才計算發展期比例，並用杯測結果驗證。任何單一數字——包括最常被引用的「DTR 20–25%」——都只是特定烘焙師的經驗指標，不是烘焙的黃金比例，更不是好喝的保證。</p><ul><li>豆溫（BT）看位置、升溫率（RoR）看速度，兩個要一起讀；先比「跟自己上一鍋的差異」，不要先比「跟別人的數字差多少」</li><li>DTR 20–25% 是 Scott Rao 的經驗觀察值：有出處、有限定條件，不是標準</li><li>曲線判讀的終點是杯子：圖再漂亮，也要喝了才算數</li></ul></div>
+
+<h2>曲線圖上到底有哪幾條線</h2>
+<p>現代烘焙軟體（例如 Cropster、Artisan）即時畫出的圖，橫軸是時間、縱軸是溫度，最常見三條線：</p>
+<ul><li><strong>豆溫線（Bean Temperature, BT）：</strong>探針埋在翻滾的豆堆裡量到的溫度。它是整張圖的主角，其他線都是對它的註解。</li><li><strong>環境溫線（Environmental Temperature, ET）：</strong>探針位在烘焙室的氣流裡，量的是豆子周圍熱空氣的溫度。ET 比 BT 高出多少，大致反映還有多少熱量可以灌進豆子。</li><li><strong>升溫率線（Rate of Rise, RoR）：</strong>不是另一支探針，而是軟體把豆溫線「每段時間升了幾度」算出來畫成的第二條線，下一節專門講。</li></ul>
+<p>有一個前提要先講清楚，後面所有判讀都建立在它上面：<strong>探針量到的不是豆子真正的核心溫度，而是探針周圍豆子與空氣混合的溫度。</strong>探針的位置、粗細與反應速度不同，同一鍋豆在不同機器上讀出的數字可以差好幾度。烘焙作家 Scott Rao 就提醒，探針太粗會讓升溫率曲線看起來比實際更「頓」或更「衝」，他在實務上建議豆溫探針直徑不要大於 4 mm 再來對曲線形狀下強烈結論。所以曲線數字只在「同一台機器、同一個探針、同樣的入豆量」之間有直接可比性——這是判讀的第一條紀律。</p>
+
+<h2>沿著一鍋走：曲線上的五個地標</h2>
+<p>把一鍋豆從入豆到下豆照時間順序走一遍，曲線上會依序出現五個地標。記住地標的「順序與意義」，比背每個地標的溫度重要得多。</p>
+<p><strong>入豆（Charge）。</strong>生豆倒進預熱好的烘焙室的那一刻。入豆前烘焙室的溫度（入豆溫）與入豆量，共同決定這一鍋的起跑條件；入豆量愈大、冷豆的總熱容量愈大，需要的預熱就愈足。判讀動作：每鍋固定入豆量與入豆溫，後面的比較才成立。</p>
+<p><strong>回溫點（Turning Point）。</strong>冷豆一進去，豆溫探針的讀數會先急跌，跌到最低點、開始回升的那個點就是回溫點。注意：回溫點是「探針讀數的最低點」，不代表豆子真的曾經那麼冷——它是探針與豆子溫度開始接軌的位置。判讀動作：回溫點出現的時間與溫度每鍋都差不多，是這鍋起跑正常的早期訊號；若明顯偏移，先查入豆量與預熱是否跟上一鍋不同。</p>
+<p><strong>轉黃點（Yellowing）。</strong>豆子由綠轉黃、青草味轉成乾草與麵包氣味的階段，代表乾燥階段大致結束、褐變反應（梅納反應）接手。這裡沒有一個放諸四海的精確溫度：實務上是靠顏色與氣味判斷，而不是盯著某個溫度數字。判讀動作：用眼睛與鼻子標記轉黃的時間，記錄下來跟上一鍋比，不要拿別台機器的轉黃溫度來套自己的機器。</p>
+<p><strong>一爆（First Crack）。</strong>豆子發出連續爆裂聲的起點（成因與判讀細節見<a href="/articles/first-crack-second-crack-science">一爆專篇</a>）。在曲線判讀裡，一爆有兩個身分：一是發展期的起點時鐘，二是升溫率最容易出狀況的位置。Rao 對一爆起點的標記法是「聽到不只一兩聲零星爆裂」才算開始——標記法不同，算出來的發展期就不同，所以同一位烘焙師必須每鍋用同一個標記法。判讀動作：標記一爆開始的時間與當下豆溫，這是你這台機器專屬的參考值。</p>
+<p><strong>下豆（Drop）。</strong>把豆子排出到冷卻盤的那一刻，烘焙結束。下豆當下的豆溫（下豆溫）、總時間與豆色，是這一鍋的「結案三件套」。判讀動作：三件套連同杯測結果一起記，下一鍋才有對照組。</p>
+<p>為什麼堅持不背溫度？因為一爆的探針讀數真的會動。同行評審研究（Lindsey 等人，2024）用同一台小型滾筒烘豆機、同一個烘法烘兩支衣索比亞豆，在一爆起點下豆的日曬豆讀數約為 196 °C、水洗豆卻約為 188 °C——同一台機器、同一支探針，只換豆子就差了約 8 °C。溫度地標是「你這台機器遇上這支豆子」的讀數，不是物理常數。</p>
+
+<h2>升溫率 RoR：曲線的速度表</h2>
+<p>RoR 是豆溫的變化率：一段時間內豆溫升（或降）了幾度。依 Cropster 官方說明文件的定義，RoR 曲線顯示的是在一個「時間表達」（time expression，例如 30 秒或 60 秒）內豆溫的增減；官方給的換算例子是：RoR 為 5（以 30 秒計）代表豆溫每 30 秒上升 5 °C，換算就是每分鐘 10 °C。這裡藏著初學者最常踩的坑：<strong>同一個 RoR 數字，單位不同、意思差一倍。</strong>比較兩張曲線前，先確認兩邊的時間表達與溫度單位（°C 或 °F）是否相同。</p>
+<p>RoR 好用在哪？它對溫度變化的反應比豆溫線本身快。Cropster 官方文件指出，把即時 RoR 與參考曲線疊在一起，可以比豆溫線早約 30–60 秒看出偏離。白話說：豆溫線是位置，RoR 是提前預警——等豆溫線看得出不對，通常已經晚了半分鐘以上。</p>
+<p><strong>「平順下降的 RoR」要怎麼看待。</strong>Scott Rao 在其烘焙著作與文章中主張：他杯測過的大量批次裡，表現最好的一批，RoR 從回溫點到下豆大致呈平順、持續下降的形狀。這是目前曲線判讀最廣被引用的實務主張，但要正確引用它：它是資深從業者以大量杯測經驗歸納的主張，不是受控感官實驗的結論。把它當「優先檢查的形狀」很合理，把它當物理定律就過頭了。</p>
+<p>與下降形狀相對的，是兩個有名字的異常形狀：</p>
+<ul><li><strong>崩落（Crash）：</strong>RoR 在短時間內急速下跌，常發生在一爆初期。Rao 的解釋是一爆時豆芯大量釋放水分，水分比豆表與探針冷，蒸發冷卻一時壓過供熱。他進一步主張，明顯的崩落是「烘焙味（baked）」——空洞、平淡、甜感流失——的主要成因。</li><li><strong>反彈（Flick）：</strong>崩落之後、常在烘焙尾段，RoR 又重新往上爬。Rao 在 Cropster 官方部落格的專文中指出，反彈代表豆溫升速重新加快，與焦味與細緻度流失有關，即使豆色還很淺也可能發生；他也認為許多人以為「高 DTR 帶來烘烤味」的案例，元兇其實是反彈而不是 DTR 本身。</li></ul>
+<p>判讀動作很具體：一爆前後各留一分鐘的注意力，看 RoR 是平順滑落、急墜、還是墜後反彈；三種形狀對應完全不同的修正方向（供熱節奏、入豆量、尾段火力），不要混為一談。</p>
+
+<h2>發展期與 DTR：最常被誤傳的一個比例</h2>
+<p>發展期是「一爆開始到下豆」這段時間。發展期比例（Development Time Ratio, DTR）就是把發展期除以總烘焙時間，再乘以 100%。算例（純算術）：一鍋在一爆 8 分 45 秒開始、10 分 30 秒下豆，發展期是 1 分 45 秒，總時間 630 秒，DTR ＝ 105 ÷ 630 × 100% ≈ 16.7%。公式本身沒有爭議，爭議都在「多少才對」。</p>
+<p><strong>「DTR 20–25%」的正確出處與正確讀法。</strong>這個區間來自 Scott Rao：他 2014 年在 Daily Coffee News 的專文與其同年著作《The Coffee Roaster's Companion》中提出，他回顧自己杯測過、留有豆溫數據的兩萬多鍋批次，發現其中最出色的約 20 鍋裡，有 18 鍋的 DTR 落在 20–25%。但 Rao 本人把話說得很清楚，引用時不能省略：第一，這是他挑的「整數、好記」的區間，是相關性觀察、不是證明；第二，他的適用情境是傳統滾筒機、入豆量大於六成容量、下豆點在一爆結束到二爆開始之間；第三，他原話是 DTR 在區間內「不保證烘得好」，它比較像成功的一個先決條件、一個平衡的標記，而不是配方。超出他的情境（例如極淺焙、熱風機、小入豆量），這個區間沒有承諾。</p>
+<p>還要補一個算術層面的提醒：DTR 只看比例、不看絕對時間。20% 的 10 分鐘鍋是 2 分鐘發展期，20% 的 14 分鐘鍋是 2 分 48 秒——比例相同，反應進行的程度並不相同。所以 DTR 必須跟總時間、下豆溫與豆色一起讀，單獨拿它當食譜，就是 Rao 本人反對的用法。</p>
+<p>學術面能給的支持到哪裡？Münchow 等人（2020）彙整八項敘述性感官研究的回顧發現：豆色（烘焙度）是風味最強的預測因子，但在豆色相同時，發展時間的影響大於「到一爆所花的時間」。這支持「發展期值得認真管理」，但沒有任何同行評審研究證立某個 DTR 區間是最佳值。坊間把 20–25% 稱為「黃金比例」的說法，是把一位從業者的經驗指標升格成定律，本站不採用這個講法。</p>
+
+<h2>曲線判讀詞彙對照表</h2>
+<p>下表是本站彙編的判讀詞彙表：左欄是曲線圖與烘焙紀錄上會出現的術語，中欄是白話定義，右欄是看到它時實際要做的判讀動作。建議第一次讀曲線時對著表逐項打勾。</p>
+<table><thead><tr><th>術語</th><th>白話定義</th><th>判讀動作</th></tr></thead><tbody>
+<tr><td>入豆 Charge</td><td>生豆倒進已預熱烘焙室的時刻與當時室溫</td><td>固定入豆量與入豆溫並記錄；變動時先註記，後面地標偏移多半從這裡來</td></tr>
+<tr><td>豆溫 BT</td><td>埋在豆堆裡的探針讀數，是豆子與周圍空氣的混合溫度</td><td>只跟自己同機同探針的紀錄比；換機器先重新建立基準鍋</td></tr>
+<tr><td>環境溫 ET</td><td>烘焙室氣流的溫度，代表還能灌進豆子的熱</td><td>看 ET 與 BT 的差距：差距快速縮小，代表升速即將放緩</td></tr>
+<tr><td>回溫點 Turning Point</td><td>入豆後探針讀數跌到最低、開始回升的點</td><td>核對出現時間與溫度是否與基準鍋接近；偏移先查入豆量與預熱</td></tr>
+<tr><td>轉黃 Yellowing</td><td>豆色由綠轉黃、乾燥階段結束的視覺與氣味地標</td><td>用眼睛與鼻子標記時間，不套用別台機器的溫度數字</td></tr>
+<tr><td>升溫率 RoR</td><td>豆溫在一段時間（30 或 60 秒）內升降的度數</td><td>先確認時間表達與 °C／°F 單位，再看形狀；與參考曲線疊圖比對</td></tr>
+<tr><td>平順下降 Declining RoR</td><td>RoR 自回溫點後大致持續、平順地變小（Rao 的實務主張）</td><td>當作優先檢查的目標形狀；做不到時先找崩落或反彈發生在哪一段</td></tr>
+<tr><td>崩落 Crash</td><td>RoR 短時間急墜，常見於一爆初期</td><td>回看一爆前後的供熱操作；與杯中的空洞、平淡、甜感流失對照驗證</td></tr>
+<tr><td>反彈 Flick</td><td>RoR 在尾段重新上升，常接在崩落之後</td><td>檢查尾段火力與烘焙室蓄熱；淺色卻有焦味時優先懷疑它</td></tr>
+<tr><td>一爆開始 First Crack（標記）</td><td>聽到不只一兩聲零星爆裂的時刻（Rao 的標記法）</td><td>每鍋用同一標記法；標記一確定，發展期與 DTR 才有意義</td></tr>
+<tr><td>發展期 Development Time</td><td>一爆開始到下豆的絕對時間</td><td>與總時間一起記錄；不要只記比例、丟掉分鐘數</td></tr>
+<tr><td>發展期比例 DTR</td><td>發展期 ÷ 總時間 × 100%</td><td>對照 Rao 20–25% 時連同其情境條件一起讀；不單獨當食譜</td></tr>
+<tr><td>下豆 Drop</td><td>豆子排出至冷卻盤、烘焙結束的時刻</td><td>記錄下豆溫、總時間、豆色三件套，連同杯測結果歸檔</td></tr>
+<tr><td>參考曲線 Reference Curve</td><td>過去喝起來最好的一鍋的完整紀錄曲線</td><td>新鍋即時疊圖比對，偏離先看 RoR（比豆溫早約 30–60 秒示警）</td></tr>
+<tr><td>烘焙味 Baked</td><td>Rao 用語：空洞、平淡、像麵包紙板、甜感流失的風味缺陷</td><td>杯中出現時，回查該鍋 RoR 是否有明顯崩落，不要先怪豆子</td></tr>
+</tbody></table>
+
+<h2>判讀實作：五個步驟讀完一鍋</h2>
+<ol><li><strong>先對條件：</strong>這鍋的機器、探針、入豆量、入豆溫，跟你的基準鍋一樣嗎？不一樣，先把差異寫下來，不要急著評論曲線。</li><li><strong>再對地標：</strong>回溫點、轉黃、一爆開始依序出現了嗎？各自的時間跟基準鍋差多少？地標系統性提早或延後，通常是入豆條件或供熱總量的問題。</li><li><strong>看 RoR 形狀：</strong>整體是平順下降嗎？一爆附近有沒有崩落？尾段有沒有反彈？把異常形狀出現的時間點圈出來。</li><li><strong>算 DTR 並湊齊結案資料：</strong>發展期幾分幾秒、DTR 多少、下豆溫與豆色如何，四樣一起記。只記 DTR 一個數字，等於把其他三樣證據丟掉。</li><li><strong>用杯子驗證、一次只改一件事：</strong>杯測結果跟曲線異常對得上嗎？下一鍋只針對一個變因調整（例如只改一爆前的供熱節奏），改完再比。一次改三樣，曲線變好你也不知道是哪一樣有效。</li></ol>
+
+<h2>四個最常見的誤讀</h2>
+<ul><li><strong>把別人的溫度抄過來用。</strong>探針位置與粗細不同，地標溫度本來就會差好幾度；同機同探針換一支豆，一爆讀數就能差約 8 °C（Lindsey 等人，2024）。抄溫度不如抄方法：地標的順序、標記法與判讀順序。</li><li><strong>把 DTR 20–25% 當黃金比例。</strong>它是 Rao 在限定情境下的經驗觀察，連他本人都不稱它為保證。你的機器、入豆量與目標焙度不在他的情境裡時，硬套區間只會把其他更重要的訊號（豆色、下豆溫、杯測）擠到旁邊。</li><li><strong>只看比例、不看絕對時間。</strong>DTR 相同、總時間不同的兩鍋，發展期可以差近一分鐘。比例是索引，不是內容本身。</li><li><strong>追一條完美平滑的線。</strong>RoR 是豆溫的導數，天生比豆溫線敏感、容易抖動；軟體的平滑設定會改變線的樣子。為了圖好看而過度操作火力，可能圖變順了、杯子卻變差。判讀的終審永遠是杯測。</li></ul>
+
+<h2>結語：先學會讀，再談怎麼烘</h2>
+<p>曲線判讀的價值，不在於背下任何一組「正確數字」，而在於讓每一鍋都留下可比較的紀錄：條件固定、地標標記一致、RoR 形狀有人檢視、DTR 跟總時間與豆色一起歸檔、最後由杯測定案。做到這五件事，你的曲線圖就會從裝飾品變成真正的筆記本。想開始動手記錄，先回<a href="/articles/home-roasting-beginners-complete">自家烘焙完整入門</a>把第一鍋烘出來；烘完對照<a href="/articles/roast-level-guide">咖啡烘焙度指南</a>確認焙度，你的第一張參考曲線就誕生了。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">RoR 的數字為什麼跟別人差一倍？是我烘錯了嗎？</summary><div class="faq-answer"><p>多半不是烘錯，是單位不同。RoR 依軟體的「時間表達」計算：每 30 秒上升 5 °C 與每分鐘上升 10 °C 是同一件事，但數字看起來差一倍；若再混入 °F 與 °C 的差異，差距更大。比較前先確認兩邊的時間表達（30 秒或 60 秒）與溫度單位一致，再談形狀與高低。</p></div></details><details class="faq-item"><summary class="faq-question">DTR 一定要落在 20–25% 才算烘得好嗎？</summary><div class="faq-answer"><p>不一定。20–25% 是烘焙作家 Scott Rao 從他杯測過的兩萬多鍋批次中觀察到的經驗區間：最出色的約 20 鍋裡有 18 鍋落在這個範圍。但他本人明言這是「整數、好記」的相關性觀察、不保證成功，且適用情境是傳統滾筒機、入豆量大於六成容量、下豆點在一爆結束到二爆開始之間。超出這個情境，或你的杯測結果不支持時，不要硬套。</p></div></details><details class="faq-item"><summary class="faq-question">一爆到底是幾度？為什麼每個來源寫的都不一樣？</summary><div class="faq-answer"><p>因為探針讀數不是物理常數。探針的位置、粗細與反應速度都會改變讀數，豆子本身也有差：同行評審研究（Lindsey 等人，2024）在同一台烘豆機、同一烘法下，日曬豆一爆起點約 196 °C、水洗豆約 188 °C。正確做法是聽聲音標記一爆、記錄你這台機器當下的讀數，把它當成你自己的參考值，而不是去找一個通用溫度。</p></div></details><details class="faq-item"><summary class="faq-question">曲線圖很漂亮，是不是就代表這鍋一定好喝？</summary><div class="faq-answer"><p>不是。曲線是過程紀錄，風味的終審是杯測。研究回顧（Münchow 等人，2020）指出豆色是風味最強的預測因子，曲線形狀是在豆色之外調整發展程度的工具；而且 RoR 會受探針與軟體平滑設定影響，圖面平滑不等於杯中平順。判讀流程的最後一步永遠是喝，並把杯測結論寫回這鍋的紀錄裡。</p></div></details><details class="faq-item"><summary class="faq-question">沒有烘焙軟體、只有紙筆紀錄，也能判讀曲線嗎？</summary><div class="faq-answer"><p>可以，判讀需要的是「固定條件＋一致標記＋可比較的紀錄」，軟體只是幫你算得快。每 30 秒或 1 分鐘手抄一次豆溫，就能事後算出每段的 RoR；記下入豆、回溫點、轉黃、一爆開始與下豆的時間，就能算 DTR。重點是每鍋用同樣的抄寫間隔與一爆標記法，你的手抄表就是你的曲線。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://help.cropster.com/3260390" target="_blank" rel="noopener">Cropster. About Rate of Rise (RoR)（官方說明文件，廠商文件）</a> — 支撐 RoR 的定義：RoR 曲線顯示豆溫在「時間表達」（如 30 秒或 60 秒）內的增減、數學上為溫度曲線的導數；以及即時 RoR 與參考曲線疊圖可比豆溫線早約 30–60 秒看出偏離；經 Cropster Help Center 核對，查核日期 2026-12-14。</li>
+<li><a href="https://www.cropster.com/blog-post/focus-on-the-rate-of-rise/" target="_blank" rel="noopener">Cropster. Discover the Benefits of Roasting with Rate of Rise（官方部落格，廠商文件）</a> — 支撐 RoR 換算例：RoR 為 5（30 秒計）＝豆溫每 30 秒升 5 °C＝每分鐘 10 °C；以及改變時間表達只改變顯示單位、不改變曲線形狀；經 cropster.com 核對，查核日期 2026-12-14。</li>
+<li><a href="https://dailycoffeenews.com/2014/08/12/roast-development-time-and-the-prerequisite-for-any-successful-roast/" target="_blank" rel="noopener">Rao, S. Roast Development Time and the Prerequisite for Any Successful Roast. Daily Coffee News（2014）</a> — 支撐 DTR 20–25% 的原始出處：其最出色批次的一爆均始於總時間的 75–80%（即 DTR 20–25%）；原文同時明言達到該區間「不保證」烘焙出色、只是成功的前提之一；並註明其一爆標記法為「聽到不只一兩聲零星爆裂」；經 dailycoffeenews.com 核對，查核日期 2026-12-14。</li>
+<li><a href="https://www.scottrao.com/blog/2016/8/25/development-time-ratio" target="_blank" rel="noopener">Rao, S. Development Time Ratio. scottrao.com（2016）</a> — 支撐 20–25% 的完整限定：係「整數」區間、源自兩萬多鍋中最佳約 20 鍋有 18 鍋落入該範圍、作者自承「不是證明」；適用情境為傳統滾筒機、入豆量 &gt;60% 容量、下豆於一爆結束至二爆開始之間；DTR 是「眾多指標之一」、是可打破的經驗法則；經 scottrao.com 核對，查核日期 2026-12-14。</li>
+<li><a href="https://www.scottrao.com/blog/2018/2/24/what-is-baked-coffee-most-pros-dont-know" target="_blank" rel="noopener">Rao, S. What is Baked Coffee? scottrao.com（2018）</a> — 支撐 RoR 定義（每分鐘豆堆溫度上升度數）、崩落（crash）成因（一爆初期豆芯大量釋放水分致 RoR 急墜）、烘焙味（baked）與明顯崩落的關聯（空洞、平淡、甜感流失），以及探針直徑對 RoR 形狀的影響（建議豆溫探針 ≤4 mm 再下強烈結論）；經 scottrao.com 核對，查核日期 2026-12-14。</li>
+<li><a href="https://www.cropster.com/blog-post/the-flick-updated-for-2021/" target="_blank" rel="noopener">Rao, S. The Flick, Updated for 2021. Cropster Blog（2021，廠商平台刊載之具名專文）</a> — 支撐反彈（flick）定義（豆溫 RoR 重新加速）、與焦味及細緻度流失的關聯，以及「高 DTR 產生烘烤味」的常見歸因可能其實源於反彈；經 cropster.com 核對，查核日期 2026-12-14。</li>
+<li>Rao, S. (2014). The Coffee Roaster's Companion. Scott Rao. — DTR 與平順下降 RoR 主張的原始著作出處（與上列 Daily Coffee News 專文同年）；本文之 Rao 主張均另以其公開專文逐項核對，未僅憑書名引用。</li>
+<li><a href="https://doi.org/10.1038/s41598-024-80385-3" target="_blank" rel="noopener">Lindsey, Z. R., et al. (2024). Caffeine content in filter coffee brews as a function of degree of roast and extraction yield. Scientific Reports, 14, 29126（同行評審）</a> — 支撐地標溫度的機器／豆子依賴性：同一小型滾筒烘豆機、同一烘法下，日曬與水洗衣索比亞豆在一爆起點下豆的探針讀數分別約為 196 °C 與 188 °C（補充資料 Tables S1／S2 之 R0 批次下豆溫）；經期刊原文與其數據彙編核對，查核日期 2026-12-14。</li>
+<li>Münchow, M., Alstrup, J., Steen, I., &amp; Giacalone, D. (2020). Roasting conditions and coffee flavor: A multi-study empirical investigation. Beverages, 6(2), 29（同行評審回顧） — 支撐「豆色為風味最強預測因子；豆色相同時，發展時間的影響大於到一爆的時間」；本文據此將 DTR 定位為豆色之外的調整工具，不以此文支持任何特定 DTR 區間；經期刊文獻核對，查核日期 2026-12-14。</li>
+</ol><p class="ref-note">本文的數字紀律：RoR 與 DTR 的定義出自 Cropster 官方文件與 Rao 原文；「DTR 20–25%」全篇一律以「Rao 的經驗指標＋限定情境」呈現，不寫成標準或黃金比例；一爆等溫度地標不給通用精確值，僅引用同行評審研究中「同機同法、兩支豆讀數不同」的實測對照（約 196 °C 與約 188 °C）說明讀數會變動。Rao 的平順下降 RoR、崩落與反彈均屬從業者經驗主張（非受控感官實驗），文中已逐處標明其證據等級。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/first-crack-second-crack-science"><span class="related-kicker">烘焙科學</span><span class="related-card-title">一爆與二爆：烘焙關鍵決策點的科學</span></a><a class="related-card" href="/articles/home-roasting-beginners-complete"><span class="related-kicker">烘焙科學</span><span class="related-card-title">自家烘焙完整入門：從爆米花機到熱風烘豆機，你的第一批100g實驗</span></a><a class="related-card" href="/articles/roast-level-guide"><span class="related-kicker">烘焙科學</span><span class="related-card-title">咖啡烘焙度指南：從淺焙到深焙的風味變化</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    headerHtml+='<span>🔍 最後查核：2026-12-10</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+<!-- bn-nl-footer -->
+<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
+  <div class="bn-nl-inner">
+    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
+    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，訂閱完成就能下載；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
+    <form class="bn-nl-form" data-source="footer" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
+    </form>
+    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<style>
+.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
+.bn-nl-inner{max-width:560px;margin:0 auto}
+.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
+.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
+.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
+.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
+.bn-nl-btn:disabled{opacity:.6;cursor:default}
+.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
+.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
+</style>
+<script>
+(function(){
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.querySelector('.bn-nl-email').value.trim();
+    var hp=form.querySelector('input[name="website"]').value;
+    var note=form.parentElement.querySelector('.bn-nl-note');
+    var btn=form.querySelector('.bn-nl-btn');
+    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    btn.disabled=true;btn.textContent='訂閱中...';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp})})
+      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();var dl=document.createElement('a');dl.href='/downloads/pour-over-cheat-sheet.pdf';dl.setAttribute('download','');dl.className='bn-nl-dl';dl.textContent='📥 下載《手沖黃金參數速查表》（PDF）';note.appendChild(document.createElement('br'));note.appendChild(dl);
+          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
+        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
+      })
+      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';});
+  });
+})();
+</script>
+<!-- /bn-nl-footer -->
+
+</body>
+</html>
