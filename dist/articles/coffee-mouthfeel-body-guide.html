@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="Body 不是味道、是觸感。這篇用 WCR Sensory Lexicon 的四個觸感詞與 SCA CVA 的五個勾選詞，把咖啡的口感與餘韻講清楚：厚度、油潤、口乾、金屬感各自是什麼、有哪些官方參考樣；TDS、多醣、油脂與濾材如何影響口感；再附一張在家可做的判讀練習表，用水、糖水、番茄汁與牛奶當錨點，分三欄記錄厚度、質地與餘韻觸感。">
+<meta name="keywords" content="咖啡口感,Body,醇厚度,mouthfeel,餘韻,WCR Sensory Lexicon,SCA CVA,口感判讀,紙濾,金屬濾網,咖啡觸感,品飲練習">
+<meta property="og:title" content="咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習">
+    <meta property="og:description" content="Body 不是味道、是觸感。這篇用 WCR Sensory Lexicon 的四個觸感詞與 SCA CVA 的五個勾選詞，把咖啡的口感與餘韻講清楚：厚度、油潤、口乾、金屬感各自是什麼、有哪些官方參考樣；TDS、多醣、油脂與濾材如何影響口感；再附一張在家可做的判讀練習表，用水、糖水、番茄汁與牛奶當錨點，分三欄記錄厚度、質地與餘韻觸感。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional"></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="Body 不是味道、是觸感。這篇用 WCR Sensory Lexicon 的四個觸感詞與 SCA CVA 的五個勾選詞，把咖啡的口感與餘韻講清楚：厚度、油潤、口乾、金屬感各自是什麼、有哪些官方參考樣；TDS、多醣、油脂與濾材如何影響口感；再附一張在家可做的判讀練習表，用水、糖水、番茄汁與牛奶當錨點，分三欄記錄厚度、質地與餘韻觸感。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習","description":"Body 不是味道、是觸感。這篇用 WCR Sensory Lexicon 的四個觸感詞與 SCA CVA 的五個勾選詞，把咖啡的口感與餘韻講清楚：厚度、油潤、口乾、金屬感各自是什麼、有哪些官方參考樣；TDS、多醣、油脂與濾材如何影響口感；再附一張在家可做的判讀練習表，用水、糖水、番茄汁與牛奶當錨點，分三欄記錄厚度、質地與餘韻觸感。","url":"https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html","datePublished":"2026-12-14T00:00:00+08:00","dateModified":"2026-12-14T19:46:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html"},"keywords":"咖啡口感,Body,醇厚度,mouthfeel,餘韻,WCR Sensory Lexicon,SCA CVA,口感判讀,紙濾,金屬濾網,咖啡觸感,品飲練習","citation":["World Coffee Research. Sensory Lexicon, 2nd Edition (2017). worldcoffeeresearch.org/resources/sensory-lexicon.","Chambers, E. IV, et al. (2016). Development of a 'living' lexicon for descriptive sensory analysis of brewed coffee. Journal of Sensory Studies, 31(6), 465–480. DOI: 10.1111/joss.12237.","Specialty Coffee Association (2024). SCA Standard 103-2024: Coffee Value Assessment — Descriptive Assessment.","Specialty Coffee Association (2024). SCA Standards 102/103/104-2024: Coffee Value Assessment (adopted Nov 2024, superseding the 2004 Cupping Protocol and Form).","Linne, B. M. (2022). Identification and Characterization of Chemical Compounds Contributing to Coffee Body (PhD dissertation, Ohio State University); ACS Fall 2021 presentation of the same work (Linne, Simons, Peterson et al.).","Gloess, A. N., et al. (2013). Comparison of nine common coffee extraction methods: instrumental and sensory analysis. European Food Research and Technology, 236, 607–627. DOI: 10.1007/s00217-013-1917-x.","Frost, S. C., Ristenpart, W. D., & Guinard, J.-X. (2020). Effects of brew strength, brew yield, and roast on the sensory quality of drip brewed coffee. Journal of Food Science. DOI: 10.1111/1750-3841.15326.","Nunes, F. M., & Coimbra, M. A. (2001). Chemical characterization of the high molecular weight material extracted with hot water from green and roasted arabica coffee. Journal of Agricultural and Food Chemistry, 49(4), 1773–1782. DOI: 10.1021/jf0012953."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "感官與品飲",
+      "item": "https://bnotescoffee.com/category/sensory"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習",
+      "item": "https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Body 和 mouthfeel 到底差在哪裡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Body 指咖啡在口中的重量與厚度，是觸感的一部分；mouthfeel（口感）是整個觸感家族，還包括質地、油潤感、包覆感與口乾等感覺。SCA 的現行 CVA 評鑑已用 mouthfeel 取代 body 作為正式欄位：先評 0–15 的整體強度，再從粗糙、油潤、滑順、口乾、金屬感五個詞中勾選最多兩個。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "TDS 高，Body 就一定厚嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不一定，但方向上相關。九種沖煮法的對照研究發現總固形物與質地／Body 的感官評分呈正相關，濃度提高時黏稠感通常傾向增加；不過研究也顯示，包覆感、澀感等觸感來自分子與口腔的直接作用，不只是把水變稠。所以 TDS 可以當參考，不能拿來預測或代替口感判讀。TDS 的量測與計算請看萃取率與 TDS 專文。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "紙濾和金屬濾網，口感真的差很多嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "方向上有差，幅度因豆與參數而異。紙濾會攔下大部分懸浮微粒與油脂成分，金屬濾網讓油滴與細粉通過得比較多；九法對照研究中，法壓壺（金屬濾網）的脂肪酸含量最高、濾紙手沖最低。一般經驗是金屬濾網的口感較厚、包覆感較明顯，紙濾較乾淨輕盈——建議用同一支豆只換濾材盲喝對照，親自確認幅度，不要聽信任何倍數說法。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "喝完嘴巴乾乾的，是 Body 不好嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "口乾（mouth drying）是口感的一種質地，本身不是好壞判斷。在 WCR Lexicon 裡它有正式定義與明礬溶液參考樣；在 CVA 裡它只是五個勾選詞之一。強度與品質是分開的：乾澀明顯只說明「有這個觸感」，這杯整體好不好，要看情感式評鑑與你的偏好，不能用乾不乾單獨下結論。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在家練習判讀口感，最少要準備什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "準備三樣就夠：一組錨點飲品（水、5% 糖水、番茄汁或低脂牛奶）、同一支豆的兩種濾材對照（紙濾與金屬濾網各一杯、其他條件全部固定）、一張分三欄的筆記（厚度強度、質地勾選、餘韻觸感）。同一組對照在不同天重複兩到三次，三次結論一致才算數。錨點與步驟的出處與做法，見本文的判讀練習表。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-14T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-10T00:00:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="感官與品飲" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="22 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="感官與品飲工具" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.webp" srcset="https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero-480.webp 480w, https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero-960.webp 960w, https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.webp 1408w" sizes="100vw" alt="杯測桌上兩杯並排的咖啡，一杯經紙濾沖煮清澈透亮、一杯經金屬濾網沖煮帶細微懸浮感，旁邊放著番茄汁、牛奶與糖水等口感對照飲品小杯與品飲筆記，光線明亮乾淨，無品牌文字無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">感官與品飲工具</div>
+    <div class="article-h1"    role="heading" aria-level="1">咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 22 分鐘閱讀</span>
+    <span>📝 約 8,790 字</span>
+    <span>✍️ BNotes 編輯部</span>
+    <span>🔍 最後查核：2026-12-10</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/sensory">感官與品飲</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 22 分鐘</span></div></div>
+<p>先講最重要的一句：Body（醇厚度）不是味道，是觸感。它指的是咖啡在嘴裡的重量與厚度——像水一樣輕，還是像牛奶一樣有存在感。SCA 現在用一個更大的詞來談這件事，叫 mouthfeel（口感）：除了重量與厚度，還包括質地、油潤感，以及喝完之後留在嘴裡的乾澀或包覆感。這篇只談觸感這一個向度：Body 到底是什麼、專業上怎麼判讀、哪些因素會改變它，以及你如何在家一步一步練出判讀力。</p>
+<p>先把分工講清楚，免得你讀重複的東西：品飲詞彙的整體語言，我們在<a href="/articles/sca-tasting-vocabulary-guide">SCA 咖啡品飲語言入門</a>談過；TDS 與萃取率的科學面與量測方法，在<a href="/articles/coffee-tds-extraction-guide">萃取率與 TDS 專文</a>裡講透了，本篇只帶過結論並互鏈；感官的整體訓練法，看<a href="/articles/cup-tasters-palate-training-guide">Cup Tasters 感官訓練篇</a>。這一篇只做一件事：把「觸感」單獨拆開來看。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：Body 是觸感，不是濃度，也不是好壞</strong><p>Body 講的是咖啡在舌頭與口腔裡的重量、厚度與包覆感，屬於觸覺，不是酸甜苦等味覺。SCA 的現行評鑑（CVA）已用 mouthfeel 取代 body 作為正式欄位：先給 0–15 的強度，再從粗糙、油潤、滑順、口乾、金屬感五個詞裡勾選最多兩個。強度高不等於品質好——那是另一份情感式評鑑在管的事。在家判讀的關鍵，是先有對照錨點，再分開記錄「多厚」與「什麼質地」。</p><ul><li>定義：WCR Sensory Lexicon 把口感拆成口乾、厚度、金屬感、油潤四個可量測的觸感詞彙，各有標準參考樣</li><li>影響因素：總溶解固形物（TDS）、多醣等大分子、油脂與懸浮微粒、濾材，都會改變觸感，但沒有單一因素能決定它</li><li>練習法：用日常飲品當錨點（水、糖水、番茄汁、牛奶），照固定步驟比較，筆記分開寫強度與質地</li></ul></div>
+
+<h2>Body 與 mouthfeel：同一個家族，範圍不一樣</h2>
+<p>早期的 SCA 杯測表裡，Body 的定義是「液體在口中的觸覺感受，特別是舌頭與上顎之間感受到的感覺」（舊制杯測協議用語，Ohio State 大學 Linne 博士論文引述）。這個定義抓住了核心：Body 是觸覺。但它只描述了「重量感」這一面，說不完一杯咖啡在嘴裡的全部觸感——有些咖啡不厚，卻留下一層包覆感；有些不重，卻明顯乾澀。</p>
+<p>所以 SCA 在 2024 年正式採用的 CVA（Coffee Value Assessment，咖啡價值評鑑）裡，把欄位名稱從 body 換成 mouthfeel。依描述式評鑑標準 SCA-103-2024，mouthfeel 的定義是：咖啡在口中的觸覺知覺，不含溫度感覺；它涵蓋厚度（黏稠程度）、質地，以及澀感這類觸覺性質。白話說：body 是 mouthfeel 裡面「重量與厚度」的那一塊，mouthfeel 是整個觸感家族。</p>
+<p>判讀方式也跟著變細。描述式評鑑裡，品飲者先為 mouthfeel 的整體強度在 0 到 15 的量尺上標一個位置（低、中、高只是量尺上的參考點），再從五個質地詞裡勾選最多兩個最符合的（下一節有表）。標準同時明說：強度只表示「有多少」，不表示「好不好」。一杯口感強烈的咖啡，不會因此自動變成比較好的咖啡；品質判斷屬於另一份情感式評鑑表。把「描述」與「喜好」分開，是 CVA 最重要的紀律，也是你在家寫筆記時最值得學的一條。</p>
+
+<h2>WCR Sensory Lexicon 的四個觸感詞：口感的標準字典</h2>
+<p>要讓不同的人用同一個詞指同一種感覺，需要一本字典。World Coffee Research（WCR，世界咖啡研究組織）的 Sensory Lexicon 就是這本字典：它由美國堪薩斯州立大學的感官分析中心建立、德州農工大學驗證，2016 年出版第一版（110 個屬性）、2017 年第二版。編纂論文由 Chambers 等人發表於《Journal of Sensory Studies》（DOI: 10.1111/joss.12237）。這本字典不評好壞，只做三件事：給每個詞下定義、給一個可以實際喝到的參考樣、給參考樣的強度值（0–15 量尺）。</p>
+<p>整本字典裡，專屬「口感」的詞只有四個。這是本篇的第一個彙編表——把 Lexicon 的觸感詞彙、定義大意、官方參考樣與強度一次對照（定義為編輯白話轉述，參考樣與強度值照 Lexicon 第二版原文）：</p>
+<table><thead><tr><th>英文詞彙</th><th>中文對照</th><th>感覺是什麼（白話）</th><th>Lexicon 參考樣與強度</th></tr></thead><tbody>
+<tr><td>Thickness</td><td>厚度</td><td>用舌頭推開飲料時，感覺到的厚實程度</td><td>5% 蔗糖溶液＝2.0；番茄汁＝4.0</td></tr>
+<tr><td>Oily</td><td>油潤感</td><td>吞下或吐出之後，留在口腔表面的油膜感有多少</td><td>1% 低脂牛奶＝3.0；半鮮奶油（half-and-half）＝6.0</td></tr>
+<tr><td>Mouth Drying</td><td>口乾／乾澀感</td><td>舌面與口腔邊緣出現乾燥、收縮或微刺的感覺</td><td>0.05% 明礬溶液＝2.5；0.07% 明礬溶液＝3.5</td></tr>
+<tr><td>Metallic</td><td>金屬感</td><td>讓人聯想到錫罐或鋁箔的香氣與口感</td><td>0.10% 氯化鉀溶液＝1.5</td></tr>
+</tbody></table>
+<p>請注意厚度參考樣的訊息：連番茄汁在這把尺上也只有 4.0。咖啡之間的厚度差異，本來就發生在一個很窄的範圍裡——這就是為什麼判讀口感需要對照錨點，而不是憑一句「這杯好厚」。</p>
+
+<h2>SCA CVA 的五個勾選詞：把質地說得更白話</h2>
+<p>CVA 的描述式評鑑另外給了一組更貼近杯測現場的詞。強度量尺管「多厚」，這五個詞管「是哪一種觸感」，最多勾兩個：</p>
+<table><thead><tr><th>CVA 詞彙</th><th>中文對照</th><th>標準給的例子</th></tr></thead><tbody>
+<tr><td>Rough</td><td>粗糙</td><td>有細粒、粉感或沙感，如土耳其式連渣一起喝的咖啡</td></tr>
+<tr><td>Oily</td><td>油潤</td><td>油脂的感覺，如加了一點奶油的咖啡</td></tr>
+<tr><td>Smooth</td><td>滑順</td><td>絨滑、絲滑或糖漿般的質地，例子是糖漿本身</td></tr>
+<tr><td>Mouth-drying</td><td>口乾</td><td>乾燥、收縮、微刺，參考樣同 Lexicon 的明礬溶液</td></tr>
+<tr><td>Metallic</td><td>金屬感</td><td>錫罐或鋁箔般的氣息與感覺，參考樣同 Lexicon 的氯化鉀溶液</td></tr>
+</tbody></table>
+<p>兩套詞彙不衝突：Lexicon 是研究用的字典，定義與參考樣最嚴格；CVA 的五個詞是杯測表上的勾選工具，比較好上手。你在家寫筆記，可以直接借用 CVA 這五個詞當質地欄位——它們有官方出處，比自己發明形容詞可靠得多。至於「果汁感」「奶油感」這類日常比喻，可以寫，但請跟官方詞彙分開欄位，免得日後回看時分不清哪個是標準詞、哪個是個人聯想。</p>
+
+<h2>研究怎麼拆 Body：四個子感覺，而不是一個分數</h2>
+<p>Body 感覺起來像一件事，科學上卻是好幾件事的合成。美國 Ohio State 大學的研究團隊（Linne 等人）先請受過訓練的描述分析小組，從 Body 分數高低不同的滴濾咖啡裡分辨觸感，歸納出四個可以彼此區分的子屬性：包覆感（mouthcoating）、澀感（astringency）、粉感（chalkiness）與厚度（thickness）。也就是說，兩杯 Body 分數相同的咖啡，可能一杯贏在包覆、一杯贏在厚度——只給一個總分，會把這種差別抹掉。</p>
+<p>團隊進一步分離咖啡中的成分去對應感覺，得到幾個方向性的結果：烘焙中梅納反應產生的類黑精（melanoidins）與澀感有關；兩種咖啡醯奎寧酸（3-CQA 與 4-CQA，屬於綠原酸家族）與包覆感有關；粉感則與一個含胺基酸的新發現化合物有關（ACS Fall 2021 發表、Linne 2022 年博士論文）。這些是「哪些小分子參與了觸感」的初步證據，不是配方表——你不能靠增減某個成分精準調出口感。但它至少推翻了一個常見的簡化說法：口感不只是「油多不多」或「濃不濃」，小分子直接作用於口腔感受，同樣參與其中。</p>
+
+<h2>哪些因素會改變口感：有證據的四個方向</h2>
+<p><strong>一、濃度（TDS）相關，但不是等號。</strong>九種沖煮法的儀器與感官對照研究（Gloess 等人，2013，DOI: 10.1007/s00217-013-1917-x）發現，總固形物與質地／Body 的感官評分呈正相關；UC Davis 團隊關於沖煮強度與萃取的研究（Frost 等人，2020，DOI: 10.1111/1750-3841.15326）也支持「溶出物較多時，黏稠感傾向較高」的方向。但相關不是等號：TDS 量的是溶進水裡的物質總量，其中只有一部分參與觸感，而且前一節的研究顯示，有些觸感來自分子與口腔的直接作用，不是把水「變稠」。所以本篇只下這個結論：濃度提高，口感通常傾向變厚，但不能用 TDS 數字預測口感，更不能把兩者畫上等號。想深入 TDS 與萃取率怎麼量、怎麼算，請讀<a href="/articles/coffee-tds-extraction-guide">萃取率與 TDS 專文</a>。</p>
+<p><strong>二、多醣等大分子提供「 creamy 感」的材料。</strong>咖啡熱水萃取物中的高分子量物質以多醣為主（阿拉伯半乳聚醣與半乳甘露聚醣等），學界早有研究指出，這類多醣與入口的滑順、奶油般感覺有關（Nunes 與 Coimbra，2001，DOI: 10.1021/jf0012953）。它們是少數真的能影響液體物理性質的成分——但請注意，日常沖煮咖啡的實際黏度仍然非常接近水，差異小到需要對照才喝得出來（回想一下：番茄汁在 Lexicon 尺上也只有 4.0）。</p>
+<p><strong>三、油脂與懸浮微粒：進得了杯，才有貢獻。</strong>咖啡豆本身含油脂，但大部分油脂留在咖啡渣裡，只有少部分以微小油滴或附著在細微粒上的形式進到杯中。Gloess 等人（2013）的九法對照裡，法壓壺（金屬濾網、浸泡後壓濾）的脂肪酸含量在各法中最高，濾紙手沖最低——方向與日常經驗一致：讓更多油滴與微粒進杯的方法，口感通常較厚、包覆感較明顯。</p>
+<p><strong>四、濾材是你可以親手換的變因。</strong>承上：紙濾會攔下大部分懸浮微粒，也會留住油脂裡的雙萜類成分（咖啡醇 cafestol 等）；金屬濾網（如法壓壺濾網、金屬濾杯）孔隙較大，油滴與細粉通過得比較多。所以同一支豆、同一套參數，只換濾材，就能做出一組乾淨的口感對照組——這也是下一節練習表的核心設計。需要提醒：濾材研究的硬證據主要落在「成分進杯量不同」，口感差異的方向有感官研究與上述成分研究支持，但「差多少」沒有統一數字，本篇不給倍數或百分比。</p>
+<p>另外兩個常被問的因素，本篇只給定性交代：烘焙深淺會改變類黑精等成分的組成，進而影響澀感與包覆感的方向，但沒有簡單的「越深越厚」定律；溫度下降時觸感判讀會改變，SCA 的杯測流程本來就安排隨降溫多次品飲，所以練習時請固定在相近溫度比較，不要拿燙口的第一口跟放涼的最後一口對比。</p>
+
+<h2>餘韻裡的觸感：喝完之後，嘴裡還剩下什麼</h2>
+<p>標題裡的「餘韻」，在 CVA 裡對應 aftertaste（餘韻／後味）這個獨立欄位：它評的是吞下之後，風味與感覺持續的狀態。餘韻有兩條線索，一條是香氣與味道的延續（那是風味的領域，本篇不展開），另一條正是觸感的延續——包覆感還在不在、乾澀感何時出現、多久才散。判讀餘韻的觸感線，只問三個問題：吞下後口腔表面還留著一層東西嗎（包覆）？留的是滑潤還是乾澀？大概幾口呼吸之後消失？把這三個答案跟入口時的厚度分開寫，你的筆記就會自然分成「入口口感」與「餘韻觸感」兩段，這正是專業品飲把 mouthfeel 與 aftertaste 分欄的原因。</p>
+
+<h2>口感判讀練習表：在家就能做的四步</h2>
+<p>這是本篇的第二個彙編，也是編輯依 Lexicon 與 CVA 的定義設計的家庭練習（不是官方課程內容）。核心想法只有一個：先用你買得到的飲品建立錨點，再用同一支豆、只換一個變因做對照。</p>
+<table><thead><tr><th>錨點飲品</th><th>它幫你校準什麼</th><th>出處／說明</th></tr></thead><tbody>
+<tr><td>白開水</td><td>厚度的零點；任何咖啡都應該比它「有東西」</td><td>編輯錨點</td></tr>
+<tr><td>5% 糖水（5 克糖＋95 克水）</td><td>輕微厚度的下限參照</td><td>Lexicon 的 Thickness 參考樣，強度 2.0</td></tr>
+<tr><td>番茄汁</td><td>明顯但仍屬輕量的厚度</td><td>Lexicon 的 Thickness 參考樣，強度 4.0</td></tr>
+<tr><td>1% 低脂牛奶</td><td>輕度油潤與包覆</td><td>Lexicon 的 Oily 參考樣，強度 3.0</td></tr>
+<tr><td>濃紅茶（多泡幾分鐘）</td><td>口乾／乾澀感的日常類比</td><td>編輯類比錨點；Lexicon 的正式參考樣是明礬溶液，不建議在家自行調配</td></tr>
+</tbody></table>
+<ol>
+<li><strong>先喝錨點，再喝咖啡：</strong>練習開始前，先依序喝水、糖水、番茄汁（或牛奶），在嘴裡記住每一級的厚度位置。不要背數字，記住「我的舌頭推開它時，阻力大概這樣」。</li>
+<li><strong>做一組只換濾材的對照：</strong>同一支豆、同粉量、同水溫、同粉水比，一杯走紙濾、一杯走金屬濾網（或法壓壺）。兩杯放在相近溫度、編號盲喝——這是本篇唯一指定要做的對照實驗，因為它的變因最乾淨、證據最完整。</li>
+<li><strong>分三欄記錄，不要只寫一個分數：</strong>第一欄寫厚度強度（借 CVA 的 0–15 量尺，寫你自己的相對位置即可）；第二欄勾質地（粗糙／油潤／滑順／口乾／金屬感，最多兩個，照 CVA 的規則）；第三欄寫餘韻觸感（包覆還在嗎？乾澀何時出現？）。</li>
+<li><strong>重複三次再下結論：</strong>同一組對照在不同天重做兩到三次，三次都指向同一方向，才把結論寫進你的長期筆記。單次品飲受溫度、身體狀態與前一餐影響太大——這也是為什麼專業校正從不靠單場定生死，家庭版的道理相同。更完整的感官穩定訓練，請接著看<a href="/articles/cup-tasters-palate-training-guide">感官訓練篇</a>。</li>
+</ol>
+
+<h2>最常見的三個誤判</h2>
+<p><strong>誤判一：把「濃」當成「厚」。</strong>加倍粉量沖出來的咖啡 TDS 較高、味道較重，但如果它喝起來水水的、沒有包覆感，它的 Body 仍然偏輕。濃度與口感相關，但判讀時要分開問：「味道多重？」與「嘴裡多厚？」是兩個問題。</p>
+<p><strong>誤判二：把苦或澀當成 Body 好。</strong>澀感（口乾）是觸感的一種沒錯，但它只是質地欄裡的一個詞，不代表厚度，更不代表品質。CVA 把強度與品質分開評，就是為了防這種混淆：一杯又乾又澀的咖啡，mouthfeel 強度可能不低，品質印象卻可以很差。</p>
+<p><strong>誤判三：以為深焙必然厚、淺焙必然薄。</strong>烘焙會改變成分組成，但口感還同時受濃度、多醣、油脂進杯量與濾材影響。把「深焙＝厚」當定律，你會在盲喝時先入為主——練習表要求盲喝，正是為了把這種預期拿掉。</p>
+<p>最後收一句：Body 不是玄學，也不是形容詞比賽。它有字典（Lexicon）、有量尺（CVA 0–15）、有勾選詞、有參考樣。你缺的只是一組錨點與三次重複——從下一杯咖啡開始，分三欄寫，你就已經在用專業的方法判讀口感了。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">Body 和 mouthfeel 到底差在哪裡？</summary><div class="faq-answer"><p>Body 指咖啡在口中的重量與厚度，是觸感的一部分；mouthfeel（口感）是整個觸感家族，還包括質地、油潤感、包覆感與口乾等感覺。SCA 的現行 CVA 評鑑已用 mouthfeel 取代 body 作為正式欄位：先評 0–15 的整體強度，再從粗糙、油潤、滑順、口乾、金屬感五個詞中勾選最多兩個。</p></div></details><details class="faq-item"><summary class="faq-question">TDS 高，Body 就一定厚嗎？</summary><div class="faq-answer"><p>不一定，但方向上相關。九種沖煮法的對照研究發現總固形物與質地／Body 的感官評分呈正相關，濃度提高時黏稠感通常傾向增加；不過研究也顯示，包覆感、澀感等觸感來自分子與口腔的直接作用，不只是把水變稠。所以 TDS 可以當參考，不能拿來預測或代替口感判讀。TDS 的量測與計算請看萃取率與 TDS 專文。</p></div></details><details class="faq-item"><summary class="faq-question">紙濾和金屬濾網，口感真的差很多嗎？</summary><div class="faq-answer"><p>方向上有差，幅度因豆與參數而異。紙濾會攔下大部分懸浮微粒與油脂成分，金屬濾網讓油滴與細粉通過得比較多；九法對照研究中，法壓壺（金屬濾網）的脂肪酸含量最高、濾紙手沖最低。一般經驗是金屬濾網的口感較厚、包覆感較明顯，紙濾較乾淨輕盈——建議用同一支豆只換濾材盲喝對照，親自確認幅度，不要聽信任何倍數說法。</p></div></details><details class="faq-item"><summary class="faq-question">喝完嘴巴乾乾的，是 Body 不好嗎？</summary><div class="faq-answer"><p>口乾（mouth drying）是口感的一種質地，本身不是好壞判斷。在 WCR Lexicon 裡它有正式定義與明礬溶液參考樣；在 CVA 裡它只是五個勾選詞之一。強度與品質是分開的：乾澀明顯只說明「有這個觸感」，這杯整體好不好，要看情感式評鑑與你的偏好，不能用乾不乾單獨下結論。</p></div></details><details class="faq-item"><summary class="faq-question">在家練習判讀口感，最少要準備什麼？</summary><div class="faq-answer"><p>準備三樣就夠：一組錨點飲品（水、5% 糖水、番茄汁或低脂牛奶）、同一支豆的兩種濾材對照（紙濾與金屬濾網各一杯、其他條件全部固定）、一張分三欄的筆記（厚度強度、質地勾選、餘韻觸感）。同一組對照在不同天重複兩到三次，三次結論一致才算數。錨點與步驟的出處與做法，見本文的判讀練習表。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://worldcoffeeresearch.org/resources/sensory-lexicon" target="_blank" rel="noopener">World Coffee Research. Sensory Lexicon, 2nd Edition (2017)</a> — 支撐觸感詞彙主張：Mouthfeel 類別含 Mouth Drying、Thickness、Metallic、Oily 四詞，各附定義、參考樣與強度（Thickness：5% 蔗糖溶液 2.0、番茄汁 4.0；Oily：1% 低脂牛奶 3.0、half-and-half 6.0；Mouth Drying：0.05% 明礬溶液 2.5、0.07% 明礬溶液 3.5；Metallic：0.10% 氯化鉀溶液 1.5）；第一版 2016 年含 110 個屬性；查核日期 2026-12-14。</li>
+<li>Chambers, E. IV, et al. (2016). Development of a "living" lexicon for descriptive sensory analysis of brewed coffee. <em>Journal of Sensory Studies</em>, 31(6), 465–480. DOI: <a href="https://doi.org/10.1111/joss.12237" target="_blank" rel="noopener">10.1111/joss.12237</a> — 支撐 Lexicon 編纂主張：由堪薩斯州立大學感官分析中心以受訓小組、逾百款來自 14 國的咖啡建立 110 個屬性與參考樣，德州農工大學參與驗證；查核日期 2026-12-14。</li>
+<li>Specialty Coffee Association (2024). SCA Standard 103-2024: Coffee Value Assessment — Descriptive Assessment. — 支撐 CVA 主張：mouthfeel 定義為口中觸覺知覺（不含溫度），涵蓋厚度／黏稠、質地與澀感；以 0–15 量尺評整體強度，質地自 Rough、Oily、Smooth、Mouth-drying、Metallic 五詞勾選最多兩個（Rough 例為土耳其式咖啡、Oily 例為加奶油的咖啡、Smooth 例為糖漿、Mouth-drying 與 Metallic 之參考樣分別同 Lexicon 的明礬與氯化鉀溶液）；強度不代表品質；查核日期 2026-12-14（經 SCA 官方標準文件與多個逐條引述該標準的專業來源交叉核對）。</li>
+<li>Specialty Coffee Association (2024). SCA Standards 102/103/104-2024: Coffee Value Assessment（2024 年 11 月正式採用，取代 2004 年杯測協議與表格）。 — 支撐制度主張：CVA 為現行杯測標準、body 欄位由 mouthfeel 取代、aftertaste 為獨立評鑑欄位；查核日期 2026-12-14。</li>
+<li>Linne, B. M. (2022). <em>Identification and Characterization of Chemical Compounds Contributing to Coffee Body</em>（Ohio State University 博士論文）；及 ACS Fall 2021 發表 "Identification and characterization of chemical compounds contributing to coffee body"（Linne、Simons、Peterson 等）。 — 支撐 Body 拆解主張：受訓描述分析小組歸納出 mouthcoating、astringency、chalkiness、thickness 四個子屬性；類黑精與澀感有關、3-CQA 與 4-CQA 與包覆感有關、粉感與含胺基酸化合物有關；舊制 Body 定義「液體在口中的觸覺感受」亦引自此論文脈絡；查核日期 2026-12-14。</li>
+<li>Gloess, A. N., et al. (2013). Comparison of nine common coffee extraction methods: instrumental and sensory analysis. <em>European Food Research and Technology</em>, 236, 607–627. DOI: <a href="https://doi.org/10.1007/s00217-013-1917-x" target="_blank" rel="noopener">10.1007/s00217-013-1917-x</a> — 支撐成分與方法主張：總固形物與質地／Body 感官評分呈正相關；脂肪酸含量以法壓壺最高、濾紙咖啡最低；查核日期 2026-12-14。</li>
+<li>Frost, S. C., Ristenpart, W. D., &amp; Guinard, J.-X. (2020). Effects of brew strength, brew yield, and roast on the sensory quality of drip brewed coffee. <em>Journal of Food Science</em>. DOI: <a href="https://doi.org/10.1111/1750-3841.15326" target="_blank" rel="noopener">10.1111/1750-3841.15326</a> — 支撐濃度方向主張：沖煮強度（TDS）提高時，黏稠（viscous）等觸感屬性傾向隨之提高；查核日期 2026-12-14。</li>
+<li>Nunes, F. M., &amp; Coimbra, M. A. (2001). Chemical characterization of the high molecular weight material extracted with hot water from green and roasted arabica coffee. <em>Journal of Agricultural and Food Chemistry</em>, 49(4), 1773–1782. DOI: <a href="https://doi.org/10.1021/jf0012953" target="_blank" rel="noopener">10.1021/jf0012953</a> — 支撐大分子主張：咖啡熱水萃取物的高分子量物質以多醣（阿拉伯半乳聚醣、半乳甘露聚醣）為主，此類多醣與入口滑順、奶油般感覺的關聯為該領域的研究基礎；查核日期 2026-12-14。</li>
+</ol><p class="ref-note">查核紀律：本文所有精確數字僅有三類——Lexicon 參考樣濃度與強度值、CVA 的 0–15 量尺與「最多勾選兩個」、Lexicon 的 110 個屬性——全數回官方文件或同儕審查論文。濾材造成的成分差異只寫方向、不寫倍數或百分比（坊間流傳的精確攔截率未取得一手落點，詳見查證紀錄）。口感判讀練習表為編輯依 Lexicon 與 CVA 定義設計的家庭練習，已在文中標明，非 SCA 或 WCR 的官方課程內容；濃紅茶僅為口乾感的日常類比錨點，Lexicon 的正式參考樣為明礬溶液，不建議在家調配。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/sca-tasting-vocabulary-guide"><span class="related-kicker">感官與品飲語言</span><span class="related-card-title">SCA 咖啡品飲語言入門</span></a><a class="related-card" href="/articles/coffee-tds-extraction-guide"><span class="related-kicker">沖煮科學</span><span class="related-card-title">萃取率與 TDS：讀懂 SCA 沖煮控制圖</span></a><a class="related-card" href="/articles/cup-tasters-palate-training-guide"><span class="related-kicker">感官訓練</span><span class="related-card-title">Cup Tasters 感官訓練：如何練出更穩定的味覺判斷</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    headerHtml+='<span>🔍 最後查核：2026-12-10</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+<!-- bn-nl-footer -->
+<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
+  <div class="bn-nl-inner">
+    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
+    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，訂閱完成就能下載；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
+    <form class="bn-nl-form" data-source="footer" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
+    </form>
+    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<style>
+.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
+.bn-nl-inner{max-width:560px;margin:0 auto}
+.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
+.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
+.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
+.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
+.bn-nl-btn:disabled{opacity:.6;cursor:default}
+.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
+.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
+</style>
+<script>
+(function(){
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.querySelector('.bn-nl-email').value.trim();
+    var hp=form.querySelector('input[name="website"]').value;
+    var note=form.parentElement.querySelector('.bn-nl-note');
+    var btn=form.querySelector('.bn-nl-btn');
+    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    btn.disabled=true;btn.textContent='訂閱中...';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp})})
+      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();var dl=document.createElement('a');dl.href='/downloads/pour-over-cheat-sheet.pdf';dl.setAttribute('download','');dl.className='bn-nl-dl';dl.textContent='📥 下載《手沖黃金參數速查表》（PDF）';note.appendChild(document.createElement('br'));note.appendChild(dl);
+          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
+        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
+      })
+      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';});
+  });
+})();
+</script>
+<!-- /bn-nl-footer -->
+
+</body>
+</html>

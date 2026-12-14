@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://bnotescoffee.com/articles/arabica-vs-robusta-complete-guide</loc>
-    <lastmod>2026-05-13</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -212,7 +212,7 @@
   </url>
   <url>
     <loc>https://bnotescoffee.com/articles/espresso-parameters</loc>
-    <lastmod>2026-02-05</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -291,6 +291,24 @@
   <url>
     <loc>https://bnotescoffee.com/articles/home-cupping-beginner-guide</loc>
     <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/roast-curve-analysis-basics</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/first-crack-second-crack-science</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>

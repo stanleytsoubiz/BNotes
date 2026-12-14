@@ -1,0 +1,800 @@
+---
+title: "一爆與二爆：烘焙關鍵決策點的科學"
+date: 2026-12-14
+status: published
+category: roasting
+description: "一爆像爆米花、二爆像麥片泡牛奶，聲音背後是豆內壓力兩次撐裂細胞壁。這篇用聲學論文的逐聲量測（Wilson 2014：一爆內部豆溫約 200°C、頻譜尖峰 800 Hz 對 15,000 Hz、爆裂速率每分鐘 100 次對 500 次以上）與 2024 年烘焙實驗，拆解兩次爆裂的成因、發展期決策與 DTR 20–25% 經驗法則的證據等級，並把每個溫度數字的量測口徑標清楚。"
+cover_image: "https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.webp"
+reading_time: 15
+b1_reviewed_at: 2026-12-14T11:42:00-08:00
+b3_self_checked_at: 2026-12-14T11:42:30-08:00
+gm_approved_at: 2026-12-14T11:43:00-08:00
+---
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一爆與二爆：烘焙關鍵決策點的科學 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="一爆像爆米花、二爆像麥片泡牛奶，聲音背後是豆內壓力兩次撐裂細胞壁。這篇用聲學論文的逐聲量測（Wilson 2014：一爆內部豆溫約 200°C、頻譜尖峰 800 Hz 對 15,000 Hz、爆裂速率每分鐘 100 次對 500 次以上）與 2024 年烘焙實驗，拆解兩次爆裂的成因、發展期決策與 DTR 20–25% 經驗法則的證據等級，並把每個溫度數字的量測口徑標清楚。">
+<meta name="keywords" content="一爆,二爆,第一爆,第二爆,咖啡烘焙,發展期,發展期比例,DTR,烘豆聲音,first crack,second crack,烘焙科學">
+<meta property="og:title" content="一爆與二爆：烘焙關鍵決策點的科學">
+    <meta property="og:description" content="一爆像爆米花、二爆像麥片泡牛奶，聲音背後是豆內壓力兩次撐裂細胞壁。這篇用聲學論文的逐聲量測（Wilson 2014：一爆內部豆溫約 200°C、頻譜尖峰 800 Hz 對 15,000 Hz、爆裂速率每分鐘 100 次對 500 次以上）與 2024 年烘焙實驗，拆解兩次爆裂的成因、發展期決策與 DTR 20–25% 經驗法則的證據等級，並把每個溫度數字的量測口徑標清楚。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"></noscript></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/first-crack-second-crack-science">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/first-crack-second-crack-science">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="一爆與二爆：烘焙關鍵決策點的科學 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="一爆像爆米花、二爆像麥片泡牛奶，聲音背後是豆內壓力兩次撐裂細胞壁。這篇用聲學論文的逐聲量測（Wilson 2014：一爆內部豆溫約 200°C、頻譜尖峰 800 Hz 對 15,000 Hz、爆裂速率每分鐘 100 次對 500 次以上）與 2024 年烘焙實驗，拆解兩次爆裂的成因、發展期決策與 DTR 20–25% 經驗法則的證據等級，並把每個溫度數字的量測口徑標清楚。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"一爆與二爆：烘焙關鍵決策點的科學","description":"一爆像爆米花、二爆像麥片泡牛奶，聲音背後是豆內壓力兩次撐裂細胞壁。這篇用聲學論文的逐聲量測（Wilson 2014：一爆內部豆溫約 200°C、頻譜尖峰 800 Hz 對 15,000 Hz、爆裂速率每分鐘 100 次對 500 次以上）與 2024 年烘焙實驗，拆解兩次爆裂的成因、發展期決策與 DTR 20–25% 經驗法則的證據等級，並把每個溫度數字的量測口徑標清楚。","url":"https://bnotescoffee.com/articles/first-crack-second-crack-science.html","datePublished":"2026-12-14T00:00:00+08:00","dateModified":"2026-12-14T11:43:00-08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/first-crack-second-crack-science.html"},"keywords":"一爆,二爆,第一爆,第二爆,咖啡烘焙,發展期,發展期比例,DTR,烘豆聲音,first crack,second crack,烘焙科學","citation":["Wilson, P. S. (2014). Coffee roasting acoustics. Journal of the Acoustical Society of America, 135(6), EL265–EL269. DOI: 10.1121/1.4874355 (PMID: 24907832): first crack at internal bean temperature ~200°C with steam/gas release, second crack ~230°C; first crack 15% higher peak acoustic pressure, spectral peaks ~800 Hz vs ~15 kHz (factor ~19), peak crack rates ~100/min vs >500/min; 62 first-crack and 241 second-crack events detected.","Lindsey, Z. R., Williams, J. R., Burgess, J. S., Moore, N. T., & Splichal, P. M. (2024). Caffeine content in filter coffee brews as a function of degree of roast and extraction yield. Scientific Reports, 14, 29126. DOI: 10.1038/s41598-024-80385-3 (PMCID: PMC11586412): first crack operationally defined as 3+ audible cracks within 3 s; 500 g Aillio Bullet batches of natural/washed Ethiopian dropped 0/1/3/5/7 min after first crack; extraction yields generally decreased beyond ~12–14% roasting mass loss; second crack observed only in longer-development batches (natural R5/R7, washed R7); porosity increases with roast degree.","American Chemical Society. Why does your coffee taste and smell delicious? (Reactions infographic): Maillard reaction ~150–200°C, caramelization ~170–200°C, first crack ~205°C, pyrolysis ~220°C, second crack ~225–230°C as cellulose cell-wall breakdown. Popular-science source, used only to demonstrate measurement-basis differences vs Wilson 2014.","Rao, S. (2014). Roast Development Time and the Prerequisite for Any Successful Roast. Daily Coffee News; also The Coffee Roaster's Companion (2014): development time ratio 20–25% of total roast time (first crack beginning at 75–80%) observed across his cupped batches; author states it is a prerequisite, not a guarantee. Practitioner literature, not peer-reviewed; no peer-reviewed test of DTR itself was found.","Specialty Coffee Association. Cupping Protocols (SCAA 2004, revised 2015-12-16): sample roast completed in 8–12 minutes, Agtron Gourmet 63.0 ± 1.0 on ground coffee measured 30 min–4 h after roasting — a light to light-medium sample roast dropped well before second crack."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "烘焙科學",
+      "item": "https://bnotescoffee.com/category/roasting"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "一爆與二爆：烘焙關鍵決策點的科學",
+      "item": "https://bnotescoffee.com/articles/first-crack-second-crack-science.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "一爆一定發生在 196°C 嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是固定值。196°C 是常見的探針讀數概略值之一，但探針位置、粗細與機器不同，讀數就會不同；聲學研究量到的豆子內部溫度約為 200°C。正確用法是記下自己機器上一爆出現時的讀數，當作下一次的對照基準，而不是追求一個通用數字。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "一爆和二爆的聲音怎麼分辨？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "一爆像爆米花：單顆清楚、比較大聲、頻率低、間隔稀疏，量測上高峰約每分鐘 100 次；二爆像麥片泡牛奶的細碎聲：聲音小、頻率高、非常密集，高峰每分鐘超過 500 次。兩者之間通常有一段安靜期，先聽到安靜、再聽到細密劈啪聲，多半就是二爆到了。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "發展期比例 20–25% 是科學定律嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是。它是烘豆顧問 Scott Rao 從多年杯測經驗歸納的從業者法則，他本人也強調落在區間內只是成功的前提之一、不是保證；目前沒有同儕審查研究直接驗證這個比例本身。把它當作記錄與起點參考很好，當成定律照套就過頭了。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "烘到二爆的咖啡是不是比較差？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "不是品質判定，是風格位置。二爆之後油脂出表面、苦味與煙燻感主導、產地個性退後，這正是深焙風格要的效果；代價是香氣複雜度下降、出油後氧化較快。喜歡深焙的人選它沒有問題，只要理解你買的是哪一種風格。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "為什麼有些豆子一爆很不明顯？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "爆裂需要豆內累積足夠的水蒸氣與氣體壓力。豆子水分狀態、烘焙升溫速度與機器環境都會影響爆裂的強弱；升溫太慢時，氣體可能在結構斷裂前就逐漸逸出，爆裂聲就會變得零星微弱。這也是烘豆師不只靠耳朵、還同時看顏色與聞香氣的原因：單一訊號失靈時，要有其他訊號交叉確認。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-14T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-10T00:00:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="烘焙科學" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="15 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="烘焙科學" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.webp" srcset="https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero-480.webp 480w, https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero-960.webp 960w, https://bnotescoffee.com/images/ai/first-crack-second-crack-science-hero.webp 1408w" sizes="100vw" alt="滾筒烘豆機觀察窗特寫，窗內咖啡豆正在翻滾、顏色由黃褐轉深褐，少許銀皮飛散，暖色火光映在金屬機身上，畫面無品牌文字、無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">烘焙科學</div>
+    <div class="article-h1"    role="heading" aria-level="1">一爆與二爆：烘焙關鍵決策點的科學</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 15 分鐘閱讀</span>
+    <span>📝 約 6,190 字</span>
+    <span>✍️ BNotes 編輯部</span>
+    <span>🔍 最後查核：2026-12-10</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/roasting">烘焙科學</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">一爆與二爆：烘焙關鍵決策點的科學</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">一爆與二爆：烘焙關鍵決策點的科學</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 15 分鐘</span></div></div>
+<p>烘豆烘到一半，豆子會自己發出聲音：先是一陣像爆米花的「啵、啵」聲，過一會兒如果繼續加熱，又會出現更細、更密的劈啪聲。烘豆師就是靠這兩次聲音下最重要的決定——什麼時候停火下豆。這兩次聲音有名字：第一次叫一爆，第二次叫二爆。這一篇不談烘焙度怎麼分級（那是<a href="/articles/roast-level-guide">烘焙度指南</a>的主題），也不談在家怎麼操作烘豆機（見<a href="/articles/home-roasting-beginners-complete">家用烘焙入門</a>），只談一件事：這兩次爆裂到底是什麼、為什麼會響，以及烘豆師如何用它們做決策。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：兩次爆裂，是豆子內部壓力兩次超過結構強度的聲音</strong><p>一爆是豆內的水蒸氣與二氧化碳壓力，把還帶水分、正在變脆的細胞壁撐裂，聲音大、低沉、稀疏；二爆是豆子已經乾燥多孔之後，結構再次斷裂，聲音小、高頻、密集。一爆開始，烘焙就進入「發展期」——從這一刻到下豆的每一個決定，都在調整酸、甜、苦的平衡；二爆則是多數精品烘焙不會跨過的界線。網路上常寫的「一爆 196°C、二爆 224°C」只是某類探針讀數的概略值，不是物理常數，本文會把每個數字的口徑講清楚。</p><ul><li>一爆＝水蒸氣與氣體壓力撐裂細胞壁，豆子從這一刻起才算「烘熟、可喝」</li><li>發展期＝一爆開始到下豆的時段，是風味平衡的主要調整區</li><li>二爆＝乾燥多孔的結構再次斷裂、油脂開始往表面移動，深焙的起點</li></ul></div>
+
+<h2>一爆是什麼：壓力把豆子撐開的那一聲</h2>
+<p>生豆裡含有水分。加熱過程中，水分逐漸變成水蒸氣，加上糖與胺基酸反應（二爆之前就已在進行的梅納反應，簡單說就是食物受熱變香變褐色的那一類反應）等過程產生的二氧化碳，氣體被關在豆子的細胞裡，壓力愈來愈高。豆子同時在變乾、變脆。當內部壓力超過細胞壁能承受的強度，結構就斷裂，氣體一次釋放——你聽到的「啵」聲就是這一刻。一顆豆子爆一次，整批豆子先後爆，就形成一陣持續的爆裂聲浪。</p>
+<p>這個解釋不是烘豆師的口耳相傳。美國德州大學奧斯汀分校的聲學學者 Wilson 在 2014 年把整段烘焙錄下來逐聲分析，發表於《美國聲學學會期刊》（Journal of the Acoustical Society of America）：他記錄到一爆發生在豆子內部溫度約 200°C 時，伴隨蒸氣與氣體釋放；一爆的聲音像爆米花，之後約有兩分鐘，爆裂聲慢慢停下來，進入一段安靜期。換句話說，「聽聲音判斷烘焙進度」這件行之有年的事，第一次有了逐聲量測的證據。</p>
+<p>一爆還有一個實務上的重要性：它是一個「相對標記」。每台烘豆機的溫度探針位置、粗細、反應速度都不同，同一批豆子在不同機器上，一爆出現時的探針讀數可以差很多。所以專業烘豆師記的是「我這台機器上，這支豆子在一爆時探針讀多少」，拿它當自己下一次的對照點，而不是背一個全世界通用的溫度數字。</p>
+
+<h2>二爆是什麼：乾掉的結構，第二次斷裂</h2>
+<p>一爆之後繼續加熱，豆子已經失去了大部分水分，結構變得乾燥、多孔而脆弱。溫度再往上，豆內的化學變化進入熱裂解（簡單說，就是高溫把大的有機分子直接拆解成更小的分子，會產生更多二氧化碳與苦味、煙燻感相關的化合物）。美國化學學會（American Chemical Society）的咖啡烘焙科普資料把熱裂解放在約 220°C，並指出約 225–230°C 時，細胞壁的纖維素結構斷裂，出現第二次爆裂——二爆。</p>
+<p>二爆和一爆聽起來完全不同。Wilson 的量測給了具體對照：一爆比較大聲（尖峰聲壓約高出 15%）、頻率低很多（頻譜尖峰約在 800 Hz，二爆約在 15,000 Hz，相差近 19 倍）、而且稀疏（一爆聲浪高峰約每分鐘 100 次爆裂，二爆高峰超過每分鐘 500 次）。烘豆師形容一爆像爆米花、二爆像早餐麥片泡進牛奶的細碎聲，和量測結果正好對得上：一個是單顆清楚的爆裂，一個是大量細小斷裂疊成的沙沙聲。</p>
+<p>二爆開始還有一個看得見的變化：油脂開始往豆子表面移動，豆表出現油光。這是因為結構已經多孔、通道打開，原本鎖在豆內的油脂可以往外遷移——這也是深焙豆放久了容易出油耗味的結構原因。烘到二爆之後，豆子的產地個性大多被烘焙本身的苦味與煙燻感蓋過，所以多數精品烘焙會在二爆之前、甚至一爆結束不久就下豆；會主動烘進二爆的，通常是明確要做深焙風格的產品。</p>
+
+<h2>原創彙編：一爆與二爆的證據對照表（每個數字都標口徑）</h2>
+<p>坊間文章喜歡給一個乾淨的對照表，卻很少說每個數字是怎麼量出來的。下表把分散在聲學論文、烘焙實驗與從業者文獻裡的證據彙編在一起，並逐列標明口徑——這是理解本篇所有數字的正確方式：先看口徑，再看數字。</p>
+<table><thead><tr><th>項目</th><th>一爆</th><th>二爆</th><th>口徑與來源</th></tr></thead><tbody>
+<tr><td>溫度</td><td>內部豆溫約 200°C</td><td>內部豆溫約 230°C</td><td>豆子內部溫度，非探針讀數；Wilson 2014 單一實驗（一台 0.45 kg 家用滾筒機、阿拉比卡＋羅布斯塔綜合豆）</td></tr>
+<tr><td>溫度（另一口徑）</td><td>約 205°C 起爆裂、伴隨膨脹</td><td>約 225–230°C，纖維素結構斷裂</td><td>概略豆溫；美國化學學會咖啡烘焙科普圖解，與 Wilson 的 200／230°C 大致同區間但不完全相同，正好示範「溫度值隨口徑而異」</td></tr>
+<tr><td>成因</td><td>水蒸氣與二氧化碳壓力超過細胞壁強度，結構斷裂、氣體釋放</td><td>熱裂解持續、氣體再釋放，已乾燥多孔的結構再次斷裂</td><td>Wilson 2014（成因敘述）；熱裂解約 220°C 與二爆成因引美國化學學會資料</td></tr>
+<tr><td>聲音大小</td><td>較大聲，尖峰聲壓高約 15%</td><td>較小聲</td><td>Wilson 2014 逐聲量測：一爆偵測到 62 次爆裂事件、二爆 241 次（同一烘焙批次）</td></tr>
+<tr><td>聲音頻率</td><td>低，頻譜尖峰約 800 Hz</td><td>高，頻譜尖峰約 15,000 Hz（約一爆的 19 倍）</td><td>Wilson 2014，各取 10 次爆裂事件平均的頻譜</td></tr>
+<tr><td>爆裂密度</td><td>高峰約每分鐘 100 次</td><td>高峰每分鐘超過 500 次（約一爆的 5 倍）</td><td>Wilson 2014，聲浪（chorus）期間的事件速率</td></tr>
+<tr><td>操作型定義</td><td>3 秒內聽到 3 次以上爆裂聲，記為一爆開始</td><td>實驗中僅在發展時間較長的批次被觀察到</td><td>Lindsey 等人 2024 年《Scientific Reports》烘焙實驗的操作定義與觀察（500 g 滾筒機、衣索比亞豆）</td></tr>
+<tr><td>豆表變化</td><td>膨脹、顏色轉褐，表面仍乾燥</td><td>油脂開始往表面移動，出現油光</td><td>美國化學學會資料（二爆與油脂釋出）；膨脹與孔隙隨焙度增加另見 Lindsey 等人 2024 的孔隙量測</td></tr>
+</tbody></table>
+<p>這張表最值得記住的不是任何單一數字，而是第一列與第二列的差距：同一個「一爆溫度」，內部豆溫與一般概略豆溫就寫法不同；換一台機器、換一支豆子，探針讀數還會再移動。把溫度當成自己機器上的相對標記、把聲音當成主要訊號，才是證據支持的做法。</p>
+
+<h2>發展期：一爆之後，才是決策的主場</h2>
+<p>一爆開始到下豆（把豆子倒出烘豆機冷卻）之間的時段，烘豆師稱為發展期。這段時間裡，豆子顏色快速變深，酸味逐漸下降，甜感與苦味此消彼長。2024 年 Lindsey 等人在《Scientific Reports》的實驗把這件事量了出來：他們用同一支衣索比亞豆、同一台 500 g 滾筒烘豆機，在一爆開始後 0、1、3、5、7 分鐘分別下豆做成五個批次；結果發現，萃取率大致在重量損失超過約 12–14% 之後開始下降，而且二爆只出現在發展時間較長的批次（日曬豆的 5 分鐘與 7 分鐘批次、水洗豆的 7 分鐘批次）。換成白話：一爆之後每多烘一分鐘，豆子都往「更深、萃取行為不同」的方向實實在在地移動一格，發展期不是等待，是連續的取捨。</p>
+<p>實務上，烘豆師常用「發展期比例」（development time ratio，簡稱 DTR）來記錄這個取捨：發展期時間除以總烘焙時間，再乘以 100%。這個指標由烘豆顧問 Scott Rao 提出：他回顧自己多年杯測過的大量批次後報告，那些他評為出色的批次，發展期大多落在總時間的 20–25% 之間，也就是一爆大約在總時間進行到 75–80% 時開始。他同時講得很清楚——落在這個區間只是「成功的前提之一，不是保證」，而且這個區間還沒有同儕審查研究直接驗證過，屬於從業者經驗法則。本文因此只把 20–25% 當作「業界常用的起點參考」介紹，不把它寫成科學定律；真正決定下豆時機的，仍然是顏色、香氣與實際杯測。</p>
+<p>發展期太短與太長的失敗樣貌也不同：太短，豆子外部顏色看似到位、內部卻還沒烘透，杯裡容易出現生澀的草味與尖銳的酸；太長，香氣被磨平、只剩烘焙味。Rao 的原始敘述同樣支持這個方向感：一爆在總時間 75% 之前就開始的批次容易平淡，拖過 80% 才一爆的批次則容易發展不足。這些都是經驗判讀，不是量測結論，本文照它的證據等級呈現。</p>
+
+<h2>烘豆師在一爆前後實際做的四個決策</h2>
+<ul><li><strong>一爆前：要不要讓它準時來。</strong>一爆太早，通常代表前段升溫太快，豆表與豆芯的落差大；太晚，則整批烘焙被拉長，香氣容易在爆裂前就被耗損。烘豆師在一爆前調整的是火力與風門，讓豆子以合適的速度抵達爆裂點。</li><li><strong>一爆當下：記下自己的基準點。</strong>記下這一刻的時間與探針溫度，作為這支豆子在這台機器上的對照基準；同時確認爆裂聲是連續的聲浪，而不是零星一兩顆提早爆的豆子——Lindsey 等人實驗用的「3 秒內 3 次以上」就是一個可借用的判準。</li><li><strong>發展期中：決定停在哪裡。</strong>想保留明亮酸質與產地個性，通常在一爆結束前後就下豆；想要甜感與醇厚度多一點，就讓發展期拉長。每多停留，顏色、重量損失與萃取行為都同步移動，沒有免費的選擇。</li><li><strong>二爆前：決定要不要跨線。</strong>跨進二爆，風味就正式轉入深焙的苦與煙燻主導，油脂開始出表面、保存期跟著縮短。除非產品定位就是深焙，否則二爆的聲音比較像警示：告訴你已經到了風格光譜的另一端。</li></ul>
+<p>把這四個決策和賽事烘焙師的實際取捨對照，可以接著看<a href="/articles/wbrc-2026-roasting-analysis">WBRc 賽事烘焙分析</a>；本篇負責把背後的科學講清楚，那篇看頂尖烘豆師在壓力下怎麼用同一套訊號下判斷。</p>
+
+<h2>給喝咖啡的人：你不需要烘豆，也能用上這篇</h2>
+<p>如果你是買豆的人，這篇的實用結論只有兩個。第一，看到豆表明顯出油、顏色深到近黑，你買到的多半是烘進二爆的深焙豆：風味以苦與烘焙感為主、產地個性退後，而且出油的豆子氧化更快，買小包裝、盡快喝完比較實際。第二，淺焙豆（一爆後不久下豆）保留較多酸質與產地個性，但豆子結構較緊實，沖煮時需要足夠的水溫與時間才能萃取完整——這不是品質高下，是兩種不同的風格位置，先認清自己喜歡哪一端，再挑豆子。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">一爆一定發生在 196°C 嗎？</summary><div class="faq-answer"><p>不是固定值。196°C 是常見的探針讀數概略值之一，但探針位置、粗細與機器不同，讀數就會不同；聲學研究量到的豆子內部溫度約為 200°C。正確用法是記下自己機器上一爆出現時的讀數，當作下一次的對照基準，而不是追求一個通用數字。</p></div></details><details class="faq-item"><summary class="faq-question">一爆和二爆的聲音怎麼分辨？</summary><div class="faq-answer"><p>一爆像爆米花：單顆清楚、比較大聲、頻率低、間隔稀疏，量測上高峰約每分鐘 100 次；二爆像麥片泡牛奶的細碎聲：聲音小、頻率高、非常密集，高峰每分鐘超過 500 次。兩者之間通常有一段安靜期，先聽到安靜、再聽到細密劈啪聲，多半就是二爆到了。</p></div></details><details class="faq-item"><summary class="faq-question">發展期比例 20–25% 是科學定律嗎？</summary><div class="faq-answer"><p>不是。它是烘豆顧問 Scott Rao 從多年杯測經驗歸納的從業者法則，他本人也強調落在區間內只是成功的前提之一、不是保證；目前沒有同儕審查研究直接驗證這個比例本身。把它當作記錄與起點參考很好，當成定律照套就過頭了。</p></div></details><details class="faq-item"><summary class="faq-question">烘到二爆的咖啡是不是比較差？</summary><div class="faq-answer"><p>不是品質判定，是風格位置。二爆之後油脂出表面、苦味與煙燻感主導、產地個性退後，這正是深焙風格要的效果；代價是香氣複雜度下降、出油後氧化較快。喜歡深焙的人選它沒有問題，只要理解你買的是哪一種風格。</p></div></details><details class="faq-item"><summary class="faq-question">為什麼有些豆子一爆很不明顯？</summary><div class="faq-answer"><p>爆裂需要豆內累積足夠的水蒸氣與氣體壓力。豆子水分狀態、烘焙升溫速度與機器環境都會影響爆裂的強弱；升溫太慢時，氣體可能在結構斷裂前就逐漸逸出，爆裂聲就會變得零星微弱。這也是烘豆師不只靠耳朵、還同時看顏色與聞香氣的原因：單一訊號失靈時，要有其他訊號交叉確認。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li><a href="https://doi.org/10.1121/1.4874355" target="_blank" rel="noopener">Wilson, P. S. (2014). Coffee roasting acoustics. Journal of the Acoustical Society of America, 135(6), EL265–EL269. DOI: 10.1121/1.4874355</a> — 支撐：一爆內部豆溫約 200°C、二爆約 230°C；一爆伴隨蒸氣與氣體釋放、像爆米花，二爆像麥片泡牛奶；一爆尖峰聲壓高約 15%、頻譜尖峰約 800 Hz 對約 15,000 Hz（相差近 19 倍）、爆裂速率高峰約每分鐘 100 次對超過 500 次；一爆偵測 62 次、二爆 241 次事件。開放取用論文，經 AIP 期刊頁與 PubMed（PMID: 24907832）核對，查核日期 2026-12-14。</li>
+<li><a href="https://doi.org/10.1038/s41598-024-80385-3" target="_blank" rel="noopener">Lindsey, Z. R., Williams, J. R., Burgess, J. S., Moore, N. T., &amp; Splichal, P. M. (2024). Caffeine content in filter coffee brews as a function of degree of roast and extraction yield. Scientific Reports, 14, 29126. DOI: 10.1038/s41598-024-80385-3</a> — 支撐：一爆操作型定義（3 秒內 3 次以上爆裂聲）；同一衣索比亞日曬／水洗豆在一爆後 0／1／3／5／7 分鐘下豆的實驗設計（500 g Aillio Bullet 滾筒機）；萃取率在重量損失超過約 12–14% 後大致下降；二爆僅見於發展較長的批次（日曬 R5、R7 與水洗 R7）；孔隙隨焙度增加。經 PMC 全文（PMCID: PMC11586412）核對，查核日期 2026-12-14。</li>
+<li><a href="https://acs.org/content/dam/acsorg/pressroom/reactions/infographics/why-does-your-coffee-taste-and-smell-delicious.pdf" target="_blank" rel="noopener">American Chemical Society. Why does your coffee taste and smell delicious?（Reactions 科普圖解）</a> — 支撐：梅納反應約 150–200°C、糖焦糖化約 170–200°C、一爆約 205°C 伴隨膨脹、熱裂解約 220°C、二爆約 225–230°C 為細胞壁纖維素斷裂。科普級來源，本文僅用於與 Wilson 量測對照示範口徑差異，查核日期 2026-12-14。</li>
+<li><a href="https://dailycoffeenews.com/2014/08/12/roast-development-time-and-the-prerequisite-for-any-successful-roast/" target="_blank" rel="noopener">Rao, S. (2014). Roast Development Time and the Prerequisite for Any Successful Roast. Daily Coffee News（同內容見氏著 The Coffee Roaster's Companion, 2014）</a> — 支撐：發展期比例 20–25%（一爆始於總時間 75–80%）的原始出處與其證據性質（多年杯測批次的經驗歸納）、「前提而非保證」的作者自述、一爆標記方式（聽到不只一兩聲孤立爆裂才計時）。從業者文獻，非同儕審查，本文已在正文標明其證據等級，查核日期 2026-12-14。</li>
+<li>Specialty Coffee Association. Cupping Protocols（SCAA 2004 年發布、2015-12-16 修訂）— 支撐背景脈絡：樣品烘焙須在 8–12 分鐘內完成、研磨後 Agtron Gourmet 63.0 ± 1.0，屬一爆後不久即下豆的淺至淺中焙範圍，說明專業杯測刻意不烘進二爆。經 SCA 杯測規格文件核對，查核日期 2026-12-14。</li>
+</ol><p class="ref-note">口徑提醒：本文所有溫度數字都標明是「內部豆溫」或「概略豆溫／探針讀數」。探針讀數隨機器、探針位置與豆子而異，不存在全世界通用的一爆／二爆溫度；引用本文數字時請連口徑一起引用。發展期比例 20–25% 為從業者經驗法則，未經同儕審查驗證，正文已逐處標明。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/roast-level-guide"><span class="related-kicker">烘焙科學</span><span class="related-card-title">烘焙度指南：淺焙、中焙、深焙怎麼分</span></a><a class="related-card" href="/articles/home-roasting-beginners-complete"><span class="related-kicker">烘焙科學</span><span class="related-card-title">家用烘焙入門：第一次自己烘豆的完整操作</span></a><a class="related-card" href="/articles/wbrc-2026-roasting-analysis"><span class="related-kicker">烘焙科學</span><span class="related-card-title">WBRc 2026 賽事烘焙分析：頂尖烘豆師的決策</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    headerHtml+='<span>🔍 最後查核：2026-12-10</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+<!-- bn-nl-footer -->
+<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
+  <div class="bn-nl-inner">
+    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
+    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，訂閱完成就能下載；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
+    <form class="bn-nl-form" data-source="footer" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
+    </form>
+    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<style>
+.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
+.bn-nl-inner{max-width:560px;margin:0 auto}
+.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
+.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
+.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
+.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
+.bn-nl-btn:disabled{opacity:.6;cursor:default}
+.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
+.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
+</style>
+<script>
+(function(){
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.querySelector('.bn-nl-email').value.trim();
+    var hp=form.querySelector('input[name="website"]').value;
+    var note=form.parentElement.querySelector('.bn-nl-note');
+    var btn=form.querySelector('.bn-nl-btn');
+    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    btn.disabled=true;btn.textContent='訂閱中...';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp})})
+      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();var dl=document.createElement('a');dl.href='/downloads/pour-over-cheat-sheet.pdf';dl.setAttribute('download','');dl.className='bn-nl-dl';dl.textContent='📥 下載《手沖黃金參數速查表》（PDF）';note.appendChild(document.createElement('br'));note.appendChild(dl);
+          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
+        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
+      })
+      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';});
+  });
+})();
+</script>
+<!-- /bn-nl-footer -->
+
+</body>
+</html>
