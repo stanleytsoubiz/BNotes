@@ -3,6 +3,10 @@
  * 觸發：/api/subscribe 寫入 pending 後（waitUntil 背景執行，不阻塞回應）。
  * 內容：品牌口吻、單一 CTA 連結 /api/confirm?token=<confirm_token>，7 天有效。
  * 紀錄：confirmation_sent（含 resend_id）／confirmation_error 寫入 subscriber_events。
+ * 全域速率上限（保險絲，2026-12-15 定版架構 L3）：寄送前以 subscriber_events 實算——
+ *   UTC 當日 confirmation_sent ≥ 30 或最近 1 小時 ≥ 10 → 不呼叫 Resend、改記
+ *   confirmation_capped；pending 列與 token 保留（7 天 TTL、既有 opportunistic 清理不變）。
+ *   三條寄送路徑（新訂閱／pending 重寄／退訂恢復）全經本函式，一處設限即全數涵蓋。
  * 本模組任何失敗都不得讓訂閱流程失敗——呼叫端以 waitUntil 包裹、內部亦全程 catch。
  */
 import { WELCOME_FROM } from './welcome-send.js';
@@ -50,12 +54,42 @@ async function recordEvent(env, subscriberId, eventType, metadata) {
   }
 }
 
+const CONFIRM_CAP_DAILY = 30; // UTC 當日上限（Resend 免費額度 100/日的 30%）
+const CONFIRM_CAP_HOURLY = 10; // 最近 1 小時上限
+
+async function confirmationCapHit(env) {
+  const now = new Date();
+  const dayStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate())).toISOString();
+  const hourStart = new Date(now.getTime() - 3600 * 1000).toISOString();
+  const row = await env.DB.prepare(
+    "SELECT SUM(CASE WHEN created_at >= ? THEN 1 ELSE 0 END) AS day_count, SUM(CASE WHEN created_at >= ? THEN 1 ELSE 0 END) AS hour_count FROM subscriber_events WHERE event_type = 'confirmation_sent'",
+  ).bind(dayStart, hourStart).first();
+  const dayCount = (row && row.day_count) || 0;
+  const hourCount = (row && row.hour_count) || 0;
+  return { hit: dayCount >= CONFIRM_CAP_DAILY || hourCount >= CONFIRM_CAP_HOURLY, dayCount, hourCount };
+}
+
 export async function sendConfirmationEmail(env, sub) {
   // sub: { id, email, confirm_token }
   if (!env.DB || !env.RESEND_API_KEY) {
     console.warn('[confirm] RESEND_API_KEY or DB missing — confirmation skipped for', sub.id);
     if (env.DB) await recordEvent(env, sub.id, 'confirmation_error', { reason: 'resend_key_not_configured' });
     return;
+  }
+  // 全域速率上限（保險絲）：達上限即不寄、記 confirmation_capped，pending/token 保留。
+  // 計數查詢失敗時放行（fail-open）並留 console 錯誤，避免計數層故障堵死真人確認。
+  try {
+    const cap = await confirmationCapHit(env);
+    if (cap.hit) {
+      console.warn('[confirm] global rate cap hit — skipped for', sub.id, 'day', cap.dayCount, 'hour', cap.hourCount);
+      await recordEvent(env, sub.id, 'confirmation_capped', {
+        day_count: cap.dayCount, hour_count: cap.hourCount,
+        cap_daily: CONFIRM_CAP_DAILY, cap_hourly: CONFIRM_CAP_HOURLY,
+      });
+      return;
+    }
+  } catch (err) {
+    console.error('[confirm] rate cap check failed — proceeding to send', err);
   }
   const url = confirmUrl(sub.confirm_token);
   try {
