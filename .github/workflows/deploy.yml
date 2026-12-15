@@ -5,17 +5,26 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# 部署穩定標準（2026-12-15 定版，正本：《內容站複製藍圖》部署穩定標準節）：
+# 工具版本全鎖定——Wrangler／Node／關鍵 action 一律明確版號，禁止浮動標籤與 npx 裸抓最新版；
+# 升級只能走人工核准 PR，不接受自動升級。理由：知橄 2026-12-15 部署故障教訓（工具浮動＝未受控變數）。
+# 同時間只允許一條正式部署在跑，避免互相覆蓋。
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     permissions:
       contents: write
       issues: write
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v4.4.0
+      - uses: actions/setup-node@v4.4.0
         with:
-          node-version: '20'
+          node-version: '20.19'
       - name: Strip YAML frontmatter from articles
         run: node 05_Scripts/strip-frontmatter.js
 
@@ -50,13 +59,14 @@ jobs:
 
       - name: Deploy to Cloudflare Pages
         run: |
+          # Wrangler 版本鎖定 4.173.1（2026-12-15 已驗證可成功部署；升級須走核准 PR，見檔頭標準註記）
           # Use short SHA as commit-message to avoid Cloudflare API rejecting
           # special chars (< > CJK etc.) in the git commit body  [code: 8000111]
           SHORT_SHA=$(git rev-parse --short HEAD)
           # IMPORTANT: Deploy from repo root so wrangler.toml + functions/ are included
           # wrangler.toml sets pages_build_output_dir = "./dist"
           # functions/ directory at repo root is auto-detected for Cloudflare Pages Functions
-          npx wrangler pages deploy ./dist \
+          npx --yes wrangler@4.173.1 pages deploy ./dist \
             --project-name=bnotes \
             --branch=main \
             --commit-dirty=true \
