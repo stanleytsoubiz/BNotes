@@ -41,7 +41,14 @@
   Cache-Control: no-store, no-cache, must-revalidate
 
 # 安全標頭
+# CSP 來源依 2026-12-15 全站實查盤點：gtag（GA4 G-LKX568GDNW 動態載入）、
+# Cloudflare Insights beacon、Turnstile（訂閱表單，script+frame）、Google Fonts。
+# 站內大量 inline script 與 onclick handler（472 處），script/style 須保留
+# 'unsafe-inline' 才不破功能；其餘指令皆收緊（object-src none、frame-ancestors none、
+# form-action/base-uri 限 self）。日後模板重構移除 inline handler 後可再收緊。
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://static.cloudflareinsights.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://www.googletagmanager.com https://www.google-analytics.com https://analytics.google.com https://region1.google-analytics.com https://static.cloudflareinsights.com https://cloudflareinsights.com https://challenges.cloudflare.com; frame-src https://challenges.cloudflare.com; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; manifest-src 'self'
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=(), interest-cohort=(), browsing-topics=()
