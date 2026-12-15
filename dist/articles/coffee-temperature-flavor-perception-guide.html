@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？ | BNotes 焙學·原豆誌</title>
+<meta name="description" content="同一杯咖啡放涼後，酸甜感為什麼會變？這篇用 Steen、Chapko 與 Seo、Pramudya 與 Seo 三項咖啡研究，加上 TRPM5 與基本味溶液的人體實驗，把香氣揮發與味覺反應兩個機制講清楚：變的是知覺平衡、不是成分；苦味隨降溫的方向研究並不一致。再附一張同豆三溫度盲飲判讀表，用同一壺咖啡在約 60°C、45°C、30°C 分段記錄酸、甜、苦與香氣，溫度點為本站練習設計、不是研究結論。">
+<meta name="keywords" content="咖啡溫度,品飲溫度,放涼,酸甜感,風味判讀,serving temperature,Steen 2017,TRPM5,杯測溫度,盲飲,感官判讀,咖啡變冷">
+<meta property="og:title" content="咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？">
+    <meta property="og:description" content="同一杯咖啡放涼後，酸甜感為什麼會變？這篇用 Steen、Chapko 與 Seo、Pramudya 與 Seo 三項咖啡研究，加上 TRPM5 與基本味溶液的人體實驗，把香氣揮發與味覺反應兩個機制講清楚：變的是知覺平衡、不是成分；苦味隨降溫的方向研究並不一致。再附一張同豆三溫度盲飲判讀表，用同一壺咖啡在約 60°C、45°C、30°C 分段記錄酸、甜、苦與香氣，溫度點為本站練習設計、不是研究結論。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional"></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？ | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="同一杯咖啡放涼後，酸甜感為什麼會變？這篇用 Steen、Chapko 與 Seo、Pramudya 與 Seo 三項咖啡研究，加上 TRPM5 與基本味溶液的人體實驗，把香氣揮發與味覺反應兩個機制講清楚：變的是知覺平衡、不是成分；苦味隨降溫的方向研究並不一致。再附一張同豆三溫度盲飲判讀表，用同一壺咖啡在約 60°C、45°C、30°C 分段記錄酸、甜、苦與香氣，溫度點為本站練習設計、不是研究結論。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？","description":"同一杯咖啡放涼後，酸甜感為什麼會變？這篇用 Steen、Chapko 與 Seo、Pramudya 與 Seo 三項咖啡研究，加上 TRPM5 與基本味溶液的人體實驗，把香氣揮發與味覺反應兩個機制講清楚：變的是知覺平衡、不是成分；苦味隨降溫的方向研究並不一致。再附一張同豆三溫度盲飲判讀表，用同一壺咖啡在約 60°C、45°C、30°C 分段記錄酸、甜、苦與香氣，溫度點為本站練習設計、不是研究結論。","url":"https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide.html","datePublished":"2026-12-14T00:00:00+08:00","dateModified":"2026-12-14T21:36:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide.html"},"keywords":"咖啡溫度,品飲溫度,放涼,酸甜感,風味判讀,serving temperature,Steen 2017,TRPM5,杯測溫度,盲飲,感官判讀,咖啡變冷","citation":["Steen, I., Waehrens, S. S., Petersen, M. A., Münchow, M., & Bredie, W. L. P. (2017). Influence of serving temperature on flavour perception and release of Bourbon Caturra coffee. Food Chemistry, 219, 61–68. DOI: 10.1016/j.foodchem.2016.09.113.","Chapko, M. J., & Seo, H.-S. (2019). Characterizing product temperature-dependent sensory perception of brewed coffee beverages: Descriptive sensory analysis. Food Research International, 121, 612–621. DOI: 10.1016/j.foodres.2018.12.026.","Pramudya, R. C., & Seo, H.-S. (2018). Influences of product temperature on emotional responses to, and sensory attributes of, coffee and green tea beverages. Frontiers in Psychology, 8, 2264. DOI: 10.3389/fpsyg.2017.02264.","Talavera, K., et al. (2005). Heat activation of TRPM5 underlies thermal sensitivity of sweet taste. Nature, 438(7070), 1022–1025. DOI: 10.1038/nature04248.","Bajec, M. R., Pickering, G. J., & DeCourville, N. (2012). Influence of stimulus temperature on orosensory perception and variation with taste phenotype. Chemosensory Perception. DOI: 10.1007/s12078-012-9129-5.","Spence, C. (2022). The tongue map and the spatial modulation of taste perception. Current Research in Food Science, 5, 598–610. DOI: 10.1016/j.crfs.2022.02.004.","Specialty Coffee Association of America (2015). SCAA Cupping Protocols: Cupping Specialty Coffee (revised December 16, 2015).","Specialty Coffee Association (2024). SCA Standards 102/103/104-2024: Coffee Value Assessment (adopted Nov 2024, superseding the 2004 Cupping Protocol and Form)."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "感官與品飲",
+      "item": "https://bnotescoffee.com/category/sensory"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？",
+      "item": "https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "為什麼咖啡放涼後，酸和甜會比較明顯？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "主要是平衡移動，不是成分增加。熱的時候，揮發性香氣釋放強（Steen 等人 2017 年的量測顯示 40°C 以上明顯增強、50°C 以上烘烤相關成分增加最多），烘烤感與整體強度站在前面；降溫後這一層退後，原本被蓋住的酸與甜在相對位置上浮出來。同一研究中，31–44°C 的樣品較多與酸、甜描述連結，50–62°C 較多與烘烤與苦連結。再加上味覺反應本身隨溫度改變，放涼後讀到的就是另一種組合。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "咖啡放涼後，苦味到底會變多還是變少？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "研究沒有給出一致的方向，請不要背公式。Steen 等人（2017）的受訓品飲實驗裡，較熱（50–62°C）的樣品苦味描述較強；Pramudya 與 Seo（2018）的消費者勾選實驗裡，較冷（5°C 與 25°C）的樣品反而更多人勾選苦味（84%，高於 65°C 的 67%）；基本味溶液實驗（Bajec 等人，2012）則發現苦在冷溶液裡最大強度較高。設計、溫度區間與受試者都不同，結論自然不同——對你的那支豆，答案在三溫度判讀表的苦感欄裡，不在任何一篇文章裡。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "有沒有一個最佳品飲溫度？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沒有研究支持單一最佳數字。研究支持的是：風味剖面隨品飲溫度系統性改變（Chapko 與 Seo，2019 年甚至發現溫度的影響大於豆種差異），而哪個溫度最好喝是偏好問題、因人因豆而異。專業杯測的做法不是找一個溫度，而是隨降溫分段評不同屬性（舊制協議在約 71°C 評風味、71–60°C 評酸質與口感、低於約 38°C 評甜感）。在家比豆或比沖法時，請固定在相同溫度比較；想找自己喜歡的溫度，用本文的三溫度表排喜好順序即可。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "沖煮水溫和品飲溫度，差在哪裡？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "沖煮溫度是水接觸咖啡粉時的溫度，決定什麼成分被萃取進杯；品飲溫度是咖啡入口時的溫度，決定已經在杯裡的成分你讀得到多少、讀成什麼樣子。本文談的全部是品飲溫度：同一壺、同一萃取的咖啡，只因入口溫度不同，香氣釋放與味覺反應就不同，描述可以系統性地改變。所以放涼後覺得變酸變甜，先不要急著改沖煮參數——先確認你是不是在不同溫度下比較。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在家做三溫度判讀，最容易做錯什麼？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "三件事最常見：一是三杯來自不同壺或不同次萃取，溫度之外又多了萃取變因——必須同一壺分裝。二是寫目標溫度而不是實測溫度——每杯入口前用溫度計量，把實際數字寫進表裡。三是先排喜好、再回頭改描述，或只做一次就下結論——描述與喜好要分欄，同一支豆在不同天重複一次，兩次一致的觀察才算數。另外提醒：溫度本身盲不了，這個練習盲的是杯子編號與上杯順序，目的是拿掉預期，不是假裝感覺不到冷熱。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-14T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-10T00:00:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="感官與品飲" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="23 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="感官與品飲工具" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero.webp" srcset="https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero-480.webp 480w, https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero-960.webp 960w, https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero.webp 1408w" sizes="100vw" alt="品飲桌上同一壺咖啡分裝的三杯並排，旁邊放著數位溫度計顯示不同溫度、編號貼紙與分欄品飲筆記，一杯仍冒著熱氣、一杯已近室溫，光線明亮乾淨，無品牌文字無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">感官與品飲工具</div>
+    <div class="article-h1"    role="heading" aria-level="1">咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 23 分鐘閱讀</span>
+    <span>📝 約 9,020 字</span>
+    <span>✍️ BNotes 編輯部</span>
+    <span>🔍 最後查核：2026-12-10</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/sensory">感官與品飲</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 23 分鐘</span></div></div>
+<p>先講最重要的一句：同一杯咖啡放涼後酸甜感變明顯，通常不是咖啡裡多了糖或酸，而是溫度同時改變了兩件事——香氣從杯裡逸出的速度，以及你自己的味覺系統對不同味道的反應強弱。熱的時候，烘烤香氣與整體強度站在最前面；涼下來之後，香氣退後，原本被蓋住的酸與甜就比較容易被讀出來。這篇把背後的咖啡研究、基本味覺研究一次對照清楚，再附一張同豆三溫度的盲飲判讀表，讓你用自己的杯子驗證，而不是背結論。</p>
+<p>先把分工講清楚：口感（Body／mouthfeel）隨溫度怎麼讀，我們在<a href="/articles/coffee-mouthfeel-body-guide">咖啡的口感與餘韻</a>裡專篇談觸感，本篇只在判讀表裡借用它的欄位；「沒加糖為什麼喝得到甜」的甜感來源，看<a href="/articles/coffee-sweetness-perception-guide">咖啡的甜感從哪來</a>；品飲時想把風味詞對回標準詞彙，用<a href="/articles/sca-flavor-wheel-complete-guide">SCA 風味輪使用指南</a>對照。這一篇只做一件事：把「品飲溫度」單獨拆開來看。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：變的是知覺的平衡，不是咖啡的成分表</strong><p>放涼不會讓一杯咖啡長出新的糖。會變的是三件事的相對強弱：香氣揮發（熱時多、涼時少）、味覺反應（不同味道對溫度的反應方向並不一致）、以及彼此遮蓋的平衡（強勢的烘烤與苦先退場，酸與甜就顯得突出）。所以正確的問法不是「幾度最好喝」，而是「在這個溫度，我讀到的哪一面比較可信」。專業杯測早就把這件事寫進流程：隨降溫分段評不同屬性，而不是只喝第一口就下結論。</p><ul><li>咖啡實測：同一支豆在不同品飲溫度下，受訓品飲者給出的風味描述系統性地不同（Steen 等人，2017；Chapko 與 Seo，2019）</li><li>方向不是鐵律：苦味隨溫度升降的方向，不同研究結果並不一致——這正是本文不給「降溫公式」的原因</li><li>練習法：同一壺咖啡分成三個溫度點盲飲，分開記錄「描述」與「喜好」，不同天重複一次再下結論；三個溫度點是本站的練習設計，不是研究結論</li></ul></div>
+
+<h2>先分清：沖煮溫度 ≠ 品飲溫度</h2>
+<p>很多人把兩個溫度混在一起談。沖煮溫度是水接觸咖啡粉時的溫度，它決定萃取了什麼進杯——那是沖煮科學的題目。品飲溫度是咖啡進到你嘴裡時的溫度，它決定已經在杯裡的東西，你讀得到多少、讀成什麼樣子。本文談的全是後者：萃取已經結束、成分大致定案之後，溫度如何改變你的判讀。</p>
+<p>這個區分很重要，因為它決定了你能調整什麼。覺得一杯咖啡熱的時候平淡、涼了才好喝，不代表沖煮錯了；覺得涼掉之後變酸變苦，也不一定是豆子壞了。先把「這杯被沖成什麼」與「我在這個溫度讀到什麼」分開，你才不會拿品飲溫度的問題，去改沖煮參數。</p>
+
+<h2>為什麼溫度會改變味道：兩個有證據的機制</h2>
+<p><strong>機制一：香氣逸出的速度隨溫度改變。</strong>我們說的「風味」，很大一部分是鼻後嗅覺——香氣分子從咖啡液面逸出、進到鼻腔。溫度越高，揮發性香氣成分釋放越強。哥本哈根大學團隊（Steen 等人，2017）用動態頂空採樣直接量測同一支咖啡在不同品飲溫度下的揮發釋放：釋放大致依循 van't Hoff 原理隨溫度上升，在 40°C 以上明顯增強，其中脂肪族酮類、烷基吡嗪類、部分呋喃與吡啶類在 50°C 以上增加最顯著。吡嗪與呋喃正是烘烤、堅果類香氣的重要來源——這解釋了為什麼熱咖啡的烘烤感與整體強度站在前面，而涼下來之後，這一層先退場。</p>
+<p><strong>機制二：味覺系統本身對溫度敏感，而且每個味道的反應不一樣。</strong>味覺細胞裡有一個叫 TRPM5 的離子通道，負責傳遞甜、鮮（umami）與苦的訊號。Talavera 等人發表於《Nature》的研究（2005）顯示，TRPM5 是高度溫度敏感的熱活化通道：它的電流在 15–35°C 之間陡峭上升；在小鼠實驗中，把甜味刺激的溫度在這個區間提高，會明顯增強味覺神經對甜味化合物的反應，而缺少 TRPM5 的小鼠沒有這個變化。請注意這條證據的邊界：它是通道與動物神經層級的機制證據，不是「人喝咖啡時溫度每升一度、甜度增加多少」的人體定量結論，本文不會這樣換算。</p>
+<p>人體溶液實驗的圖像更複雜，也更誠實。加拿大 Brock 大學的 Bajec、Pickering 與 DeCourville（2012）請 74 位受試者喝 5°C 與 35°C 的甜、酸、苦、澀四種基本味溶液，結果是：酸與澀在溫的溶液裡較強、持續較久；苦在冷的溶液裡最大強度較高（但消退也較快）；甜的最大強度在冷熱之間<strong>沒有差異</strong>，只是冷溶液達到最大甜度所需的時間較長。換句話說，「溫度讓某個味道變強」這句話，必須逐個味道講，而且方向並不一致——任何宣稱「降溫後所有味道一起變清楚」的說法，都超過了證據。</p>
+<p>把兩個機制合起來看，放涼後酸甜感變明顯最合理的解釋是<strong>平衡移動</strong>，而不是單一味道被放大：熱時強勢的烘烤香氣與整體強度隨降溫退後，酸與甜在相對位置上浮出來；同時味覺反應隨溫度改變，讓每一口的組合都略有不同。這也是為什麼同一杯咖啡在不同溫度，應該被當成 related 但不同的判讀對象。</p>
+
+<h2>咖啡研究實際看到什麼：三項研究，三種切法</h2>
+<p>只談機制還不夠，我們直接看以咖啡為對象的感官研究。三項研究的設計與結論對照如下（數字照各論文摘要與原文，樣本條件不同，不可直接互比）：</p>
+<table><thead><tr><th>研究</th><th>設計</th><th>與溫度有關的主要結果</th></tr></thead><tbody>
+<tr><td>Steen 等人（2017），《Food Chemistry》</td><td>同一支 Bourbon Caturra，受訓品飲者以啜吸品飲在 31、44 等共六個品飲溫度（31–62°C）評描述屬性，並同步量測揮發釋放</td><td>31–44°C 的樣品較多與「酸、甜、菸草」等描述連結；50–62°C 的樣品整體強度、烘烤風味與苦味描述較強；揮發釋放在 40°C 以上增強</td></tr>
+<tr><td>Chapko 與 Seo（2019），《Food Research International》</td><td>6 位受訓品飲者，衣索比亞、肯亞、哥倫比亞三支咖啡，各在 70、55、40、25°C 評 32 個感官屬性</td><td>32 個屬性中 18 個隨品飲溫度顯著不同（隨豆子不同而變的只有 7 個）；主成分分析中，品飲溫度解釋的變異（63.28%）大於咖啡種類（21.24%）；70 與 55°C 的樣品被感知為一組，40 與 25°C 為另一組</td></tr>
+<tr><td>Pramudya 與 Seo（2018），《Frontiers in Psychology》</td><td>79 位一般消費者以勾選法（CATA）評同一款咖啡在 65、25、5°C 的感官詞與情緒詞</td><td>咖啡有 6 個感官屬性隨溫度顯著不同；「烘烤風味」在 65°C 被勾選的比例（63%）明顯高於 25°C（37%）與 5°C（33%）；但「苦味」在 5°C 與 25°C 被勾選的比例（皆 84%）反而高於 65°C（67%）</td></tr>
+</tbody></table>
+<p>三項研究放在一起，有一個共同結論與一個重要分歧。共同結論是：<strong>品飲溫度對風味判讀的影響，大到可以蓋過豆子之間的差異</strong>——Chapko 與 Seo 的數據裡，溫度的解釋力約是豆種的三倍；這表示你比較兩支豆時若溫度不一致，比到的很可能主要是溫度，不是豆子。重要分歧是苦味的方向：Steen 的受訓品飲實驗裡，較熱的樣品苦味描述較強；Pramudya 與 Seo 的消費者勾選實驗裡，較冷的樣品反而更多人勾「苦」。兩者設計不同（受訓描述分析 vs 消費者勾選、溫度區間不同、咖啡不同），本文不替任何一邊下「苦味隨降溫必然增／減」的定論——這正是下一節練習表要你親自記錄、而不是背答案的原因。</p>
+
+<h2>專業杯測早就把降溫寫進流程</h2>
+<p>品飲要隨降溫分段進行，不是現代內容站發明的觀念。舊制 SCAA 杯測協議（2015 年 12 月修訂版）明文寫著：各屬性的評分順序，就是依照咖啡冷卻時風味知覺的變化來安排的——樣品降到約 71°C（160°F，注水後約 8–10 分鐘）先評風味與餘韻，因為此時鼻後蒸氣強度最高；繼續冷卻到 71–60°C 之間評酸質、口感與平衡；接近室溫、低於約 38°C（100°F）時才評甜感、一致性與乾淨度；降到約 21°C（70°F）停止評鑑並給整體分數。該協議已被 SCA 於 2024 年採用的 CVA（Coffee Value Assessment）標準取代，但「不同溫度段問不同問題」的判讀紀律，正是從這套流程來的，也與前面三項研究的結論互相印證：在單一溫度下，你只會讀到這杯咖啡的一個切面。</p>
+
+<h2>同豆三溫度盲飲判讀表：在家驗證，不要背結論</h2>
+<p>這是本篇的原創彙編與實驗流程，由 BNotes 編輯依上述研究的溫度區間與杯測分段邏輯設計。<strong>先講清楚：表中的三個溫度點（約 60°C、約 45°C、約 30°C）是本站的練習設計，方便在家操作與對照，不是任何研究的結論，也不是「最佳品飲溫度」的推薦。</strong>研究給的是方向與區間（例如 Steen 的 31–44°C 與 50–62°C 兩組、Chapko 與 Seo 的高溫組與低溫組之分），落到你家的廚房，需要一組你量得到、重複得來的點位。</p>
+<p>還有一個誠實提醒：溫度沒有辦法真正「盲」——你的嘴感覺得到冷熱。這個練習盲的是<strong>杯子的身分與先後預期</strong>：請家人或朋友幫你編號、打亂上杯順序，你在不知道哪杯先被倒出、放了多久的情況下記錄，避免「我以為放涼的應該比較酸」這種預期先寫好答案。</p>
+<h3>準備與流程（約 25 分鐘）</h3>
+<ol>
+<li><strong>只沖一壺：</strong>用你平常的豆子與參數沖一壺（建議 500–600 ml），沖好立刻均勻攪拌——三杯必須來自同一壺、同一萃取，這是整個練習唯一不能省的條件。</li>
+<li><strong>分裝三杯並控溫：</strong>倒出三杯等量咖啡。一杯沖好後盡快在約 60°C 品飲；一杯靜置（或隔水）降到約 45°C；一杯降到約 30°C。每杯入口前用溫度計實測並寫下實際溫度——寫實測值，不寫目標值。</li>
+<li><strong>編號並打亂順序：</strong>杯底貼隨機編號（如 B、A、C），由他人決定品飲順序；你只負責喝與記錄，不知道編號對應哪個溫度點（溫度本身感覺得出來，但倒出順序與等待時間不透露）。</li>
+<li><strong>逐欄記錄、描述與喜好分開：</strong>每杯照下表六欄寫完再喝下一杯；杯與杯之間以室溫水漱口。喜好只寫在最後一欄，不許回頭改前面的描述欄。</li>
+<li><strong>揭曉對照，再換一天重做：</strong>三杯寫完才對照編號與實測溫度。同一支豆在另一天重做一次，兩次都指向同一方向的觀察，才寫進你的長期筆記。</li>
+</ol>
+<table><thead><tr><th>判讀欄位</th><th>約 60°C（熱段）要記錄什麼</th><th>約 45°C（溫段）要記錄什麼</th><th>約 30°C（涼段）要記錄什麼</th></tr></thead><tbody>
+<tr><td>香氣與烘烤感</td><td>鼻後香氣強度 0–10；烘烤／堅果感是否站在最前面</td><td>同左；香氣退後之後，浮出的是什麼氣味</td><td>同左；還剩下哪些氣味、是否出現熱時沒有的氣味詞</td></tr>
+<tr><td>酸感</td><td>酸感強度 0–10；酸是被蓋住還是讀得到</td><td>同左；酸的質地（明亮／柔和／尖銳）用自己的話寫一句</td><td>同左；與熱段相比，酸是變強、變清楚，還是其實差不多</td></tr>
+<tr><td>甜感</td><td>甜感強度 0–10；甜是獨立讀到，還是只是一種圓潤感</td><td>同左</td><td>同左；對照<a href="/articles/coffee-sweetness-perception-guide">甜感專文</a>：這裡的甜有多少來自香氣暗示</td></tr>
+<tr><td>苦感</td><td>苦感強度 0–10；苦出現在入口還是尾段</td><td>同左</td><td>同左；研究對苦的方向並不一致——這一欄只寫你的實測，不寫預期</td></tr>
+<tr><td>口感與餘韻</td><td>厚度與包覆感一句話（判讀法見<a href="/articles/coffee-mouthfeel-body-guide">口感專文</a>）；餘韻留下的是什麼</td><td>同左</td><td>同左；餘韻變長還是變短、乾澀感何時出現</td></tr>
+<tr><td>整體一句話＋喜好</td><td>用一句話描述這一杯；喜好另記 0–10，不影響前五欄</td><td>同左</td><td>同左；三杯寫完後，才排你自己的喜好順序</td></tr>
+</tbody></table>
+<p>判讀這張表時，只問三個問題：第一，哪幾欄的變化在兩次練習中重複出現？那才是這支豆在你口中的穩定溫度行為。第二，哪幾欄其實沒什麼變？「沒變」也是結果，它能阻止你把網路上的降溫敘事硬套到每一杯咖啡上。第三，你的喜好順序與描述是否一致？如果你最喜歡的那杯，描述欄寫的並不是酸甜最強的那杯，說明你的偏好由其他因素（例如香氣或口感）主導——這正是把描述與喜好分欄的價值。風味詞拿不準時，對照<a href="/articles/sca-flavor-wheel-complete-guide">SCA 風味輪</a>從大類往外圈找，不要硬擠出細詞。</p>
+
+<h2>最常見的三個誤判</h2>
+<p><strong>誤判一：以為放涼變甜，是咖啡裡的糖變多了。</strong>萃取結束後，杯裡的成分不會因為放涼而長出糖。變的是香氣退場後的平衡與味覺反應——甜感是知覺的結果，不是成分表的新增項目。甜感的真正來源（殘糖、香氣暗示、酸甜平衡），在<a href="/articles/coffee-sweetness-perception-guide">甜感專文</a>裡拆得很細。</p>
+<p><strong>誤判二：拿「舌頭味覺地圖」解釋溫度變化。</strong>「舌尖管甜、舌根管苦」的那張分區圖是錯誤說法：牛津大學 Spence（2022）的回顧指出，舌頭地圖早已被推翻，口腔中所有有味蕾的位置都能回應各種基本味，位置之間只有小幅的敏感度差異。品飲時不需要、也不應該用「讓咖啡多停在舌尖」之類的分區技巧來找甜味；要讓咖啡均勻覆蓋口腔與上顎，是為了鼻後香氣與整體接觸，不是因為某塊舌頭專管某個味道。</p>
+<p><strong>誤判三：背一個「最佳品飲溫度」數字。</strong>網路上流傳的精確峰值（例如「甜感在某個整數溫度最高」）多半出自對單一研究的過度延伸，或根本沒有一手出處；本文查證過程中，這類數字未取得可核對的一手落點，全部不採用。研究真正支持的是：風味剖面隨溫度系統性改變、方向因味道與研究設計而異、而且因人因豆而異。你的最佳溫度只能由你自己的三溫度判讀表排出來，而且只對那支豆、那個沖法成立。</p>
+<p>最後收一句：放涼後酸甜感會變，不是玄學，也不是豆子在杯裡繼續發酵出新風味。它是香氣物理與味覺生理一起作用的結果，有論文、有量測、也有專業流程背書。你缺的只是一支溫度計、三個杯子與兩次重複——從下一壺咖啡開始，分溫度寫，你就已經在用研究支持的方法判讀溫度了。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">為什麼咖啡放涼後，酸和甜會比較明顯？</summary><div class="faq-answer"><p>主要是平衡移動，不是成分增加。熱的時候，揮發性香氣釋放強（Steen 等人 2017 年的量測顯示 40°C 以上明顯增強、50°C 以上烘烤相關成分增加最多），烘烤感與整體強度站在前面；降溫後這一層退後，原本被蓋住的酸與甜在相對位置上浮出來。同一研究中，31–44°C 的樣品較多與酸、甜描述連結，50–62°C 較多與烘烤與苦連結。再加上味覺反應本身隨溫度改變，放涼後讀到的就是另一種組合。</p></div></details><details class="faq-item"><summary class="faq-question">咖啡放涼後，苦味到底會變多還是變少？</summary><div class="faq-answer"><p>研究沒有給出一致的方向，請不要背公式。Steen 等人（2017）的受訓品飲實驗裡，較熱（50–62°C）的樣品苦味描述較強；Pramudya 與 Seo（2018）的消費者勾選實驗裡，較冷（5°C 與 25°C）的樣品反而更多人勾選苦味（84%，高於 65°C 的 67%）；基本味溶液實驗（Bajec 等人，2012）則發現苦在冷溶液裡最大強度較高。設計、溫度區間與受試者都不同，結論自然不同——對你的那支豆，答案在三溫度判讀表的苦感欄裡，不在任何一篇文章裡。</p></div></details><details class="faq-item"><summary class="faq-question">有沒有一個最佳品飲溫度？</summary><div class="faq-answer"><p>沒有研究支持單一最佳數字。研究支持的是：風味剖面隨品飲溫度系統性改變（Chapko 與 Seo，2019 年甚至發現溫度的影響大於豆種差異），而哪個溫度最好喝是偏好問題、因人因豆而異。專業杯測的做法不是找一個溫度，而是隨降溫分段評不同屬性（舊制協議在約 71°C 評風味、71–60°C 評酸質與口感、低於約 38°C 評甜感）。在家比豆或比沖法時，請固定在相同溫度比較；想找自己喜歡的溫度，用本文的三溫度表排喜好順序即可。</p></div></details><details class="faq-item"><summary class="faq-question">沖煮水溫和品飲溫度，差在哪裡？</summary><div class="faq-answer"><p>沖煮溫度是水接觸咖啡粉時的溫度，決定什麼成分被萃取進杯；品飲溫度是咖啡入口時的溫度，決定已經在杯裡的成分你讀得到多少、讀成什麼樣子。本文談的全部是品飲溫度：同一壺、同一萃取的咖啡，只因入口溫度不同，香氣釋放與味覺反應就不同，描述可以系統性地改變。所以放涼後覺得變酸變甜，先不要急著改沖煮參數——先確認你是不是在不同溫度下比較。</p></div></details><details class="faq-item"><summary class="faq-question">在家做三溫度判讀，最容易做錯什麼？</summary><div class="faq-answer"><p>三件事最常見：一是三杯來自不同壺或不同次萃取，溫度之外又多了萃取變因——必須同一壺分裝。二是寫目標溫度而不是實測溫度——每杯入口前用溫度計量，把實際數字寫進表裡。三是先排喜好、再回頭改描述，或只做一次就下結論——描述與喜好要分欄，同一支豆在不同天重複一次，兩次一致的觀察才算數。另外提醒：溫度本身盲不了，這個練習盲的是杯子編號與上杯順序，目的是拿掉預期，不是假裝感覺不到冷熱。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li>Steen, I., Waehrens, S. S., Petersen, M. A., Münchow, M., &amp; Bredie, W. L. P. (2017). Influence of serving temperature on flavour perception and release of Bourbon Caturra coffee. <em>Food Chemistry</em>, 219, 61–68. DOI: <a href="https://doi.org/10.1016/j.foodchem.2016.09.113" target="_blank" rel="noopener">10.1016/j.foodchem.2016.09.113</a>（PMID: 27765259，PubMed 摘要全文核對）— 支撐香氣與感官主張：同一支 Bourbon Caturra 在六個品飲溫度（31–62°C）下，揮發釋放大致依 van't Hoff 原理、在 40°C 以上增強，脂肪族酮類、烷基吡嗪類、部分呋喃與吡啶類在 ≥50°C 增加最顯著；31–44°C 樣品較多與酸、菸草、甜描述連結，50–62°C 樣品整體強度、烘烤風味與苦味較強；查核日期 2026-12-14。</li>
+<li>Chapko, M. J., &amp; Seo, H.-S. (2019). Characterizing product temperature-dependent sensory perception of brewed coffee beverages: Descriptive sensory analysis. <em>Food Research International</em>, 121, 612–621. DOI: <a href="https://doi.org/10.1016/j.foodres.2018.12.026" target="_blank" rel="noopener">10.1016/j.foodres.2018.12.026</a>（PMID: 31108788，PubMed 摘要全文核對）— 支撐溫度影響量級主張：6 位受訓品飲者評三支咖啡（衣索比亞、肯亞、哥倫比亞）在 70、55、40、25°C 的 32 個屬性，18 個屬性隨溫度顯著不同、7 個隨豆種不同；主成分分析中溫度解釋 63.28% 變異、豆種 21.24%；70 與 55°C 樣品與 40 與 25°C 樣品被感知為不同組；查核日期 2026-12-14。</li>
+<li>Pramudya, R. C., &amp; Seo, H.-S. (2018). Influences of product temperature on emotional responses to, and sensory attributes of, coffee and green tea beverages. <em>Frontiers in Psychology</em>, 8, 2264. DOI: <a href="https://doi.org/10.3389/fpsyg.2017.02264" target="_blank" rel="noopener">10.3389/fpsyg.2017.02264</a>（期刊原文核對）— 支撐消費者端主張：79 位消費者以 CATA 勾選法評同一款咖啡在 65、25、5°C 的表現，咖啡有 6 個感官屬性隨溫度顯著不同；烘烤風味勾選率 65°C 為 63%、25°C 為 37%、5°C 為 33%，苦味勾選率 5°C 與 25°C 皆 84%、65°C 為 67%——苦味方向與 Steen 受訓實驗不同，本文並列呈現、不取一邊為定論；查核日期 2026-12-14。</li>
+<li>Talavera, K., et al. (2005). Heat activation of TRPM5 underlies thermal sensitivity of sweet taste. <em>Nature</em>, 438(7070), 1022–1025. DOI: <a href="https://doi.org/10.1038/nature04248" target="_blank" rel="noopener">10.1038/nature04248</a>（PMID: 16355226，PubMed 摘要全文核對）— 支撐味覺機制主張：TRPM5 為甜、鮮、苦訊號傳遞的關鍵通道且高度溫度敏感，其電流在 15–35°C 陡峭上升；小鼠實驗中升溫明顯增強味覺神經對甜味化合物的反應，TRPM5 剔除小鼠無此變化。此為通道與動物層級證據，本文不換算為人體咖啡飲用的定量效果；查核日期 2026-12-14。</li>
+<li>Bajec, M. R., Pickering, G. J., &amp; DeCourville, N. (2012). Influence of stimulus temperature on orosensory perception and variation with taste phenotype. <em>Chemosensory Perception</em>. DOI: <a href="https://doi.org/10.1007/s12078-012-9129-5" target="_blank" rel="noopener">10.1007/s12078-012-9129-5</a>（經期刊發布資訊與多個學術新聞來源交叉核對一致）— 支撐基本味主張：74 位受試者評 5°C 與 35°C 的甜、酸、苦、澀溶液，酸與澀在溫溶液較強且持續較久，苦在冷溶液最大強度較高但消退較快，甜的最大強度冷熱無差異、僅冷溶液達峰較慢；查核日期 2026-12-14。</li>
+<li>Spence, C. (2022). The tongue map and the spatial modulation of taste perception. <em>Current Research in Food Science</em>, 5, 598–610. DOI: <a href="https://doi.org/10.1016/j.crfs.2022.02.004" target="_blank" rel="noopener">10.1016/j.crfs.2022.02.004</a>（PMC 全文核對，牛津大學 Crossmodal Research Laboratory）— 支撐舌頭地圖闢謬主張：舌頭地圖早已被推翻，口腔各有味蕾位置的味覺受器對各種基本味皆有回應，位置間僅有小幅敏感度差異；查核日期 2026-12-14。</li>
+<li>Specialty Coffee Association of America (2015). SCAA Cupping Protocols: Cupping Specialty Coffee（2015 年 12 月 16 日修訂版）. — 支撐杯測流程主張：評分順序依咖啡冷卻時的知覺變化安排；約 71°C（160°F，注水後 8–10 分鐘）評風味與餘韻，71–60°C 評酸質、口感與平衡，低於約 38°C（100°F）評甜感、一致性與乾淨度，約 21°C（70°F）停止並給整體分數。此為舊制協議，已被 SCA CVA 標準取代，本文以歷史流程引述並標明；查核日期 2026-12-14。</li>
+<li>Specialty Coffee Association (2024). SCA Standards 102/103/104-2024: Coffee Value Assessment（2024 年 11 月正式採用，取代 2004 年杯測協議與表格）。 — 支撐制度主張：CVA 為現行評鑑標準，舊制杯測協議的溫度分段屬歷史流程；本文不以舊制分段冒充現行標準要求；查核日期 2026-12-14。</li>
+</ol><p class="ref-note">查核紀律：本文精確數字僅來自上列一手落點——Steen 的溫度區間與揮發結論、Chapko 與 Seo 的屬性數與變異百分比、Pramudya 與 Seo 的勾選百分比、Talavera 的 15–35°C 通道區間、Bajec 的 5°C／35°C 對照條件、SCAA 協議的溫度分段。坊間流傳的「甜感峰值溫度」等精確數字未取得一手落點，全部不採用（詳見查證紀錄）。三溫度盲飲判讀表的溫度點（約 60°C、約 45°C、約 30°C）為 BNotes 編輯的練習設計，已在文中明標，不是研究結論、也不是最佳品飲溫度建議。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/coffee-mouthfeel-body-guide"><span class="related-kicker">感官與品飲</span><span class="related-card-title">咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習</span></a><a class="related-card" href="/articles/coffee-sweetness-perception-guide"><span class="related-kicker">感官與品飲</span><span class="related-card-title">咖啡的甜感從哪來：沒有加糖，為什麼喝得到甜</span></a><a class="related-card" href="/articles/sca-flavor-wheel-complete-guide"><span class="related-kicker">感官與品飲</span><span class="related-card-title">SCA 風味輪使用指南：從中心到外圈，讀懂每一層</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    headerHtml+='<span>🔍 最後查核：2026-12-10</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+<!-- bn-nl-footer -->
+<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
+  <div class="bn-nl-inner">
+    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
+    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，確認訂閱後就會寄到你的信箱；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
+    <form class="bn-nl-form" data-source="footer" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <div class="bn-nl-ts"></div>
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
+    </form>
+    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<style>
+.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
+.bn-nl-inner{max-width:560px;margin:0 auto}
+.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
+.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
+.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
+.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
+.bn-nl-btn:disabled{opacity:.6;cursor:default}
+.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
+.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
+.bn-nl-ts{display:flex;justify-content:center;margin-top:.5rem}
+</style>
+<script>
+(function(){
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.querySelector('.bn-nl-email').value.trim();
+    var hp=form.querySelector('input[name="website"]').value;
+    var note=form.parentElement.querySelector('.bn-nl-note');
+    var btn=form.querySelector('.bn-nl-btn');
+    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    var tsInput=form.querySelector('input[name="cf-turnstile-response"]');
+    var tsToken=tsInput?tsInput.value:'';
+    if(form.dataset.tsRequired==='1'&&!tsToken){note.textContent='⚠️ 請完成人機驗證後再按訂閱';return;}
+    btn.disabled=true;btn.textContent='訂閱中...';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp,turnstile_token:tsToken})})
+      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();
+          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
+        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
+      })
+      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';if(window.turnstile&&form.dataset.tsWidget){try{turnstile.reset(form.dataset.tsWidget);}catch(e){}}});
+  });
+
+  // Turnstile（sitekey 由 /api/subscribe-config 供應；未設定時不啟用，DOI 過渡模式）
+  fetch('/api/subscribe-config').then(function(r){return r.json();}).then(function(cfg){
+    if(!cfg||!cfg.turnstile_sitekey)return;
+    var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;sc.defer=true;
+    sc.onload=function(){
+      var box=form.querySelector('.bn-nl-ts');if(!box||!window.turnstile)return;
+      try{form.dataset.tsWidget=turnstile.render(box,{sitekey:cfg.turnstile_sitekey,theme:'light'});form.dataset.tsRequired='1';}catch(e){}
+    };
+    document.head.appendChild(sc);
+  }).catch(function(){});
+})();
+</script>
+<!-- /bn-nl-footer -->
+
+</body>
+</html>
