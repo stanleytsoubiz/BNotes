@@ -9,6 +9,8 @@ on:
 # 工具版本全鎖定——Wrangler／Node／關鍵 action 一律明確版號，禁止浮動標籤與 npx 裸抓最新版；
 # 升級只能走人工核准 PR，不接受自動升級。理由：知橄 2026-12-15 部署故障教訓（工具浮動＝未受控變數）。
 # 同時間只允許一條正式部署在跑，避免互相覆蓋。
+# Node 下限：鎖定的 Wrangler 4.173.1 要求 Node ≥22.19.0，故 node-version 鎖 '22.19'
+# （2026-12-15 run 49618341038 失敗定案：Node 20.19 被 Wrangler 拒絕執行）。
 concurrency:
   group: deploy-production
   cancel-in-progress: false
@@ -24,7 +26,7 @@ jobs:
       - uses: actions/checkout@v4.4.0
       - uses: actions/setup-node@v4.4.0
         with:
-          node-version: '20.19'
+          node-version: '22.19'
       - name: Strip YAML frontmatter from articles
         run: node 05_Scripts/strip-frontmatter.js
 
