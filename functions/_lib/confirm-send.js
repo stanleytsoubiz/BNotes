@@ -7,6 +7,9 @@
  *   UTC 當日 confirmation_sent ≥ 30 或最近 1 小時 ≥ 10 → 不呼叫 Resend、改記
  *   confirmation_capped；pending 列與 token 保留（7 天 TTL、既有 opportunistic 清理不變）。
  *   三條寄送路徑（新訂閱／pending 重寄／退訂恢復）全經本函式，一處設限即全數涵蓋。
+ * 寄達率標頭（2026-12-15 補）：sub 帶 unsubscribe_token 時加 List-Unsubscribe＋
+ *   List-Unsubscribe-Post（RFC 8058 one-click，與歡迎信一致）——收信端在確認前
+ *   就能一鍵退出，減少被標垃圾信的機會；/api/unsubscribe 的 POST 端點承接。
  * 本模組任何失敗都不得讓訂閱流程失敗——呼叫端以 waitUntil 包裹、內部亦全程 catch。
  */
 import { WELCOME_FROM } from './welcome-send.js';
@@ -70,7 +73,7 @@ async function confirmationCapHit(env) {
 }
 
 export async function sendConfirmationEmail(env, sub) {
-  // sub: { id, email, confirm_token }
+  // sub: { id, email, confirm_token, unsubscribe_token? }
   if (!env.DB || !env.RESEND_API_KEY) {
     console.warn('[confirm] RESEND_API_KEY or DB missing — confirmation skipped for', sub.id);
     if (env.DB) await recordEvent(env, sub.id, 'confirmation_error', { reason: 'resend_key_not_configured' });
@@ -106,6 +109,12 @@ export async function sendConfirmationEmail(env, sub) {
         subject: '請確認你的 BNotes 訂閱 — 點連結，速查表就來',
         html: buildHtml(url),
         text: buildText(url),
+        ...(sub.unsubscribe_token ? {
+          headers: {
+            'List-Unsubscribe': `<https://bnotescoffee.com/api/unsubscribe?token=${sub.unsubscribe_token}>`,
+            'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click',
+          },
+        } : {}),
       }),
     });
     const body = await res.json().catch(() => ({}));
