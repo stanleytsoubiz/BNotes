@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯 | BNotes 焙學·原豆誌</title>
+<meta name="description" content="一鍋豆子烘壞了，先別急著怪曲線。這篇把五種烘焙瑕疵做成證據分層的判讀表：焙烤味（baked）看不見、只能在曲線與杯子裡找證據；焦斑與豆尖燒焦是入豆初期的局部燙傷；發展不足看全豆與磨粉的色差；過度發展有 Baggenstoss 等人 2008 年的化學動力學背書；奎克豆則根本不是烘焙的錯——Franca 等人 2005 年證明未熟豆的蔗糖儲備不足、注定烘不黑。每一格都標明證據強度。">
+<meta name="keywords" content="烘焙瑕疵,焙烤味,baked,焦斑,scorching,tipping,發展不足,奎克豆,quakers,RoR崩落,烘焙診斷,烘豆失敗">
+<meta property="og:title" content="烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯">
+    <meta property="og:description" content="一鍋豆子烘壞了，先別急著怪曲線。這篇把五種烘焙瑕疵做成證據分層的判讀表：焙烤味（baked）看不見、只能在曲線與杯子裡找證據；焦斑與豆尖燒焦是入豆初期的局部燙傷；發展不足看全豆與磨粉的色差；過度發展有 Baggenstoss 等人 2008 年的化學動力學背書；奎克豆則根本不是烘焙的錯——Franca 等人 2005 年證明未熟豆的蔗糖儲備不足、注定烘不黑。每一格都標明證據強度。" />
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;500;700;900&family=Noto+Sans+TC:wght@300;400;500;700&display=optional"></noscript>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:oklch(98% .005 30);--fg:oklch(20% .02 30);--primary:oklch(45% .1 30);
+  --accent:oklch(88% .05 45);--muted:oklch(95% .008 30);--muted-fg:oklch(50% .02 30);
+  --border:oklch(88% .01 30);--card:oklch(99% .003 30);
+  --gold:#c8922a;--coffee-dark:#1a0a00;--coffee-warm:#5c2d00;--coffee-mid:#8b4513;
+  --coffee-light:#d4a96a;--cream:#f5f0e8;
+  --font-serif:'Noto Serif TC',Georgia,serif;
+  --font-sans:'Noto Sans TC',-apple-system,sans-serif;
+  --radius:.75rem;
+}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--fg);line-height:1.8}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{font-family:var(--font-serif,'Noto Serif TC',Georgia,serif);font-size:1.15rem;font-weight:900;color:var(--coffee-dark,#1a0a00);letter-spacing:.02em;text-decoration:none}
+.nav-logo b{color:var(--gold,#c8922a)}
+.nav-sub{font-family:var(--font-sans,'Noto Sans TC',-apple-system,sans-serif);font-size:.65rem;color:oklch(50% .02 30);letter-spacing:.12em;text-transform:uppercase;display:block;margin-top:.1rem}
+.nav-name{font-family:var(--font-serif);font-weight:700;font-size:1rem;color:var(--coffee-dark);line-height:1.2}
+.nav-en{font-size:.6rem;letter-spacing:.3em;color:var(--coffee-mid)}
+.nav-back{font-size:.875rem;color:var(--coffee-mid);font-weight:500;display:flex;align-items:center;gap:.375rem}
+.nav-back:hover{color:var(--coffee-dark)}
+.article-hero{position:relative;height:min(480px,55vw);overflow:hidden;background:var(--coffee-dark)}
+.article-hero-img{width:100%;height:100%;object-fit:cover;opacity:.75}
+.article-hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(26,10,0,.85))}
+.article-hero-content{position:absolute;bottom:2rem;left:0;right:0;padding:0 1.5rem;max-width:900px;margin:0 auto}
+.article-cat{display:inline-flex;align-items:center;gap:.4rem;background:var(--gold);color:white;padding:.25rem .875rem;border-radius:9999px;font-size:.75rem;font-weight:700;margin-bottom:.875rem}
+.article-h1{font-family:var(--font-serif);font-size:clamp(1.5rem,4vw,2.25rem);font-weight:900;color:white;line-height:1.25;text-shadow:0 2px 8px rgba(0,0,0,.5)}
+.article-meta-bar{background:white;border-bottom:1px solid var(--border);padding:.75rem 1.5rem}
+.article-meta-inner{max-width:900px;margin:0 auto;display:flex;gap:1.5rem;font-size:.8rem;color:var(--muted-fg);flex-wrap:wrap}
+.article-wrap{max-width:900px;margin:0 auto;padding:2.5rem 1.5rem}
+.article-body h2{font-family:var(--font-serif);font-size:1.4rem;font-weight:700;color:var(--coffee-dark);margin:2rem 0 .875rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent)}
+.article-body h3{font-family:var(--font-serif);font-size:1.15rem;font-weight:700;color:var(--coffee-warm);margin:1.5rem 0 .625rem}
+.article-body p{margin-bottom:1.25rem;color:var(--fg);line-height:1.9}
+.article-body ul,ol{margin:0 0 1.25rem 1.5rem;color:var(--fg)}
+.article-body li{margin-bottom:.5rem;line-height:1.8}
+.article-body strong{color:var(--coffee-warm);font-weight:700}
+.article-sidebar{display:grid;grid-template-columns:2fr 1fr;gap:3rem;max-width:900px;margin:0 auto;padding:0 1.5rem 3rem}
+@media(max-width:768px){.article-sidebar{grid-template-columns:1fr}}
+.toc{position:sticky;top:5rem;background:var(--muted);border-radius:var(--radius);padding:1.25rem;height:fit-content}
+.toc-title{font-weight:700;font-size:.9rem;color:var(--coffee-dark);margin-bottom:.875rem}
+.toc-list{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.toc-list a{font-size:.825rem;color:var(--coffee-mid);transition:color .2s;padding:.25rem 0;border-left:2px solid transparent;padding-left:.75rem}
+.toc-list a:hover{color:var(--coffee-dark);border-left-color:var(--gold)}
+.cta-box{background:linear-gradient(135deg,var(--coffee-dark),var(--coffee-warm));color:white;border-radius:var(--radius);padding:2rem;text-align:center;margin-top:2rem}
+.cta-box h3{font-family:var(--font-serif);font-size:1.25rem;margin-bottom:.75rem}
+.cta-box p{color:var(--coffee-light);font-size:.9rem;margin-bottom:1.25rem}
+.cta-form{display:flex;gap:.5rem;max-width:380px;margin:0 auto}
+.cta-input{flex:1;padding:.75rem 1rem;border-radius:9999px;border:none;font-size:.875rem}
+.cta-btn{padding:.75rem 1.25rem;background:var(--gold);color:white;border:none;border-radius:9999px;font-weight:700;cursor:pointer;font-size:.875rem}
+footer{background:var(--coffee-dark);color:oklch(65% .02 30);padding:2rem 1.5rem;text-align:center;font-size:.85rem}
+footer a{color:var(--coffee-light)}
+</style>
+<link rel="canonical" href="https://bnotescoffee.com/articles/roast-defects-diagnosis-guide">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta property="og:url" content="https://bnotescoffee.com/articles/roast-defects-diagnosis-guide">
+<meta property="og:site_name" content="BNotes 焙學·原豆誌">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯 | BNotes 焙學·原豆誌">
+<meta name="twitter:description" content="一鍋豆子烘壞了，先別急著怪曲線。這篇把五種烘焙瑕疵做成證據分層的判讀表：焙烤味（baked）看不見、只能在曲線與杯子裡找證據；焦斑與豆尖燒焦是入豆初期的局部燙傷；發展不足看全豆與磨粉的色差；過度發展有 Baggenstoss 等人 2008 年的化學動力學背書；奎克豆則根本不是烘焙的錯——Franca 等人 2005 年證明未熟豆的蔗糖儲備不足、注定烘不黑。每一格都標明證據強度。">
+<meta name="twitter:image" content="https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero.webp">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1a0a00">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯","description":"一鍋豆子烘壞了，先別急著怪曲線。這篇把五種烘焙瑕疵做成證據分層的判讀表：焙烤味（baked）看不見、只能在曲線與杯子裡找證據；焦斑與豆尖燒焦是入豆初期的局部燙傷；發展不足看全豆與磨粉的色差；過度發展有 Baggenstoss 等人 2008 年的化學動力學背書；奎克豆則根本不是烘焙的錯——Franca 等人 2005 年證明未熟豆的蔗糖儲備不足、注定烘不黑。每一格都標明證據強度。","url":"https://bnotescoffee.com/articles/roast-defects-diagnosis-guide.html","datePublished":"2026-12-14T00:00:00+08:00","dateModified":"2026-12-14T23:13:00+08:00","inLanguage":"zh-TW","author":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com"},"publisher":{"@type":"Organization","name":"BNotes 焙學·原豆誌","url":"https://bnotescoffee.com","logo":{"@type":"ImageObject","url":"https://bnotescoffee.com/favicon.svg"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://bnotescoffee.com/articles/roast-defects-diagnosis-guide.html"},"keywords":"烘焙瑕疵,焙烤味,baked,焦斑,scorching,tipping,發展不足,奎克豆,quakers,RoR崩落,烘焙診斷,烘豆失敗","citation":["Rao, S. (2014). The Coffee Roaster's Companion. Scott Rao.","Hoos, R. (2015). Modulating the Flavor Profile of Coffee.","Baggenstoss, J., Poisson, L., Kaegi, R., Perren, R., & Escher, F. (2008). Coffee roasting and aroma formation: Application of different time-temperature conditions. Journal of Agricultural and Food Chemistry, 56(14), 5836–5846. DOI: 10.1021/jf800327j.","Franca, A. S., Mendonça, J. C. F., & Oliveira, S. D. (2005). Composition of green and roasted coffees of different cup qualities. LWT – Food Science and Technology, 38(7), 709–715. DOI: 10.1016/j.lwt.2004.10.006.","World Coffee Research (2017). Sensory Lexicon, 2nd Edition. worldcoffeeresearch.org/resources/sensory-lexicon."],"image":{"@type":"ImageObject","url":"https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero.webp","width":1200,"height":630}</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "首頁",
+      "item": "https://bnotescoffee.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "烘焙科學",
+      "item": "https://bnotescoffee.com/category/roasting"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯",
+      "item": "https://bnotescoffee.com/articles/roast-defects-diagnosis-guide.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "焙烤味（baked）和發展不足，喝起來怎麼分？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "焙烤味是「空」：風味平、悶、像麵包或紙板，甜與酸都鈍，但沒有生味；發展不足是「生」：青草、生穀物、花生殼的味道明確，酸尖銳且帶澀。再用兩個客觀證據交叉確認：發展不足的全豆色與磨粉色差距大（表熟芯生），焙烤味的色差通常正常；焙烤味要回曲線找 RoR 中段崩落或攤平的紀錄，發展不足看一爆後的發展時間是否過短。先分空與生，再對證據，不要只靠一個形容詞下診斷。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "RoR 崩落就一定會焙烤味嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "這是目前最有實務預測力的診斷假設，但不是化學定律。它的主要來源是 Scott Rao（2014）以大量批次紀錄與杯測對照累積的專業經驗，烘焙教學界廣泛沿用；但目前沒有「只改變 RoR 形狀、其他條件全固定」的受控同儕研究直接驗證。正確用法是：曲線崩落加上杯子平悶，兩個證據同時成立時，先修曲線（中段能量管理）；只有曲線崩落、杯子卻乾淨有甜，也不要硬判焙烤味——以杯測為準。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "豆子上有黑斑，是烘太深還是焦斑？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "看均勻度。烘太深是整批豆子均勻地深、油光與顏色一致，那是焙度設定；焦斑是同批裡大部分豆子顏色正常、只有部分豆子的平面出現深色至黑色的燙傷斑點，豆尖燒焦則是黑點集中在豆子兩端。焦斑與豆尖燒焦指向入豆初期的局部過熱（入豆溫過高、批重過大、滾動不良），修法在下一批的入豆設定，不在發展期。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "奎克豆吃到會怎樣？需要整批丟掉嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "奎克豆是未熟生豆，蔗糖儲備遠低於正常豆（Franca 等人，2005），沒有足夠的糖參與褐變，所以烘不黑、味道偏穀物與乾澀。它不是食品安全問題，是風味問題：零星幾顆時，挑掉即可，整杯影響有限；如果每一批都大量出現，問題在生豆採收與分級，應向供應端反應。不要為了救奎克豆延長整批烘焙——正常的豆子會先被推向過度發展。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "烘焙瑕疵可以靠養豆或沖煮救回來嗎？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "幾乎不行。焦斑、豆尖燒焦的燒焦化合物已經生成，發展不足的豆芯反應沒有發生，焙烤味的風味流失也不可逆——養豆處理的是排氣問題（見咖啡排氣與養豆篇），沖煮只能放大或縮小既有風味，不能無中生有。瑕疵的正確處理位置只有兩個：這一鍋用判讀表找出出錯的步驟，下一鍋在那一步修掉。這也是為什麼批次紀錄（入豆溫、批重、曲線、豆表檢查、杯測）是瑕疵判讀的基礎建設。"
+      }
+    }
+  ]
+}
+</script>
+<!-- Google Analytics 4 -->
+<script>(function(){var d=false;function go(){if(d)return;d=true;var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-LKX568GDNW';document.head.appendChild(s);}window.addEventListener('load',go,{once:true});setTimeout(go,4000);})();</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-LKX568GDNW', {
+    'page_title': document.title,
+    'page_location': window.location.href,
+    'send_page_view': true
+  });
+  document.addEventListener('DOMContentLoaded', function() {
+    if (document.querySelector('.article-body')) {
+      var tracked = false;
+      window.addEventListener('scroll', function() {
+        if (!tracked) {
+          var scrollPct = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+          if (scrollPct > 0.8) {
+            tracked = true;
+            gtag('event', 'article_read_complete', {
+              'event_category': 'content',
+              'event_label': document.title,
+              'value': 1
+            });
+          }
+        }
+      });
+    }
+  });
+</script>
+  <meta property="article:published_time" content="2026-12-14T00:00:00+08:00" />
+  <meta property="article:modified_time" content="2026-12-10T00:00:00+08:00" />
+  <meta property="article:author" content="https://bnotescoffee.com" />
+  <meta property="article:section" content="烘焙科學" />
+  <meta property="article:tag" content="精品咖啡" />
+  <meta name="twitter:label1" content="閱讀時間" />
+  <meta name="twitter:data1" content="16 分鐘閱讀" />
+  <meta name="twitter:label2" content="分類" />
+  <meta name="twitter:data2" content="烘焙科學" />
+<style id="bnotes-v3">
+/* ===== BNotes Unified Article Style v3.1 ===== */
+
+/* 1. 強制隱藏所有舊 hero 結構（含背景色塊與空白佔位） */
+.article-hero,
+.article-hero-overlay,
+.article-hero-content,
+.article-hero-img,
+.bnotes-hero-image,
+.typo-hero,
+.typo-hero-bg,
+.typo-hero-content,
+.hero-image,
+.post-hero,
+.entry-hero,
+.feature-image,
+[class*="hero-img"],
+.bnotes-thumb {
+  display: none !important;
+}
+
+/* 2. 統一 HEADER 區塊 */
+.bnotes-header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+  text-align: center;
+}
+.bnotes-cover{width:100%;aspect-ratio:1408/768;max-height:420px;object-fit:cover;border-radius:.9rem;margin:2rem auto;display:block;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.bnotes-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: .78rem; font-weight: 600; letter-spacing: .08em;
+  text-transform: uppercase; color: var(--coffee-mid,#8b4513);
+  background: oklch(93% .04 45 / .4);
+  padding: 4px 14px; border-radius: 99px;
+  margin-bottom: 20px;
+}
+.bnotes-title {
+  font-family: var(--font-serif,'Noto Serif TC',Georgia,serif);
+  font-size: clamp(1.6rem,4vw,2.4rem);
+  font-weight: 900; line-height: 1.35;
+  color: var(--coffee-dark,#1a0a00);
+  margin-bottom: 20px; letter-spacing: -.01em;
+}
+.bnotes-meta {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 6px 16px;
+  font-size: .83rem; color: oklch(45% .02 30);
+  margin-bottom: 32px;
+}
+.bnotes-meta span { display: flex; align-items: center; gap: 4px }
+.bnotes-divider {
+  width: 56px; height: 3px;
+  background: linear-gradient(90deg,var(--gold,#c8922a),transparent);
+  border-radius: 2px; margin: 0 auto 40px;
+}
+
+/* 3. 文章主體排版 */
+.article-body, .article-content, main.article-wrap article,
+.article-wrap .article-body {
+  max-width: 740px !important;
+  margin: 0 auto !important;
+  padding: 0 24px 80px !important;
+  font-family: var(--font-sans,'Noto Sans TC',sans-serif);
+  font-size: 1.05rem; line-height: 1.85;
+  color: oklch(22% .02 30);
+}
+.article-body p, .article-body li { margin-bottom: 1.3em }
+.article-body h2 {
+  font-family: var(--font-serif,'Noto Serif TC',serif);
+  font-size: 1.45rem; font-weight: 700;
+  color: var(--coffee-dark,#1a0a00);
+  margin: 2.4em 0 .8em;
+  padding-bottom: .4em;
+  border-bottom: 2px solid oklch(90% .04 45);
+}
+.article-body h3 {
+  font-size: 1.18rem; font-weight: 600;
+  color: oklch(30% .06 35);
+  margin: 1.8em 0 .6em;
+}
+.article-body blockquote {
+  border-left: 4px solid var(--gold,#c8922a);
+  padding: .8em 1.2em; margin: 1.6em 0;
+  background: oklch(97% .015 45);
+  border-radius: 0 .5rem .5rem 0;
+  font-style: italic; color: oklch(35% .04 35);
+}
+.article-body table {
+  width: 100%; border-collapse: collapse;
+  margin: 1.6em 0; font-size: .9rem;
+  border-radius: .5rem; overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0,0,0,.07);
+}
+.article-body th {
+  background: var(--coffee-warm,#5c2d00); color: #fff;
+  padding: .7em 1em; text-align: left; font-weight: 600;
+}
+.article-body td {
+  padding: .65em 1em;
+  border-bottom: 1px solid oklch(90% .01 30);
+}
+.article-body tr:nth-child(even) td { background: oklch(97% .006 30) }
+
+/* 4. Article Shell Modules */
+.article-module-title{display:block;font-family:var(--font-serif,'Noto Serif TC',serif);font-size:1.05rem;font-weight:900;color:var(--coffee-dark,#1a0a00);margin-bottom:.7rem}
+.module-conclusion,.module-quick{border-radius:.75rem;padding:1.15em 1.35em;margin:1.8em 0}
+.module-conclusion{background:linear-gradient(135deg,oklch(97% .02 45),oklch(95% .03 50));border:1px solid oklch(88% .05 45);border-left:4px solid var(--gold,#c8922a)}
+.module-quick{background:oklch(97% .01 200);border:1px solid oklch(88% .03 200);border-left:4px solid oklch(60% .12 200)}
+.module-conclusion p,.module-quick p{margin-bottom:.75rem}
+.module-conclusion p:last-child,.module-quick p:last-child{margin-bottom:0}
+.module-conclusion ul,.module-quick ul{margin:.55rem 0 0 1.2rem}
+.module-conclusion li,.module-quick li{margin-bottom:.38rem;line-height:1.65}
+.module-conclusion li:last-child,.module-quick li:last-child{margin-bottom:0}
+.article-body .module-conclusion li,.article-body .module-quick li{margin-bottom:.38rem;line-height:1.65}
+.article-body .module-conclusion li:last-child,.article-body .module-quick li:last-child{margin-bottom:0}
+.faq-section{border-top:1px solid oklch(90% .01 30);margin-top:2.4rem;padding-top:1.4rem}
+.faq-section h2,.references h3,.share-section h3,.related-articles h3{font-family:var(--font-serif,'Noto Serif TC',serif);color:var(--coffee-dark,#1a0a00)}
+.faq-item{border:1px solid oklch(89% .01 30);border-radius:.65rem;margin-bottom:.65rem;background:white;overflow:hidden}
+.faq-question{width:100%;border:0;background:white;padding:.9rem 1rem;text-align:left;font:inherit;font-weight:700;color:var(--coffee-dark,#1a0a00);cursor:pointer}
+.faq-answer{display:none;padding:0 1rem 1rem;color:oklch(30% .02 30)}
+.faq-item.open .faq-answer{display:block}.faq-item[open] .faq-answer{display:block}
+.references{font-size:.82rem;line-height:1.55;color:oklch(45% .02 30);margin-top:2.5em;padding-top:1em;border-top:1px dashed oklch(85% .01 30)}
+.references h3{font-size:.9rem;color:oklch(40% .02 30);margin-bottom:.6em}
+.references ol,.references ul{padding-left:1.2em;margin:0}
+.references li{margin-bottom:.35em}
+.references em{color:oklch(35% .02 30)}
+.share-section{max-width:740px;margin:2.5em auto 0;padding:1.5em 24px 0;border-top:1px solid oklch(90% .01 30);display:flex;align-items:center;gap:.75em;flex-wrap:wrap}
+.share-label{font-size:.85rem;color:oklch(45% .02 30);font-weight:600;margin-right:.5em}
+.share-btns{display:flex;gap:.5em;flex-wrap:wrap}
+.share-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;border:none;cursor:pointer;transition:transform .15s,box-shadow .15s;text-decoration:none}
+.share-btn:hover{transform:translateY(-2px);box-shadow:0 4px 12px rgba(0,0,0,.15)}
+.share-btn svg{width:18px;height:18px}
+.share-btn-line{background:#00C300}
+.share-btn-fb{background:#1877F2}
+.share-btn-threads{background:#000}
+.share-btn-x{background:#000}
+.share-btn-copy{background:#8b4513}
+.related-articles{border-top:1px solid oklch(90% .01 30);padding-top:1.4rem;margin-top:2.5em}
+.related-title{font-size:1.05rem;margin-bottom:.9rem}
+.related-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.7rem}
+.related-card{display:flex;flex-direction:column;gap:.35rem;text-decoration:none;padding:.9rem;border:1px solid #e8d5b0;border-radius:.6rem;background:white}
+.related-card:hover{transform:translateY(-2px);box-shadow:0 3px 12px rgba(0,0,0,.09);border-color:var(--gold,#c8922a)}
+.related-kicker{font-size:.72rem;color:var(--gold,#c8922a);font-weight:800}
+.related-card-title{font-size:.9rem;font-weight:800;color:var(--coffee-dark,#1a0a00);line-height:1.45}
+
+/* 5. TOC 面板 */
+#bnotes-toc-panel {
+  position: fixed; right: max(2vw,16px);
+  width: 220px;
+  max-height: calc(100vh - 120px);
+  overflow-y: auto;
+  background: rgba(255,255,255,.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid oklch(88% .01 30);
+  border-radius: .75rem;
+  padding: 14px 16px;
+  font-size: .78rem; line-height: 1.6;
+  box-shadow: 0 4px 20px rgba(0,0,0,.08);
+  scrollbar-width: none;
+  z-index: 30;
+  display: none;
+}
+#bnotes-toc-panel::-webkit-scrollbar { display: none }
+#bnotes-toc-panel h4 {
+  font-size: .72rem; font-weight: 700; letter-spacing: .1em;
+  text-transform: uppercase; color: oklch(55% .02 30);
+  margin-bottom: 10px; border-bottom: 1px solid oklch(90% .01 30);
+  padding-bottom: 8px;
+}
+#bnotes-toc-panel a {
+  display: block; padding: 3px 0 3px 10px;
+  color: oklch(42% .02 30);
+  border-left: 2px solid transparent;
+  transition: all .15s; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#bnotes-toc-panel a:hover { color: var(--coffee-mid,#8b4513); border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a.active { color: var(--coffee-warm,#5c2d00); font-weight: 600; border-left-color: var(--gold,#c8922a) }
+#bnotes-toc-panel a[data-level="3"] { padding-left: 20px; font-size: .74rem }
+
+/* 6. 閱讀進度條 */
+#bnotes-progress {
+  position: fixed; top: 0; left: 0; height: 3px; width: 0%;
+  background: linear-gradient(90deg,var(--gold,#c8922a),var(--coffee-mid,#8b4513));
+  z-index: 100; transition: width .1s linear;
+}
+
+/* 7. 分享列 */
+.share-bar, .article-share {
+  max-width: 740px; margin: 0 auto;
+  padding: 24px 24px 0;
+  border-top: 1px solid oklch(90% .01 30);
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+}
+
+/* 8. 相關文章 */
+.related-articles, .related-posts {
+  max-width: 740px; margin: 40px auto 0;
+  padding: 0 24px;
+}
+.related-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(200px,1fr)); gap: 12px }
+.related-card {
+  border: 1px solid oklch(89% .01 30); border-radius: .6rem;
+  padding: 14px; font-size: .85rem;
+  background: var(--card,#fff);
+  transition: box-shadow .15s;
+}
+.related-card:hover { box-shadow: 0 3px 12px rgba(0,0,0,.09) }
+
+/* 9. 麵包屑保留 */
+.breadcrumb, nav[aria-label="breadcrumb"] {
+  max-width: 740px; margin: 12px auto 0; padding: 0 24px;
+  font-size: .8rem; color: oklch(55% .02 30);
+}
+
+/* 10. 隱藏舊的重複 meta-bar */
+.article-meta-bar, .article-meta-inner { display: none !important; }
+
+/* 11. Mobile */
+@media(max-width:767px) {
+  .bnotes-header { padding: 28px 16px 0 }
+  .bnotes-title { font-size: 1.45rem }
+  .article-body, .article-content, main.article-wrap article,
+  .article-wrap .article-body { padding: 0 16px 60px !important }
+  .article-body h2 { font-size: 1.2rem }
+  .share-bar, .article-share, .related-articles, .related-posts { padding: 16px }
+  .related-grid { grid-template-columns: 1fr }
+  .breadcrumb { padding: 0 16px }
+}
+</style>
+</head>
+<body>
+
+<button id="back-to-top" aria-label="返回頂部" title="返回頂部">↑</button>
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="../"><b>B</b>Notes<span class="nav-sub">焙學·原豆誌</span></a>
+    <a href="../" class="nav-back">← 回首頁</a>
+  </div>
+</nav>
+
+<div class="article-hero">
+  <img class="article-hero-img" src="https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero.webp" srcset="https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero-480.webp 480w, https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero-960.webp 960w, https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero.webp 1408w" sizes="100vw" alt="烘焙師的檢視桌上攤著一小把剛烘好的豆子，其中幾顆有黑色焦斑、一顆顏色特別淺，旁邊放著烘焙曲線紀錄表與杯測筆記，光線明亮乾淨，無品牌文字無人臉" fetchpriority="high" loading="eager" decoding="async">
+  <div class="article-hero-overlay"></div>
+  <div class="article-hero-content" style="max-width:900px;width:100%;left:50%;transform:translateX(-50%)">
+    <div class="article-cat">烘焙科學</div>
+    <div class="article-h1"    role="heading" aria-level="1">烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯</div>
+  </div>
+</div>
+
+<div class="article-meta-bar">
+  <div class="article-meta-inner">
+    <span>⏱ 16 分鐘閱讀</span>
+    <span>📝 約 6,230 字</span>
+    <span>✍️ BNotes 編輯部</span>
+    <span>🔍 最後查核：2026-12-10</span>
+  </div>
+</div>
+
+<nav aria-label="breadcrumb" style="max-width:900px;margin:.75rem auto;padding:0 1.5rem;font-size:.8rem;color:var(--muted-fg)">
+  <a href="/">首頁</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <a href="/category/roasting">烘焙科學</a> <span style="margin:0 .5rem;color:var(--border)">›</span>
+  <span style="color:var(--coffee-mid)">烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯</span>
+</nav>
+
+<main class="article-wrap">
+
+<article class="article-body"><div class="article-header"><h1 class="bnotes-title">烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯</h1><div class="article-meta"><span>✍ BNotes 編輯部</span><span>⏱ 閱讀約 16 分鐘</span></div></div>
+<p>先講最重要的一句：烘焙瑕疵不是一種東西，而是至少五種不同的失敗——它們長得不一樣、喝起來不一樣、出錯的那一步也不一樣。焙烤味（baked）看不見、只能喝出來；焦斑（scorching）與豆尖燒焦（tipping）是豆表被過熱的金屬燙傷；發展不足是豆芯沒跟上豆表；奎克豆（quakers）甚至不是烘焙的錯，是生豆本身沒熟。這篇把五種瑕疵做成一張證據分層的判讀表：每一格標明你能看到什麼、喝到什麼、曲線上有什麼證據、成因在哪一步、下一批怎麼修——並且誠實標出每一項主張的證據強度，因為這個領域的一手研究並不平均。</p>
+<p>先把分工講清楚：曲線本身怎麼讀（RoR、發展期、地標），看<a href="/articles/roast-curve-analysis-basics">烘焙曲線判讀入門</a>，本篇直接使用它的判讀語言、不重教；一爆之後的發展期決策，看<a href="/articles/first-crack-second-crack-science">一爆與二爆</a>；喝到焦苦時先分清是苦、澀還是焦苦，看<a href="/articles/coffee-bitterness-taste-training-guide">咖啡苦味判讀課</a>；生豆本身的分級瑕疵（黑豆、酸豆等在生豆階段的分類）屬生豆品管，與本篇的「烘焙過程失誤」是兩回事，只在奎克豆一節交界。這一篇只做一件事：當一鍋豆子出問題時，教你對號入座、找到出錯的那一步。</p>
+
+<div class="module-conclusion module-guide"><strong class="article-module-title">先講結論：先分類，再找證據，不要用一個詞罵所有失敗</strong><p>烘焙瑕疵分三類：曲線型（焙烤味、發展不足、過度發展——豆表可能完全正常，只能靠曲線紀錄與杯測對照）、熱接觸型（焦斑、豆尖燒焦——豆表有可見傷痕，成因在入豆初期與金屬接觸面）、原料型（奎克豆——未熟生豆糖分不足、烘不黑，烘焙端無解、只能挑除）。診斷順序：先看豆表有沒有傷、再看全豆色與磨粉色的差距、最後對照曲線與杯測。證據強度要分清：過度發展的化學方向有同儕研究（Baggenstoss 等人，2008）；焙烤味與 RoR 崩落的對應主要來自專業烘焙書籍與大量批次經驗（Rao，2014），不是實驗室研究——本文逐項標明。</p><ul><li>看不見的瑕疵最貴：焙烤味豆表正常、只能靠曲線＋杯測抓到，沒有紀錄就沒有證據</li><li>豆表傷痕指向入豆初期：焦斑與豆尖燒焦都是熱在豆子還來不及滾動均勻時就燙上去的</li><li>奎克豆不是烘錯：未熟豆蔗糖儲備遠低於正常豆（Franca 等人，2005），沒有糖就沒有褐變，烘再久也只是更乾、不會變黑</li></ul></div>
+
+<h2>判讀表：五種瑕疵，一次對照</h2>
+<table><thead><tr><th>瑕疵</th><th>看得見的證據</th><th>喝到的證據</th><th>曲線／紀錄證據</th><th>出錯的那一步</th><th>證據強度</th></tr></thead><tbody>
+<tr><td>焙烤味（baked）</td><td>無——豆表與色澤可完全正常</td><td>平、悶，像麵包或紙板；甜感與酸質都鈍，放涼更空</td><td>RoR 中途崩落（crash）或長時間攤平（stall），常見於一爆前後供熱沒跟上</td><td>中段能量管理：一爆前後蒸氣大量逸出、吸熱超過供熱</td><td>專業書籍與批次經驗共識（Rao 2014）；無同儕對照實驗</td></tr>
+<tr><td>焦斑（scorching）</td><td>豆表平面有深色至黑色的燙傷斑點</td><td>菸燻、灰燼、辛辣的燒焦感，任何焙度都可能出現</td><td>入豆溫度對該批重過高；豆子與過熱滾筒／爐壁接觸過久（滾動不良、批重過大）</td><td>入豆初期：傳導熱過量</td><td>專業書籍與教學材料共識</td></tr>
+<tr><td>豆尖燒焦（tipping）</td><td>豆子兩端尖點呈黑點，豆身其餘正常</td><td>燒焦、炭感，集中在餘韻</td><td>初期熱風／火力過猛；豆尖組織最薄、受熱最快</td><td>入豆初期：局部過熱</td><td>專業書籍與教學材料共識</td></tr>
+<tr><td>發展不足（underdeveloped）</td><td>全豆色與磨粉色差距大（表熟芯生）；豆體偏硬</td><td>青草、生穀物、花生殼感；酸尖銳而非明亮，伴隨澀</td><td>一爆後發展時間過短就下豆，或整體過快、豆芯溫度沒跟上</td><td>發展期：時間與能量不足</td><td>感官詞彙有 Lexicon 定義錨點；成因屬專業共識</td></tr>
+<tr><td>過度發展（overdeveloped）</td><td>色澤深於目標、油光提早出現</td><td>產地個性消失，只剩烘焙味；揮發性香氣流失，少數化合物（hexanal、吡啶、二甲基三硫）反而續增</td><td>發展期拖太長或尾段 RoR 反彈（flick）</td><td>發展期：時間過長／尾段失控</td><td>化學方向有同儕研究（Baggenstoss 等人 2008）；flick 的感官對應屬專業書籍（Rao 2014）</td></tr>
+<tr><td>奎克豆（quakers）</td><td>整批豆裡零星幾顆特別 pale、偏稻草色，烘不黑</td><td>單顆可帶來穀物、花生與乾澀感；量少時整杯影響有限</td><td>無——曲線完全正常也會有</td><td>不是烘焙：採收時混入未熟果，生豆階段就決定了</td><td>化學成因有同儕研究（Franca 等人 2005）</td></tr>
+</tbody></table>
+<p>這張表的使用方式是排除法：一鍋豆子喝起來不對，先看豆表——有斑點或黑尖，往熱接觸型查；整批顏色正常、挑出幾顆特別淺的，先數奎克豆；都沒有，再拿曲線出來對時間軸——中段崩落指向焙烤味、發展段太短指向發展不足、尾段拖長或反彈指向過度發展。順序反過來（先怪曲線）是最常見的診斷錯誤。</p>
+
+<h2>焙烤味：看不見的瑕疵，證據只在曲線與杯子裡</h2>
+<p>焙烤味是這五種裡最難抓的一種：豆子外觀、色澤、甚至重量損失都可能落在正常範圍，唯一露餡的是杯子——風味平、悶、帶麵包或紙板感，甜感與酸質像被抽掉一層，放涼之後更明顯。Scott Rao 在《The Coffee Roaster's Companion》（2014）裡把它的成因指向 RoR 的崩落與攤平：當升溫率在烘焙中段（特別是一爆前後，豆子大量釋出水蒸氣、吸熱劇增時）突然掉下去、或長時間躺在低檔，風味就會往「烘焙過頭卻沒有烘透」的方向走——他的用詞是 baked，相對於正常烘焙顯得更空、更平、更不甜。</p>
+<p>必須誠實標明：這條「RoR 崩落 → 焙烤味」的對應，主要證據是 Rao 以大量批次紀錄與杯測對照累積的專業經驗，不是受控的同儕審查實驗；後續烘焙教學材料廣泛沿用，但你不會在期刊上找到一組「只改變 RoR 形狀、其他全固定」的感官對照研究。所以本站的立場是：把它當作目前最有實務預測力的診斷假設使用——你的曲線崩落、杯子又平，先修曲線；但不要把它講成化學定律。修法也回到能量管理：一爆前預留足夠火力、不要在轉黃後過早收火，細節接回<a href="/articles/roast-curve-analysis-basics">曲線判讀篇</a>的地標與 RoR 章節。</p>
+
+<h2>焦斑與豆尖燒焦：熱在豆子滾起來之前就燙上去了</h2>
+<p>焦斑（scorching）是豆子的平面被燙出深色斑點，豆尖燒焦（tipping）是豆子兩端尖點變黑。兩者的共同點是「局部」：整鍋的平均溫度可能完全合理，受傷的卻是豆子與熱源接觸的那一面、或組織最薄的尖端。成因指向入豆初期——入豆溫度對該批重而言過高、滾筒轉速或批重讓豆子滾動不良、豆子貼在過熱金屬表面太久。杯子裡的訊號是菸燻、灰燼與辛辣的燒焦感，而且這種味道一旦形成，養豆、挑豆（挑得完的才挑）與沖煮都救不回來，只能在下一批的入豆設定上修。</p>
+<p>診斷要點是把這兩者和「整體烘太深」分開：烘太深是全批均勻地深、而且通常是你自己設定的結果；焦斑與豆尖燒焦是同批裡的不均勻——大部分豆子顏色正常，受傷部位特別黑。出杯前花十秒翻看一小把豆子，是成本最低的品管；家用烘焙者請把「入豆溫度、批重、豆表檢查結果」寫進<a href="/articles/home-roasting-beginners-complete">批次紀錄</a>，這類瑕疵的修法（降入豆溫、減批重、確認滾動）全都建立在你有沒有記下當批條件。</p>
+
+<h2>發展不足與過度發展：同一條時間軸的兩端</h2>
+<p>發展不足與過度發展，是發展期太短與太長的兩端，中間隔著<a href="/articles/first-crack-second-crack-science">一爆之後的決策主場</a>。發展不足的豆子表熟芯生：全豆色看起來到位，磨開後粉色明顯較淺，這個色差是最容易操作的客觀證據；杯子裡是青草、生穀物與花生殼的味道，酸質尖銳、伴隨澀感——WCR《Sensory Lexicon》裡 green/grassy 一類的詞彙，就是為這種狀態準備的。成因可能是一爆後太早下豆，也可能是整體節奏太快、豆表先熟而豆芯溫度沒跟上。</p>
+<p>過度發展的化學方向，則有同儕研究可以依靠。Baggenstoss 等人（2008）追蹤 16 種香氣化合物在不同時間—溫度組合下的生成動力學，發現過度烘焙時，多數揮發性化合物持平或下降，只有 hexanal、吡啶（pyridine）與二甲基三硫（dimethyl trisulfide）持續上升——這正好對應杯子裡「產地個性流失、只剩烘焙主調，甚至開始出現不討喜的硫與菸燻調」的經驗描述。同一研究也顯示，高溫短時（HTST）與低溫長時（LTLT）烘到相同色澤，香氣生成動力學仍然不同：色澤相同，不代表發展相同。尾段 RoR 反彈（flick）與焦味的對應，屬 Rao（2014）的專業經驗主張，證據層級低於前述化學研究，本文分開標示、不混為一談。</p>
+
+<h2>奎克豆：不是你烘錯，是它本來就沒熟</h2>
+<p>奎克豆（quakers）是整批烘好的豆子裡，零星幾顆顏色特別淺、呈稻草或花生殼色的豆子。它們在生豆階段混在正常豆裡幾乎看不出來，烘完才現形——原因在化學：褐變需要糖。Franca 等人（2005）比較不同杯測品質等級的生豆與烘焙豆組成，發現瑕疵豆（黑豆、酸豆、未熟豆）的密度與蔗糖含量都低於正常豆，未熟豆的糖儲備尤其不足；同一研究裡，品質最低的樣品烘焙後密度與葫蘆巴鹼（trigonelline）反而偏高，作者的判讀是它「沒有烘到與其他樣品相同的程度」——受傷的豆子，連烘焙行為都跟不上。</p>
+<p>所以對奎克豆，烘焙端能做的只有兩件事：烘完挑除（量少時），以及回頭向生豆供應端反應（量多時）。不要為了奎克豆延長整批的發展時間——那會把 99% 正常的豆子推向過度發展，去救 1% 永遠烘不黑的豆子。這也是為什麼本篇把奎克豆列進「烘焙瑕疵判讀」卻標明「不是烘焙的錯」：判讀的價值在於不要誤診——把奎克豆的穀物澀感，誤判成自己發展不足，是新手最常走錯的一條路。</p>
+
+<h2>診斷流程：下一鍋不對時，照這個順序查</h2>
+<p>把判讀表收成四步。第一步，看豆表：翻一小把豆子，有斑點或黑尖 → 熱接觸型，先修入豆溫度與批重。第二步，數淺色豆：零星 pale 豆 → 奎克豆，先挑除、再評估生豆來源，不要動曲線。第三步，比色差：全豆與磨粉的顏色差距異常大 → 發展不足，下一批拉長發展期或放慢整體節奏。第四步，對曲線與杯測：外觀全正常但杯子平悶 → 對照 RoR 有無中段崩落（焙烤味假設）；產地個性消失、烘焙味主導 → 對照發展期長度與尾段有無反彈（過度發展）。每一步的結論都寫回批次紀錄——瑕疵判讀是累積出來的能力，不是一次性的占卜。</p>
+
+<section class="faq-section"><h2>常見問題</h2><details class="faq-item"><summary class="faq-question">焙烤味（baked）和發展不足，喝起來怎麼分？</summary><div class="faq-answer"><p>焙烤味是「空」：風味平、悶、像麵包或紙板，甜與酸都鈍，但沒有生味；發展不足是「生」：青草、生穀物、花生殼的味道明確，酸尖銳且帶澀。再用兩個客觀證據交叉確認：發展不足的全豆色與磨粉色差距大（表熟芯生），焙烤味的色差通常正常；焙烤味要回曲線找 RoR 中段崩落或攤平的紀錄，發展不足看一爆後的發展時間是否過短。先分空與生，再對證據，不要只靠一個形容詞下診斷。</p></div></details><details class="faq-item"><summary class="faq-question">RoR 崩落就一定會焙烤味嗎？</summary><div class="faq-answer"><p>這是目前最有實務預測力的診斷假設，但不是化學定律。它的主要來源是 Scott Rao（2014）以大量批次紀錄與杯測對照累積的專業經驗，烘焙教學界廣泛沿用；但目前沒有「只改變 RoR 形狀、其他條件全固定」的受控同儕研究直接驗證。正確用法是：曲線崩落加上杯子平悶，兩個證據同時成立時，先修曲線（中段能量管理）；只有曲線崩落、杯子卻乾淨有甜，也不要硬判焙烤味——以杯測為準。</p></div></details><details class="faq-item"><summary class="faq-question">豆子上有黑斑，是烘太深還是焦斑？</summary><div class="faq-answer"><p>看均勻度。烘太深是整批豆子均勻地深、油光與顏色一致，那是焙度設定；焦斑是同批裡大部分豆子顏色正常、只有部分豆子的平面出現深色至黑色的燙傷斑點，豆尖燒焦則是黑點集中在豆子兩端。焦斑與豆尖燒焦指向入豆初期的局部過熱（入豆溫過高、批重過大、滾動不良），修法在下一批的入豆設定，不在發展期。</p></div></details><details class="faq-item"><summary class="faq-question">奎克豆吃到會怎樣？需要整批丟掉嗎？</summary><div class="faq-answer"><p>奎克豆是未熟生豆，蔗糖儲備遠低於正常豆（Franca 等人，2005），沒有足夠的糖參與褐變，所以烘不黑、味道偏穀物與乾澀。它不是食品安全問題，是風味問題：零星幾顆時，挑掉即可，整杯影響有限；如果每一批都大量出現，問題在生豆採收與分級，應向供應端反應。不要為了救奎克豆延長整批烘焙——正常的豆子會先被推向過度發展。</p></div></details><details class="faq-item"><summary class="faq-question">烘焙瑕疵可以靠養豆或沖煮救回來嗎？</summary><div class="faq-answer"><p>幾乎不行。焦斑、豆尖燒焦的燒焦化合物已經生成，發展不足的豆芯反應沒有發生，焙烤味的風味流失也不可逆——養豆處理的是排氣問題（見咖啡排氣與養豆篇），沖煮只能放大或縮小既有風味，不能無中生有。瑕疵的正確處理位置只有兩個：這一鍋用判讀表找出出錯的步驟，下一鍋在那一步修掉。這也是為什麼批次紀錄（入豆溫、批重、曲線、豆表檢查、杯測）是瑕疵判讀的基礎建設。</p></div></details></section>
+
+  <div class="share-section">
+    <span class="share-label">分享這篇</span>
+    <div class="share-btns">
+      <a class="share-btn share-btn-line" href="#" onclick="window.open('https://line.me/R/msg/text/?'+encodeURIComponent(document.title+' '+location.href));return false;" target="_blank" rel="noopener" aria-label="分享至 LINE" title="LINE"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.627-.63.349 0 .631.285.631.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
+      <a class="share-btn share-btn-fb" href="#" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href),'_blank','width=600,height=400');return false;" aria-label="分享至 Facebook" title="Facebook"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a class="share-btn share-btn-threads" href="#" onclick="window.open('https://threads.net/intent/post?text='+encodeURIComponent(document.title+' '+location.href),'_blank');return false;" aria-label="分享至 Threads" title="Threads"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.78 3.631 2.695 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.143 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg></a>
+      <a class="share-btn share-btn-x" href="#" onclick="window.open('https://twitter.com/intent/tweet?url='+encodeURIComponent(location.href)+'&text='+encodeURIComponent(document.title),'_blank','width=600,height=400');return false;" aria-label="分享至 X" title="X (Twitter)"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+      <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href)" aria-label="複製連結" title="複製連結"><svg viewBox="0 0 24 24" fill="white" role="img" aria-hidden="true" focusable="false"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg></button>
+    </div>
+  </div>
+
+<div class="references"><h3>參考資料</h3><ol>
+<li>Rao, S. (2014). <em>The Coffee Roaster's Companion</em>. Scott Rao. — 支撐焙烤味主張：RoR 應平滑下降；RoR 崩落（crash）與攤平對應平、悶、麵包感的 baked 風味，尾段反彈（flick）對應焦味與細緻度流失。證據性質為專業書籍與大量批次經驗，非同儕審查研究，正文已逐處標明；查核日期 2026-12-14。</li>
+<li>Hoos, R. (2015). <em>Modulating the Flavor Profile of Coffee</em>. — 支撐發展期判讀背景：梅納階段的時間長短系統性影響風味走向（焦糖甜感與乾燥感的取捨），為發展不足／過度發展判讀的專業框架來源之一；查核日期 2026-12-14。</li>
+<li>Baggenstoss, J., Poisson, L., Kaegi, R., Perren, R., &amp; Escher, F. (2008). Coffee roasting and aroma formation: Application of different time-temperature conditions. <em>Journal of Agricultural and Food Chemistry</em>, 56(14), 5836–5846. DOI: <a href="https://doi.org/10.1021/jf800327j" target="_blank" rel="noopener">10.1021/jf800327j</a> — 支撐過度發展主張：追蹤 16 種香氣化合物動力學；過度烘焙時多數揮發物持平或下降，hexanal、吡啶與二甲基三硫持續上升；HTST 與 LTLT 烘至相同色澤，香氣動力學仍不同；查核日期 2026-12-14。</li>
+<li>Franca, A. S., Mendonça, J. C. F., &amp; Oliveira, S. D. (2005). Composition of green and roasted coffees of different cup qualities. <em>LWT – Food Science and Technology</em>, 38(7), 709–715. DOI: <a href="https://doi.org/10.1016/j.lwt.2004.10.006" target="_blank" rel="noopener">10.1016/j.lwt.2004.10.006</a> — 支撐奎克豆主張：瑕疵豆（黑、酸、未熟）密度與蔗糖低於正常豆、未熟豆糖儲備尤其不足；最低品質樣品烘焙後密度與葫蘆巴鹼偏高，判讀為未烘至相同程度；查核日期 2026-12-14。</li>
+<li>World Coffee Research (2017). <em>Sensory Lexicon</em>, 2nd Edition. worldcoffeeresearch.org/resources/sensory-lexicon. — 支撐感官詞彙錨點：green/grassy 等屬性以受訓小組建立的定義與參考樣為準，避免形容詞各說各話；查核日期 2026-12-14。</li>
+</ol><p class="ref-note">查核紀律：本篇刻意把證據分三層並逐項標示——同儕審查研究（Baggenstoss 等人 2008 的過度烘焙化學、Franca 等人 2005 的未熟豆組成）、專業書籍經驗（Rao 2014 的 RoR 形狀對應、Hoos 2015 的階段框架）、教學材料共識（焦斑與豆尖燒焦的成因）。坊間常見的「RoR 崩落超過 X 度就一定 baked」一類量化門檻未見於 Rao 原書或任何研究，本篇不採用；判讀表中的曲線欄位一律寫成定性證據（崩落／攤平／反彈），不寫假裝精確的數字。</p></div>
+<div class="related-articles"><h3 class="related-title">延伸閱讀</h3><div class="related-grid"><a class="related-card" href="/articles/roast-curve-analysis-basics"><span class="related-kicker">烘焙科學</span><span class="related-card-title">烘焙曲線判讀入門：升溫率、發展期與曲線語言</span></a><a class="related-card" href="/articles/first-crack-second-crack-science"><span class="related-kicker">烘焙科學</span><span class="related-card-title">一爆與二爆：烘焙關鍵決策點的科學</span></a><a class="related-card" href="/articles/roast-level-guide"><span class="related-kicker">烘焙科學</span><span class="related-card-title">咖啡烘焙度指南：從淺焙到深焙的風味變化</span></a></div></div>
+</article>
+
+</main>
+
+<footer>
+  <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+</footer>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+
+
+<script id="bnotes-v3-js">
+(function(){
+  /* ── 1. 進度條 ── */
+  var pb=document.createElement('div');
+  pb.id='bnotes-progress';
+  document.body.prepend(pb);
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+
+  /* ── 2. 統一 Header 注入 ── */
+  (function injectHeader(){
+    /* 從現有 DOM 抓 meta 資訊 */
+    var titleEl=document.querySelector('h1,.article-title,.typo-hero-title');
+    if(!titleEl)return;
+
+    /* 不重複注入 */
+    if(document.getElementById('bnotes-unified-header'))return;
+
+    var title=titleEl.textContent.trim();
+
+    /* category / eyebrow */
+    var eyebrow='';
+    var catEl=document.querySelector('.article-cat,.typo-hero-eyebrow,.article-tag-badge');
+    if(catEl) eyebrow=catEl.textContent.trim();
+
+    /* date */
+    var dateEl=document.querySelector('[datetime],[data-date]');
+    var dateStr='';
+    if(dateEl) dateStr=dateEl.getAttribute('datetime')||dateEl.getAttribute('data-date')||'';
+    if(!dateStr){
+      /* 從 meta og:article:published_time 抓 */
+      var ogDate=document.querySelector('meta[property="article:published_time"]');
+      if(ogDate) dateStr=ogDate.content.slice(0,10);
+    }
+    if(!dateStr){
+      /* 從 ld+json 抓 */
+      var ldJson=document.querySelector('script[type="application/ld+json"]');
+      if(ldJson){try{var d=JSON.parse(ldJson.textContent);dateStr=(d.datePublished||'').slice(0,10);}catch(e){}}
+    }
+
+    /* reading time */
+    var rtEl=document.querySelector('.reading-time,[data-reading-time]');
+    var rt=rtEl?rtEl.textContent.trim():'';
+    if(!rt){
+      /* 從頁面文字估算 */
+      var bodyEl=document.querySelector('.article-body,.article-content,article');
+      if(bodyEl){
+        var words=(bodyEl.textContent||'').replace(/\s+/g,'').length;
+        rt=Math.max(1,Math.round(words/400))+' 分鐘閱讀';
+      }
+    }
+
+    /* 組合 header */
+    var ogImg=document.querySelector('meta[property="og:image"]');var heroSrc=ogImg?ogImg.getAttribute('content'):'';
+    var headerHtml='<header id="bnotes-unified-header" class="bnotes-header">';
+    if(eyebrow) headerHtml+='<div class="bnotes-eyebrow">'+eyebrow+'</div>';
+    headerHtml+='<h2 class="bnotes-title">'+title+'</h2>';
+    headerHtml+='<div class="bnotes-meta">';
+    if(dateStr) headerHtml+='<span>📅 '+dateStr+'</span>';
+    headerHtml+='<span>✍️ BNotes 編輯部</span>';
+    headerHtml+='<span>🔍 最後查核：2026-12-10</span>';
+    if(rt)      headerHtml+='<span>⏱ '+rt+'</span>';
+    headerHtml+='</div><div class="bnotes-divider"></div></header>';
+    if(heroSrc){var cbase=heroSrc.slice(0,heroSrc.length-5);headerHtml+='<img class=\"bnotes-cover\" src="'+heroSrc+'" srcset="'+cbase+'-480.webp 480w, '+cbase+'-960.webp 960w, '+heroSrc+' 1408w" sizes="(max-width: 900px) 100vw, 852px" alt="'+title+'" loading="eager" fetchpriority="high" decoding="async">';}
+
+    /* 隱藏舊 hero / title 區塊 */
+    var oldHeroes=document.querySelectorAll(
+      '.article-hero,.typo-hero,.article-meta-bar,.article-meta,.article-header'
+    );
+    oldHeroes.forEach(function(el){el.style.display='none';});
+    /* 隱藏舊 H1（避免重複顯示） */
+    titleEl.style.display='none';
+
+    /* 插入在 <body> 最前，導覽列之後 */
+    var nav=document.querySelector('nav,.nav,header:not(#bnotes-unified-header)');
+    var ref=nav?nav.nextSibling:document.body.firstChild;
+    var tmp=document.createElement('div');
+    tmp.innerHTML=headerHtml;
+    while(tmp.firstChild){document.body.insertBefore(tmp.firstChild,ref&&ref.parentNode===document.body?ref:null);}
+  })();
+
+  /* ── 3. TOC 目錄 ── */
+  (function buildTOC(){
+    if(window.innerWidth<1300)return;
+
+    var body=document.querySelector('.article-body,.article-content,article');
+    if(!body)return;
+    var headings=body.querySelectorAll('h2,h3');
+    if(headings.length<3)return;
+
+    /* 給每個標題加 id */
+    headings.forEach(function(h,i){
+      if(!h.id)h.id='bnotes-s'+i;
+    });
+
+    /* 建立面板 */
+    var panel=document.createElement('div');
+    panel.id='bnotes-toc-panel';
+    panel.innerHTML='<h4>目　錄</h4>';
+    var list=document.createElement('div');
+    headings.forEach(function(h){
+      var a=document.createElement('a');
+      a.href='#'+h.id;
+      a.setAttribute('data-level',h.tagName==='H2'?'2':'3');
+      a.textContent=h.textContent.trim().replace(/^[#\s]+/,'');
+      list.appendChild(a);
+    });
+    panel.appendChild(list);
+    document.body.appendChild(panel);
+
+    /* 定位 */
+    function positionTOC(){
+      var art=document.querySelector('main,.article-wrap,.container');
+      if(!art)return;
+      var rect=art.getBoundingClientRect();
+      var rightEdge=rect.right+document.documentElement.scrollLeft;
+      var left=rightEdge+24;
+      if(left+240>window.innerWidth){panel.style.display='none';return;}
+      panel.style.display='block';
+      panel.style.left=left+'px';
+      panel.style.top='80px';
+    }
+    positionTOC();
+    window.addEventListener('resize',positionTOC);
+
+    /* scroll 高亮 */
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        var link=panel.querySelector('a[href="#'+e.target.id+'"]');
+        if(link)link.classList.toggle('active',e.isIntersecting);
+      });
+    },{rootMargin:'-10% 0px -80% 0px'});
+    headings.forEach(function(h){io.observe(h);});
+  })();
+})();
+</script>
+<script>
+/* bnotes-faq-accordion */
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.setAttribute('aria-expanded','false');button.addEventListener('click',function(){var item=button.closest('.faq-item');if(!item)return;item.classList.toggle('open');button.setAttribute('aria-expanded',item.classList.contains('open')?'true':'false');});});})();
+</script>
+<script>
+/* bnotes-ga4-affiliate */
+(function(){
+  if(typeof gtag!=='function')return;
+  document.addEventListener('click',function(e){
+    var el=e.target.closest('a');
+    if(!el)return;
+    var href=el.getAttribute('href')||'';
+    if(href.startsWith('/re/')){
+      gtag('event','affiliate_click',{
+        'event_category':'monetization',
+        'affiliate_product':href.replace('/re/',''),
+        'link_text':(el.textContent||'').trim().substring(0,100),
+        'page_title':document.title
+      });
+    }
+  });
+})();
+</script>
+<script>
+/* bnotes-ga4-faq */
+(function(){
+  if(typeof gtag!=='function')return;
+  // 原生 <details> 展開
+  document.querySelectorAll('details').forEach(function(el){
+    el.addEventListener('toggle',function(){
+      if(el.open){
+        var q=(el.querySelector('summary')||el).textContent.trim().substring(0,100);
+        gtag('event','faq_expand',{
+          'event_category':'content_interaction',
+          'faq_question':q,
+          'page_title':document.title
+        });
+      }
+    });
+  });
+  // .faq-item 按鈕點擊（自訂 accordion 元件）
+  document.querySelectorAll('.faq-question, .faq-item > h3, .faq-item > h4').forEach(function(el){
+    el.addEventListener('click',function(){
+      var q=el.textContent.trim().substring(0,100);
+      gtag('event','faq_expand',{
+        'event_category':'content_interaction',
+        'faq_question':q,
+        'page_title':document.title
+      });
+    });
+  });
+})();
+</script>
+<!-- bn-nl-footer -->
+<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
+  <div class="bn-nl-inner">
+    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
+    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，確認訂閱後就會寄到你的信箱；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
+    <form class="bn-nl-form" data-source="footer" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <div class="bn-nl-ts"></div>
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
+    </form>
+    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<style>
+.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
+.bn-nl-inner{max-width:560px;margin:0 auto}
+.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
+.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
+.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
+.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
+.bn-nl-btn:disabled{opacity:.6;cursor:default}
+.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
+.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
+.bn-nl-ts{display:flex;justify-content:center;margin-top:.5rem}
+</style>
+<script>
+(function(){
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.querySelector('.bn-nl-email').value.trim();
+    var hp=form.querySelector('input[name="website"]').value;
+    var note=form.parentElement.querySelector('.bn-nl-note');
+    var btn=form.querySelector('.bn-nl-btn');
+    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    var tsInput=form.querySelector('input[name="cf-turnstile-response"]');
+    var tsToken=tsInput?tsInput.value:'';
+    if(form.dataset.tsRequired==='1'&&!tsToken){note.textContent='⚠️ 請完成人機驗證後再按訂閱';return;}
+    btn.disabled=true;btn.textContent='訂閱中...';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp,turnstile_token:tsToken})})
+      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();
+          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
+        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
+      })
+      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';if(window.turnstile&&form.dataset.tsWidget){try{turnstile.reset(form.dataset.tsWidget);}catch(e){}}});
+  });
+
+  // Turnstile（sitekey 由 /api/subscribe-config 供應；未設定時不啟用，DOI 過渡模式）
+  fetch('/api/subscribe-config').then(function(r){return r.json();}).then(function(cfg){
+    if(!cfg||!cfg.turnstile_sitekey)return;
+    var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;sc.defer=true;
+    sc.onload=function(){
+      var box=form.querySelector('.bn-nl-ts');if(!box||!window.turnstile)return;
+      try{form.dataset.tsWidget=turnstile.render(box,{sitekey:cfg.turnstile_sitekey,theme:'light'});form.dataset.tsRequired='1';}catch(e){}
+    };
+    document.head.appendChild(sc);
+  }).catch(function(){});
+})();
+</script>
+<!-- /bn-nl-footer -->
+
+</body>
+</html>
