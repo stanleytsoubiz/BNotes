@@ -146,7 +146,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
     bg(cleanupExpiredPending(env));
 
     const existing = await env.DB
-      .prepare('SELECT id, status FROM subscribers WHERE email = ?')
+      .prepare('SELECT id, status, unsubscribe_token FROM subscribers WHERE email = ?')
       .bind(email)
       .first();
 
@@ -172,7 +172,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
           'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
         ).bind(crypto.randomUUID(), existing.id, 'confirmation_resent', JSON.stringify({ source }), nowIso),
       ]);
-      bg(sendConfirmationEmail(env, { id: existing.id, email, confirm_token: confirmToken }));
+      bg(sendConfirmationEmail(env, { id: existing.id, email, confirm_token: confirmToken, unsubscribe_token: existing.unsubscribe_token }));
       return jsonResp({ ok: true, message: PENDING_MSG }, 200, hdrs);
     }
 
@@ -186,7 +186,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
           'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
         ).bind(crypto.randomUUID(), existing.id, 'resubscribe_pending', JSON.stringify({ source }), nowIso),
       ]);
-      bg(sendConfirmationEmail(env, { id: existing.id, email, confirm_token: confirmToken }));
+      bg(sendConfirmationEmail(env, { id: existing.id, email, confirm_token: confirmToken, unsubscribe_token: existing.unsubscribe_token }));
       return jsonResp({ ok: true, message: PENDING_MSG }, 200, hdrs);
     }
 
@@ -200,7 +200,7 @@ export async function onRequestPost({ request, env, waitUntil }) {
         'INSERT INTO subscriber_events (id, subscriber_id, event_type, metadata, created_at) VALUES (?, ?, ?, ?, ?)'
       ).bind(crypto.randomUUID(), id, 'pending_confirmation', JSON.stringify({ source }), nowIso),
     ]);
-    bg(sendConfirmationEmail(env, { id, email, confirm_token: confirmToken }));
+    bg(sendConfirmationEmail(env, { id, email, confirm_token: confirmToken, unsubscribe_token: unsubToken }));
     return jsonResp({ ok: true, message: PENDING_MSG }, 201, hdrs);
   } catch (err) {
     console.error('[subscribe] D1 error', err);
