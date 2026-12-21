@@ -104,6 +104,20 @@
 /processing-science                       /articles/processing-methods        301
 /pairing-guide                            /articles/coffee-dessert-pairing-science  301
 
+# Legacy hot pages renamed (2026-12-20 wave2: GA4 hot slugs 404 fix)
+/articles/espresso-extraction-variables-guide       /articles/espresso-parameters        301
+/articles/espresso-extraction-variables-guide/      /articles/espresso-parameters        301
+/articles/espresso-extraction-variables-guide.html  /articles/espresso-parameters        301
+/articles/coffee-grinder-burr-types-guide           /articles/grinder-burr-science-guide  301
+/articles/coffee-grinder-burr-types-guide/          /articles/grinder-burr-science-guide  301
+/articles/coffee-grinder-burr-types-guide.html      /articles/grinder-burr-science-guide  301
+/articles/coffee-roast-levels-guide                 /articles/roast-level-guide           301
+/articles/coffee-roast-levels-guide/                /articles/roast-level-guide           301
+/articles/coffee-roast-levels-guide.html            /articles/roast-level-guide           301
+/articles/pour-over-coffee-brewing-guide            /articles/pour-over-guide             301
+/articles/pour-over-coffee-brewing-guide/           /articles/pour-over-guide             301
+/articles/pour-over-coffee-brewing-guide.html       /articles/pour-over-guide             301
+
 /articles/*  /index.html  200
 # /category/* now served as real static HTML files in dist/category/ — DO NOT add SPA fallback here
 /tag/*       /index.html  200
