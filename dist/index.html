@@ -400,7 +400,7 @@ img { aspect-ratio: attr(width) / attr(height); }
 <section class="newsletter" id="newsletter" aria-labelledby="nl-title">
   <div class="newsletter-inner">
     <h2 class="nl-title" id="nl-title">📬 BNotes <em>週日電子報</em></h2>
-    <p class="nl-desc">每週日收到精選咖啡知識，與咖啡愛好者一起深入咖啡世界。訂閱就送《手沖黃金參數速查表》：粉水比、水溫、研磨與注水節奏兩頁收好，沖的時候不用再搜。完全免費，隨時可退訂。</p>
+    <p class="nl-desc">每週日收到精選咖啡知識，與咖啡愛好者一起深入咖啡世界。訂閱就送《手沖黃金參數速查表》：粉水比、水溫、研磨與注水節奏兩頁收好，沖的時候不用再搜；完成信箱確認訂閱後，就會寄到你的信箱。完全免費，隨時可退訂。</p>
     <form class="nl-form" id="nl-form" novalidate>
       <input class="nl-input" id="nl-email" type="email" name="email" placeholder="your@email.com" required aria-label="電子郵件" autocomplete="email">
       <input type="text" id="nl-website" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
@@ -477,8 +477,8 @@ window.addEventListener('scroll',()=>st.classList.toggle('show',scrollY>300),{pa
       });
       const data = await res.json();
       if(data.ok){
-        form.innerHTML = '<p style="color:#fff;font-size:1rem;font-weight:700">'+data.message+'</p><p style="margin-top:.7rem"><a href="/downloads/pour-over-cheat-sheet.pdf" download style="color:#ffd9a0;font-weight:700;text-decoration:underline">📥 下載《手沖黃金參數速查表》（PDF）</a></p>';
-        note.textContent = '感謝你的訂閱，每週日見！速查表也已經寄到你的信箱了。';
+        form.innerHTML = '<p style="color:#fff;font-size:1rem;font-weight:700">'+data.message+'</p>';
+        note.textContent = '請到你的信箱點確認連結完成訂閱，確認後速查表就會寄到你的信箱；之後每週日見！';
         note.style.color = 'rgba(255,255,255,.6)';
         if(typeof gtag!=='undefined'){
           gtag('event','newsletter_signup',{event_category:'engagement',event_label:'homepage_footer',value:1});
