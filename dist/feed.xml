@@ -7,7 +7,7 @@
     <link>https://bnotescoffee.com</link>
     <description>讓喜好咖啡的人免費享受與世界沒有落差的專業咖啡知識庫</description>
     <language>zh-TW</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:57:15 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:50:05 GMT</lastBuildDate>
     <ttl>1440</ttl>
     <atom:link href="https://bnotescoffee.com/feed.xml" rel="self" type="application/rss+xml"/>
     <image>
@@ -17,12 +17,75 @@
     </image>
 
   <item>
+    <title>跨年守夜咖啡指南：讓你從 10 PM 撐到 00:00 的最佳飲用策略</title>
+    <link>https://bnotescoffee.com/articles/new-years-eve-coffee-survival-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/new-years-eve-coffee-survival-guide.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>12月31日，你需要一個科學的咖啡因策略才能優雅地從日落撐到新年倒數。這篇指南從咖啡因代謝時間計算，為你規劃從晚餐後到00:00的完整飲用時間表。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/new-years-eve-coffee-survival-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>冬季手沖節奏：慢下來的早晨儀式與感官覺醒</title>
+    <link>https://bnotescoffee.com/articles/winter-brewing-w04.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/winter-brewing-w04.html</guid>
+    <pubDate>Fri, 25 Dec 2026 00:00:00 GMT</pubDate>
+    <description>冬季手沖的物理差異：器具預熱、水溫補償與三段注水節奏調整，讓冬日每一杯都成為感官儀式。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/winter-brewing-w04-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>悶蒸的科學：二氧化碳、潤濕與那 30 秒的證據分層</title>
+    <link>https://bnotescoffee.com/articles/coffee-bloom-science-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-bloom-science-guide.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>悶蒸不是儀式：新鮮咖啡粉困著約 4.0–8.6 mg/g 的二氧化碳（Anderson 2003），研磨後釋放速率可達整豆的二十倍量級（Smrke 2018），氣留在粉層裡，水就只能繞路。這篇把證據分三層講清楚——研究層（氣體含量與動力學）、實測層（Barista Hustle 的水量對照實驗）、慣行層（2–3 倍水、30–45 秒）——再給你一套看粉床三訊號、不看秒數的判讀法。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-bloom-science-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>咖啡採收曆：14 個產地幾月收成、新產季豆何時到貨</title>
+    <link>https://bnotescoffee.com/articles/coffee-harvest-calendar-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-harvest-calendar-guide.html</guid>
+    <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+    <description>咖啡一年只收一到兩次，採收月份由雨季決定。這篇把 14 個主要產地的採收月份彙編成一張對照表（逐列標 USDA、AFCA、Sucafina、農糧署口徑）：北半球多在 10 月–隔年 3 月、南半球在 4–9 月，哥倫比亞與肯亞因雙雨季一年兩收；再用 ICO 的 3–4 個月時間差，教你以「採收結束＋3 到 5 個月」判讀新產季豆的到貨窗口與包裝上的產季標示。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-harvest-calendar-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>咖啡苦味判讀課：先分清苦、澀與焦苦，再練習校正</title>
+    <link>https://bnotescoffee.com/articles/coffee-bitterness-taste-training-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-bitterness-taste-training-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>咖啡的苦不是咖啡因的錯。這篇先分清苦、澀與焦苦：苦是味覺、澀是觸覺；再用一張原創苦味來源判讀表，對照咖啡因、綠原酸、綠原酸內酯、phenylindanes 與奎寧酸的生成時機、感官特徵與證據強度；最後附兩杯對照校正流程，一次只改一個烘焙或萃取變因，分三欄記錄苦、澀與餘韻，把判讀練成可重複的技能。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-bitterness-taste-training-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>咖啡排氣與養豆：烘完要放幾天，才不會浪費一包好豆</title>
+    <link>https://bnotescoffee.com/articles/coffee-degassing-resting-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-degassing-resting-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>烘完的咖啡豆要放幾天？這篇用 Smrke 等人 2018 年的重量法排氣實測，把淺、中、深焙的排氣總量與速度攤開：氣體約佔豆重 1–2%、87% 是二氧化碳，深焙總排氣量約為淺焙 3 倍，約 63% 釋出的時間尺度（λ）從深焙快烘的 6.4 天到淺焙的 15.7 天（35°C 實驗值）。再對照 SCAA 杯測協議的 8 小時下限與業界慣行窗口，給你一套三層判讀法，而不是一個假裝精確的天數。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-degassing-resting-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
     <title>咖啡的口感與餘韻：Body 是什麼、怎麼判讀與練習</title>
     <link>https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html</link>
     <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <description>Body 不是味道、是觸感。這篇用 WCR Sensory Lexicon 的四個觸感詞與 SCA CVA 的五個勾選詞，把咖啡的口感與餘韻講清楚：厚度、油潤、口乾、金屬感各自是什麼、有哪些官方參考樣；TDS、多醣、油脂與濾材如何影響口感；再附一張在家可做的判讀練習表，用水、糖水、番茄汁與牛奶當錨點，分三欄記錄厚度、質地與餘韻觸感。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/coffee-mouthfeel-body-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>咖啡溫度與風味判讀：為什麼放涼後酸甜感會變？</title>
+    <link>https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>同一杯咖啡放涼後，酸甜感為什麼會變？這篇用 Steen、Chapko 與 Seo、Pramudya 與 Seo 三項咖啡研究，加上 TRPM5 與基本味溶液的人體實驗，把香氣揮發與味覺反應兩個機制講清楚：變的是知覺平衡、不是成分；苦味隨降溫的方向研究並不一致。再附一張同豆三溫度盲飲判讀表，用同一壺咖啡在約 60°C、45°C、30°C 分段記錄酸、甜、苦與香氣，溫度點為本站練習設計、不是研究結論。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/coffee-temperature-flavor-perception-guide-hero.jpg" type="image/jpeg" length="0"/>
   </item>
 
   <item>
@@ -35,12 +98,39 @@
   </item>
 
   <item>
+    <title>生豆瑕疵怎麼分：SCA 分級表、350 克樣本與全瑕疵換算</title>
+    <link>https://bnotescoffee.com/articles/green-coffee-defect-classification-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/green-coffee-defect-classification-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>生豆瑕疵不是數壞豆而已：SCA 把瑕疵分 Category 1 與 Category 2，每種有不同全瑕疵換算率。這篇把官方分級表翻成買豆者可讀的判讀表（16 種瑕疵×類別×換算×風味／安全含義）、講清 350 克精品判定與舊 300 克階梯（Premium ≤8、Exchange 9–23）的口徑差別、quakers 為何要烘完才現形，再附一份標明非官方認證的 350 克樣本實作流程。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/green-coffee-defect-classification-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>生豆含水率與水活性：烘焙前最該先看懂的兩個數字</title>
+    <link>https://bnotescoffee.com/articles/green-coffee-moisture-water-activity-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/green-coffee-moisture-water-activity-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>生豆含水率 10–12% 人人會背，但它是濕基、是安全範圍、而且不能和水活性互相換算。這篇拆開兩個數字：含水率管烘焙的熱量帳（Geiger 等人 2005 實測：離開豆子的水比帶進來的還多，因為反應會生水），水活性管存放的黴菌門檻（Codex 規範：0.80 以上才可能產毒、SCA 舊制上限 0.70、實測最穩定帶 0.45–0.55）。附本站換算的濕基／乾基對照表與雙數字判讀表。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/green-coffee-moisture-water-activity-guide-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
     <title>烘焙曲線判讀入門：升溫率、發展期與曲線語言</title>
     <link>https://bnotescoffee.com/articles/roast-curve-analysis-basics.html</link>
     <guid isPermaLink="true">https://bnotescoffee.com/articles/roast-curve-analysis-basics.html</guid>
     <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
     <description>烘焙曲線怎麼讀？這篇用白話拆解豆溫、升溫率（RoR）與發展期比例（DTR）：回溫點、轉黃、一爆、下豆五個地標怎麼標記，RoR 的單位為什麼會差一倍，崩落與反彈是什麼，以及「DTR 20–25%」的真正出處（Scott Rao 的經驗觀察）與限定條件。附本站彙編的曲線判讀詞彙對照表與五步判讀流程。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/roast-curve-analysis-basics-hero.jpg" type="image/jpeg" length="0"/>
+  </item>
+
+  <item>
+    <title>烘焙瑕疵判讀：焙烤味、焦斑與青草味，分別是哪一步出錯</title>
+    <link>https://bnotescoffee.com/articles/roast-defects-diagnosis-guide.html</link>
+    <guid isPermaLink="true">https://bnotescoffee.com/articles/roast-defects-diagnosis-guide.html</guid>
+    <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+    <description>一鍋豆子烘壞了，先別急著怪曲線。這篇把五種烘焙瑕疵做成證據分層的判讀表：焙烤味（baked）看不見、只能在曲線與杯子裡找證據；焦斑與豆尖燒焦是入豆初期的局部燙傷；發展不足看全豆與磨粉的色差；過度發展有 Baggenstoss 等人 2008 年的化學動力學背書；奎克豆則根本不是烘焙的錯——Franca 等人 2005 年證明未熟豆的蔗糖儲備不足、注定烘不黑。每一格都標明證據強度。</description>
+    <enclosure url="https://bnotescoffee.com/images/ai/roast-defects-diagnosis-guide-hero.jpg" type="image/jpeg" length="0"/>
   </item>
 
   <item>
@@ -104,96 +194,6 @@
     <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
     <description>同一包豆子換台磨豆機就變味，關鍵在刀盤。這篇用白話講平刀與錐刀怎麼切豆子、粒徑分佈的雙峰是什麼、細粉如何決定流速，並拆解陶瓷刀盤不發熱等常見說法的證據等級。</description>
     <enclosure url="https://bnotescoffee.com/images/ai/grinder-burr-science-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>手搖磨豆機進階選購：軸承、刀盤與研磨手感，先懂結構再看型號</title>
-    <link>https://bnotescoffee.com/articles/hand-grinder-buying-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/hand-grinder-buying-guide.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>手搖磨豆機的型號表數字很多，但真正決定穩定度的是結構：軸心怎麼固定、刀盤怎麼切、刻度找不找得回來。這篇教你判讀軸承、刀盤型式與材質、刻度步進與容量握感，並以五款主流型號的原廠規格對照示範——原廠沒公布的欄位，就照實標未公布。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/hand-grinder-buying-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>家用義式機選購框架：加熱系統、泵壓與預浸，先懂這三件再看價格</title>
-    <link>https://bnotescoffee.com/articles/home-espresso-machine-buying-framework.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/home-espresso-machine-buying-framework.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>買義式機不用先背規格表。先想你每天喝幾杯、喝不喝奶，再依序弄懂加熱系統、壓力與預浸這三件事，就能把預算花在真正影響每天那一杯的地方。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/home-espresso-machine-buying-framework-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>一杯拿鐵三種價：台港星馬咖啡物價與文化對照</title>
-    <link>https://bnotescoffee.com/articles/latte-price-comparison-taiwan-hongkong-singapore-malaysia.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/latte-price-comparison-taiwan-hongkong-singapore-malaysia.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>同一杯拿鐵，在台北、新加坡、吉隆坡和香港茶餐廳是四種日常。這篇用有官方落點的價錢對照台港星馬：星巴克與路易莎的兩種定價、亞坤一套早餐的價錢、ZUS 椰糖拿鐵的活動價，再用各地工資當尺，讀懂價錢背後的咖啡文化。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/latte-price-comparison-taiwan-hongkong-singapore-malaysia-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>杯測師養成：Q Grader 制度、校正機制與日常校準訓練</title>
-    <link>https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>Q Grader 不是比誰舌頭厲害，而是比誰的分數對得齊全世界的標準。這篇用白話講清：證照由 CQI 創立、2025 年起改由 SCA 經營、六天九項評量全過才發照；舊制「校正」如何在三年到期時用三場杯測對答案；以及一般玩家如何把校正邏輯變成在家的日常校準訓練。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/q-grader-cupping-calibration-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>2026 台中精品咖啡地圖：10 家自家烘焙，從精誠街巷弄到舊城老宅</title>
-    <link>https://bnotescoffee.com/articles/taichung-specialty-coffee-map.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/taichung-specialty-coffee-map.html</guid>
-    <pubDate>Thu, 03 Dec 2026 00:00:00 GMT</pubDate>
-    <description>台北之後，城市系列第二站來到台中。從精誠六街的 mojocoffee 旗艦、可以自選焙度與濾杯的 Coffee Stopover，到中區老國宅裡的孔雀咖啡與黎明新村的台灣咖啡專門店 Project Ember，精選 10 家自家烘焙與精品咖啡館，地址逐家以官方來源核實。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/taichung-specialty-coffee-map-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>杯測入門：在家做你的第一次 Cupping</title>
-    <link>https://bnotescoffee.com/articles/home-cupping-beginner-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/home-cupping-beginner-guide.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <description>杯測是全世界咖啡人用同一套標準試喝的方法。在家用幾個杯子、一把湯匙和熱水，照著 SCA 的規格走六個步驟，就能公平比較兩三支豆子，找出自己真正喜歡的味道。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/home-cupping-beginner-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>SCA 風味輪使用指南：從中心到外圈，讀懂每一層</title>
-    <link>https://bnotescoffee.com/articles/sca-flavor-wheel-complete-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/sca-flavor-wheel-complete-guide.html</guid>
-    <pubDate>Wed, 02 Dec 2026 00:00:00 GMT</pubDate>
-    <description>咖啡風味輪不用背。從中心的 9 大類開始，一圈一圈往外找，就能把「好喝」說成「像柑橘和蜂蜜」。這篇用白話教你讀懂風味輪的每一層，喝咖啡時一步一步對照著用。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/sca-flavor-wheel-complete-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>萃取率與 TDS：讀懂 SCA 沖煮控制圖</title>
-    <link>https://bnotescoffee.com/articles/coffee-tds-extraction-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-tds-extraction-guide.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>TDS 1.15–1.45%、萃取率 18–22%——SCA 沖煮控制圖的理想框不是玄學。這篇從 Lockhart 1950 年代的研究講起，教你用折射儀量 TDS、算萃取率，並把「太淡又太澀」翻譯成圖上的位置。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/coffee-tds-extraction-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>咖啡品種圖鑑：Typica、Bourbon、Gesha、SL28、Caturra 一次讀懂</title>
-    <link>https://bnotescoffee.com/articles/coffee-varieties-complete-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/coffee-varieties-complete-guide.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>全世界的阿拉比卡幾乎都從兩個老祖宗分出去：Typica 與 Bourbon。這篇用 World Coffee Research 品種目錄，把五個必懂品種的出身、基因關係、風味傾向與弱點一次讀懂——包括藝伎為什麼貴、SL28 為什麼定義了肯亞味。</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/coffee-varieties-complete-guide-hero.jpg" type="image/jpeg" length="0"/>
-  </item>
-
-  <item>
-    <title>低因咖啡是怎麼做的？四種去因法與風味的代價</title>
-    <link>https://bnotescoffee.com/articles/decaf-coffee-complete-guide.html</link>
-    <guid isPermaLink="true">https://bnotescoffee.com/articles/decaf-coffee-complete-guide.html</guid>
-    <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
-    <description>低因不是把咖啡因「拿掉就好」。瑞士水處理、超臨界 CO₂、溶劑法與甘蔗乙酸乙酯法，移除效率、法規上限與風味代價各不相同；再加上 McCusker 等人（2006）的實測：一杯低因其實還剩多少咖啡因？</description>
-    <enclosure url="https://bnotescoffee.com/images/ai/decaf-coffee-complete-guide-hero.jpg" type="image/jpeg" length="0"/>
   </item>
   </channel>
 </rss>
