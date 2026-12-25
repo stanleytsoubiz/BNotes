@@ -9,8 +9,10 @@
  *     widget 建立後只需在 Pages 後台補兩個 env 變數即全量啟用，不必改版。
  *   - DOI 雙重確認：送出 → status='pending' + 寄確認信（_lib/confirm-send.js）；
  *     點確認連結（/api/confirm）才轉 'active' 並觸發歡迎序列。
- *     pending 超過 7 天（confirm_expires_at 過期）由 subscribe／confirm
- *     每次呼叫順手清除（opportunistic cleanup）；排程化清理（cron）待實作。
+ *     pending 過期（confirm_expires_at，TTL 見 CONFIRM_TTL_DAYS：正常 7 天）
+ *     由 subscribe 每次呼叫順手清除（opportunistic cleanup）；排程化清理（cron）待實作。
+ *     寄送暫停期間（SENDING_PAUSED）：cleanup 停用刪除、新 pending TTL 拉長至
+ *     180 天——暫停期新訂閱無法完成 DOI，不得因 TTL 到期流失（2026-12-25 工單）。
  *   - 冪等：已 active → 回成功不重複寫入；已 pending → 換新 token 重寄確認信；
  *     已退訂 → 轉 pending 待確認（確認後記 resubscribed 並轉 active，不重寄歡迎序列）；
  *     quarantined（污染隔離）→ 回與 pending 相同的成功訊息，不寫入、不寄信（不洩漏狀態）。
@@ -20,6 +22,7 @@
  *      RESEND_API_KEY（寄確認信）、TURNSTILE_SECRET_KEY / TURNSTILE_SITE_KEY（選配，見上）
  */
 import { sendConfirmationEmail, CONFIRM_TTL_DAYS } from '../_lib/confirm-send.js';
+import { SENDING_PAUSED } from '../_lib/send-gate.js';
 
 const _subRateMap = new Map();
 
@@ -82,8 +85,11 @@ async function verifyTurnstile(env, token, ip) {
   }
 }
 
-/** 順手清除過期未確認的 pending（>7 天）。best-effort，失敗不影響主流程。 */
+/** 順手清除過期未確認的 pending。best-effort，失敗不影響主流程。
+ *  寄送暫停期間停用刪除：暫停期 pending 無法完成 DOI（無信可點），刪了即資料流失；
+ *  Brevo 重啟（SENDING_PAUSED=false）後自動恢復清除。 */
 async function cleanupExpiredPending(env) {
+  if (SENDING_PAUSED) return;
   try {
     await env.DB
       .prepare("DELETE FROM subscribers WHERE status = 'pending' AND confirm_expires_at IS NOT NULL AND confirm_expires_at < ?")

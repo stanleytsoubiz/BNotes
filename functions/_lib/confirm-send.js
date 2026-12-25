@@ -1,11 +1,11 @@
 /**
  * BNotes 訂閱確認信（DOI 雙重確認）寄送（Resend）
  * 觸發：/api/subscribe 寫入 pending 後（waitUntil 背景執行，不阻塞回應）。
- * 內容：品牌口吻、單一 CTA 連結 /api/confirm?token=<confirm_token>，7 天有效。
+ * 內容：品牌口吻、單一 CTA 連結 /api/confirm?token=<confirm_token>，有效天數見 CONFIRM_TTL_DAYS（正常 7 天／寄送暫停期間 180 天）。
  * 紀錄：confirmation_sent（含 resend_id）／confirmation_error 寫入 subscriber_events。
  * 全域速率上限（保險絲，2026-12-15 定版架構 L3）：寄送前以 subscriber_events 實算——
  *   UTC 當日 confirmation_sent ≥ 30 或最近 1 小時 ≥ 10 → 不呼叫 Resend、改記
- *   confirmation_capped；pending 列與 token 保留（7 天 TTL、既有 opportunistic 清理不變）。
+ *   confirmation_capped；pending 列與 token 保留（TTL 與 opportunistic 清理規則見 CONFIRM_TTL_DAYS 與 subscribe.js）。
  *   三條寄送路徑（新訂閱／pending 重寄／退訂恢復）全經本函式，一處設限即全數涵蓋。
  * 寄達率標頭（2026-12-15 補）：sub 帶 unsubscribe_token 時加 List-Unsubscribe＋
  *   List-Unsubscribe-Post（RFC 8058 one-click，與歡迎信一致）——收信端在確認前
@@ -15,7 +15,13 @@
 import { WELCOME_FROM } from './welcome-send.js';
 import { SENDING_PAUSED, SENDING_PAUSED_REASON } from './send-gate.js';
 
-export const CONFIRM_TTL_DAYS = 7;
+export const CONFIRM_TTL_DAYS_NORMAL = 7;
+export const CONFIRM_TTL_DAYS_PAUSED = 180;
+// 寄送暫停期間（SENDING_PAUSED，2026-12-25 定版）：新 pending 收不到確認信、
+// 無法完成 DOI，TTL 拉長至 180 天作為第二道防線（主防線為 subscribe.js 的
+// cleanup 於暫停期間停用刪除）。Brevo 重啟將 SENDING_PAUSED 改為 false 後，
+// 新建立的 pending 自動回到 7 天；暫停期間已建立者維持其 180 天到期日。
+export const CONFIRM_TTL_DAYS = SENDING_PAUSED ? CONFIRM_TTL_DAYS_PAUSED : CONFIRM_TTL_DAYS_NORMAL;
 
 function confirmUrl(token) {
   return `https://bnotescoffee.com/api/confirm?token=${token}`;
@@ -31,7 +37,7 @@ function buildHtml(url) {
     <p style="text-align:center;margin:1.5rem 0">
       <a href="${url}" style="display:inline-block;background:#6f4420;color:#fff;font-size:15px;font-weight:700;text-decoration:none;padding:12px 26px;border-radius:8px">✓ 確認訂閱</a>
     </p>
-    <p style="line-height:1.7;color:#8a7a68;font-size:.85rem;margin:0">按鈕無法點時，請複製這條連結到瀏覽器：<br>${url}<br>連結 7 天內有效。如果這不是你本人的訂閱，忽略這封信即可，不會收到後續信件。</p>
+    <p style="line-height:1.7;color:#8a7a68;font-size:.85rem;margin:0">按鈕無法點時，請複製這條連結到瀏覽器：<br>${url}<br>連結 ${CONFIRM_TTL_DAYS} 天內有效。如果這不是你本人的訂閱，忽略這封信即可，不會收到後續信件。</p>
   </div>
 </body></html>`;
 }
@@ -44,7 +50,7 @@ function buildText(url) {
     '',
     url,
     '',
-    '連結 7 天內有效。如果這不是你本人的訂閱，忽略這封信即可，不會收到後續信件。',
+    `連結 ${CONFIRM_TTL_DAYS} 天內有效。如果這不是你本人的訂閱，忽略這封信即可，不會收到後續信件。`,
   ].join('\n');
 }
 

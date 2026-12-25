@@ -1,13 +1,14 @@
 /**
  * GET /api/confirm?token=<confirm_token> — BNotes 電子報 DOI 確認
  * 後端：BNotes 專屬 Cloudflare D1（binding: DB，database "bnotes"）
- * 行為：token 有效且 pending 未過期（7 天）→ status 轉 'active'、清 confirm_token、
+ * 行為：token 有效且 pending 未過期（TTL 見 CONFIRM_TTL_DAYS）→ status 轉 'active'、清 confirm_token、
  *       記 confirmed 事件；若該筆先前為退訂恢復（有 resubscribe_pending 事件）
  *       另記 resubscribed 且不重寄歡迎序列；新訂閱則觸發歡迎序列（第 0 封含速查表下載）。
  *       token 無效／已用 → 404 說明頁；已過期 → 過期頁（該 pending 之後由 cleanup 清除）。
  * 冪等：confirm_token 轉 active 後即清空，重複點舊連結只會得到「連結無效」頁，不重複觸發。
  */
 import { runWelcomeSequence } from '../_lib/welcome-send.js';
+import { CONFIRM_TTL_DAYS } from '../_lib/confirm-send.js';
 import { WELCOME_DOWNLOAD_URL } from '../_lib/welcome-letters.js';
 
 function htmlPage(title, heading, text, status = 200, extra = '') {
@@ -64,7 +65,7 @@ export async function onRequestGet({ request, env, waitUntil }) {
     }
 
     if (row.confirm_expires_at && new Date(row.confirm_expires_at).getTime() < Date.now()) {
-      return htmlPage('連結已過期', '這個確認連結已經過期', '確認連結的有效期限是 7 天。請回 BNotes 頁尾重新填寫訂閱，我們會立刻再寄一封新的確認信給你。', 410);
+      return htmlPage('連結已過期', '這個確認連結已經過期', `確認連結的有效期限是 ${CONFIRM_TTL_DAYS} 天。請回 BNotes 頁尾重新填寫訂閱，我們會立刻再寄一封新的確認信給你。`, 410);
     }
 
     const now = new Date().toISOString();
