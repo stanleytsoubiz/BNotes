@@ -9,6 +9,7 @@
  * 正式寄送（真實名單）不在本端點授權範圍：寄送逐次經 Stanley 核准。
  */
 import { ISSUE_VOL1_HTML } from '../../_lib/issue-vol1.js';
+import { SENDING_PAUSED } from '../../_lib/send-gate.js';
 
 const FROM = 'BNotes 焙學·原豆誌 <newsletter@bnotescoffee.com>';
 const SUBJECT = 'BNotes 週日電子報 Vol. 1';
@@ -22,6 +23,8 @@ function jsonResp(data, status) {
 }
 
 async function handle({ request, env }) {
+  // 寄送暫停閘門（2026-12-25 定版）：test-send 全面停用，Brevo 開通重啟前一律 503。
+  if (SENDING_PAUSED) return jsonResp({ ok: false, error: 'sending_paused' }, 503);
   const url = new URL(request.url);
   const id = (url.searchParams.get('id') || '').trim();
   if (!id) return jsonResp({ ok: false, error: 'missing_id' }, 400);

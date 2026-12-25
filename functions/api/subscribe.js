@@ -55,7 +55,7 @@ function jsonResp(data, status, hdrs) {
 }
 
 const ALLOWED_SOURCES = new Set(['homepage_footer', 'footer', 'article', 'test']);
-const PENDING_MSG = '確認信已寄到你的信箱 📩 請在 7 天內點信中連結完成訂閱，速查表會在確認後寄出。';
+const PENDING_MSG = '已收到你的訂閱申請 📩 BNotes 電子報目前暫停寄送，你的訂閱資料已保留；恢復寄送後會再寄確認信給你完成訂閱，速查表屆時一併送上。';
 
 /** Turnstile 伺服端驗證。secret 未設定 → 過渡模式回 { enforced:false, ok:true }。 */
 async function verifyTurnstile(env, token, ip) {

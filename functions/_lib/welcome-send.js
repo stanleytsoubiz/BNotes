@@ -13,6 +13,7 @@
  * 本模組內部亦全程 catch。
  */
 import { WELCOME_LETTERS, WELCOME_DOWNLOAD_URL } from './welcome-letters.js';
+import { SENDING_PAUSED, SENDING_PAUSED_REASON } from './send-gate.js';
 
 export const WELCOME_FROM = 'BNotes 焙學·原豆誌 <newsletter@bnotescoffee.com>';
 
@@ -42,6 +43,13 @@ async function resendSend(env, payload, idempotencyKey) {
 
 export async function runWelcomeSequence(env, sub) {
   // sub: { id, email, unsubscribe_token }
+  // 寄送暫停閘門（2026-12-25 定版）：整條序列（含 Resend 預約信）不建立，只留痕。
+  // 既有已預約未寄出的信另以 Resend cancel 處理，不在此函式範圍。
+  if (SENDING_PAUSED) {
+    console.warn('[welcome] sending paused — sequence suppressed for', sub.id);
+    if (env.DB) await recordEvent(env, sub.id, 'welcome_suppressed', { reason: SENDING_PAUSED_REASON });
+    return;
+  }
   if (!env.DB || !env.RESEND_API_KEY) {
     console.warn('[welcome] RESEND_API_KEY or DB missing — sequence skipped for', sub.id);
     if (env.DB) await recordEvent(env, sub.id, 'welcome_skipped', { reason: 'resend_key_not_configured' });
