@@ -91,6 +91,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://bnotescoffee.com/articles/coffee-bitterness-taste-training-guide</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/coffee-bloom-science-guide</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://bnotescoffee.com/articles/coffee-brew-ratio-guide</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -99,6 +111,12 @@
   <url>
     <loc>https://bnotescoffee.com/articles/coffee-certification-labels-guide</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/coffee-degassing-resting-guide</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -117,6 +135,18 @@
   <url>
     <loc>https://bnotescoffee.com/articles/coffee-grind-size-adjustment-guide</loc>
     <lastmod>2026-06-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/coffee-harvest-calendar-guide</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -147,6 +177,12 @@
   <url>
     <loc>https://bnotescoffee.com/articles/coffee-tds-extraction-guide</loc>
     <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -235,6 +271,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://bnotescoffee.com/articles/first-crack-second-crack-science</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://bnotescoffee.com/articles/flavor-pairing-w03</loc>
     <lastmod>2026-06-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -255,6 +297,18 @@
   <url>
     <loc>https://bnotescoffee.com/articles/green-bean-sourcing-complete-guide</loc>
     <lastmod>2026-04-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/green-coffee-defect-classification-guide</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/green-coffee-moisture-water-activity-guide</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -291,72 +345,6 @@
   <url>
     <loc>https://bnotescoffee.com/articles/home-cupping-beginner-guide</loc>
     <lastmod>2026-12-02</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/coffee-bloom-science-guide</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/coffee-harvest-calendar-guide</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/green-coffee-defect-classification-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/green-coffee-moisture-water-activity-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/roast-defects-diagnosis-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/coffee-degassing-resting-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/coffee-bitterness-taste-training-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/coffee-temperature-flavor-perception-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/coffee-mouthfeel-body-guide</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/roast-curve-analysis-basics</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/first-crack-second-crack-science</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -415,6 +403,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://bnotescoffee.com/articles/new-years-eve-coffee-survival-guide.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://bnotescoffee.com/articles/nitro-cold-brew-home-guide</loc>
     <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -465,6 +459,18 @@
   <url>
     <loc>https://bnotescoffee.com/articles/q-grader-cupping-calibration-guide</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/roast-curve-analysis-basics</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/articles/roast-defects-diagnosis-guide</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -595,6 +601,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://bnotescoffee.com/articles/winter-brewing-w04.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://bnotescoffee.com/articles/wlac-2026-champion-technique</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -673,14 +685,14 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://bnotescoffee.com/methodology</loc>
-    <lastmod>2026-11-27</lastmod>
-  </url>
-  <url>
     <loc>https://bnotescoffee.com/how-we-research</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bnotescoffee.com/methodology</loc>
+    <lastmod>2026-11-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
