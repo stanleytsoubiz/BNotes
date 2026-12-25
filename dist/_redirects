@@ -128,3 +128,10 @@
 
 # Deployed: 2026-04-27 21:12 UTC - backend routes via Functions
 # Updated:  2026-04-30 — proper 404 + sitemap added
+
+# Legacy pre-2026 platform blog section retired (GSC 2026-12-25: 19 /blogs/news/* URLs
+# in "Discovered - currently not indexed" since 2026-04; not in sitemap, no internal
+# links, live 404). Section-level successor is the article index; per-slug mapping
+# can replace this rule if the GSC URL list is exported.
+/blogs/news    /articles  301
+/blogs/news/*  /articles  301
