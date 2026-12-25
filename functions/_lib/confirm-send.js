@@ -13,6 +13,7 @@
  * 本模組任何失敗都不得讓訂閱流程失敗——呼叫端以 waitUntil 包裹、內部亦全程 catch。
  */
 import { WELCOME_FROM } from './welcome-send.js';
+import { SENDING_PAUSED, SENDING_PAUSED_REASON } from './send-gate.js';
 
 export const CONFIRM_TTL_DAYS = 7;
 
@@ -74,6 +75,13 @@ async function confirmationCapHit(env) {
 
 export async function sendConfirmationEmail(env, sub) {
   // sub: { id, email, confirm_token, unsubscribe_token? }
+  // 寄送暫停閘門（2026-12-25 定版）：不呼叫 Resend，只留痕；pending 列與 token 保留，
+  // 訂閱收集不受影響。Brevo 開通重啟時將 send-gate.js 的 SENDING_PAUSED 改為 false。
+  if (SENDING_PAUSED) {
+    console.warn('[confirm] sending paused — confirmation suppressed for', sub.id);
+    if (env.DB) await recordEvent(env, sub.id, 'confirmation_suppressed', { reason: SENDING_PAUSED_REASON });
+    return;
+  }
   if (!env.DB || !env.RESEND_API_KEY) {
     console.warn('[confirm] RESEND_API_KEY or DB missing — confirmation skipped for', sub.id);
     if (env.DB) await recordEvent(env, sub.id, 'confirmation_error', { reason: 'resend_key_not_configured' });
