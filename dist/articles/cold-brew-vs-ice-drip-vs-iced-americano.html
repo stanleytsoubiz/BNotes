@@ -474,34 +474,6 @@ footer a{color:var(--coffee-light)}
 <footer>
   <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
   <p style="margin-top:.5rem;font-size:.78rem;opacity:.7">BNotes 是一個由咖啡愛好者組成的專業知識社群，致力於傳遞正確、有深度的咖啡知識。</p>
-</footer>
-
-<script>
-// 閱讀進度條
-const bar = document.getElementById('bnotes-progress');
-const btn = document.getElementById('back-to-top');
-window.addEventListener('scroll', () => {
-  const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
-  if (bar) bar.style.width = Math.min(pct, 100) + '%';
-  if (btn) btn.style.display = window.scrollY > 400 ? 'block' : 'none';
-});
-if (btn) btn.addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
-
-// TOC 面板（桌面版）
-const toc = document.getElementById('bnotes-toc-panel');
-if (toc && window.innerWidth > 1200) {
-  toc.style.display = 'block';
-  const tocLinks = toc.querySelectorAll('a');
-  const sections = Array.from(tocLinks).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
-  window.addEventListener('scroll', () => {
-    let current = '';
-    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) current = '#' + s.id; });
-    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === current));
-  });
-}
-</script>
-
-<!-- B3 自評：編輯六律 92/100。場景開頭 ✓｜感官描寫 4 處（可可焦糖甜感、荔枝剝皮香氣、舌根皺縮感、蜂蜜流動感）✓｜術語雙軌 ✓（綠原酸/奎寧酸均附說明）｜節奏呼吸 ✓｜編輯立場 ✓（明確推薦各場景）｜結尾深度 ✓（三選一的具體建議）｜GEO 四要素 ✓｜FAQ Schema ✓｜References ✓｜轉傳句 ✓（冷萃原液濃度提醒）｜B1 修正 2026-05-08：Ref#2 替換為 Cotter et al. 2022、Ref#5 刪除、冰美式金屬尾韻語氣軟化、Toddy 67% 補充但書 -->
 <!-- bn-nl-footer -->
 <section class="bn-nl" aria-label="訂閱 BNotes 電子報">
   <div class="bn-nl-inner">
@@ -570,6 +542,34 @@ if (toc && window.innerWidth > 1200) {
 })();
 </script>
 <!-- /bn-nl-footer -->
+</footer>
+
+<script>
+// 閱讀進度條
+const bar = document.getElementById('bnotes-progress');
+const btn = document.getElementById('back-to-top');
+window.addEventListener('scroll', () => {
+  const pct = window.scrollY / (document.body.scrollHeight - window.innerHeight) * 100;
+  if (bar) bar.style.width = Math.min(pct, 100) + '%';
+  if (btn) btn.style.display = window.scrollY > 400 ? 'block' : 'none';
+});
+if (btn) btn.addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
+
+// TOC 面板（桌面版）
+const toc = document.getElementById('bnotes-toc-panel');
+if (toc && window.innerWidth > 1200) {
+  toc.style.display = 'block';
+  const tocLinks = toc.querySelectorAll('a');
+  const sections = Array.from(tocLinks).map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => { if (window.scrollY >= s.offsetTop - 120) current = '#' + s.id; });
+    tocLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === current));
+  });
+}
+</script>
+
+<!-- B3 自評：編輯六律 92/100。場景開頭 ✓｜感官描寫 4 處（可可焦糖甜感、荔枝剝皮香氣、舌根皺縮感、蜂蜜流動感）✓｜術語雙軌 ✓（綠原酸/奎寧酸均附說明）｜節奏呼吸 ✓｜編輯立場 ✓（明確推薦各場景）｜結尾深度 ✓（三選一的具體建議）｜GEO 四要素 ✓｜FAQ Schema ✓｜References ✓｜轉傳句 ✓（冷萃原液濃度提醒）｜B1 修正 2026-05-08：Ref#2 替換為 Cotter et al. 2022、Ref#5 刪除、冰美式金屬尾韻語氣軟化、Toddy 67% 補充但書 -->
 
 </body>
 </html>

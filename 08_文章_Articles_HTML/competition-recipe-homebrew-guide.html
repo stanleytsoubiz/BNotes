@@ -613,6 +613,74 @@ footer a{color:var(--coffee-light)}
 
 <footer>
   <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
+<!-- bn-nl-footer -->
+<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
+  <div class="bn-nl-inner">
+    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
+    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，確認訂閱後就會寄到你的信箱；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
+    <form class="bn-nl-form" data-source="footer" novalidate>
+      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
+      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
+      <div class="bn-nl-ts"></div>
+      <button class="bn-nl-btn" type="submit">免費訂閱</button>
+    </form>
+    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
+    <p class="bn-nl-note" role="status" aria-live="polite"></p>
+  </div>
+</section>
+<style>
+.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
+.bn-nl-inner{max-width:560px;margin:0 auto}
+.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
+.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
+.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
+.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
+.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
+.bn-nl-btn:disabled{opacity:.6;cursor:default}
+.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
+.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
+.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
+.bn-nl-ts{display:flex;justify-content:center;margin-top:.5rem}
+</style>
+<script>
+(function(){
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=form.querySelector('.bn-nl-email').value.trim();
+    var hp=form.querySelector('input[name="website"]').value;
+    var note=form.parentElement.querySelector('.bn-nl-note');
+    var btn=form.querySelector('.bn-nl-btn');
+    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
+    var tsInput=form.querySelector('input[name="cf-turnstile-response"]');
+    var tsToken=tsInput?tsInput.value:'';
+    if(form.dataset.tsRequired==='1'&&!tsToken){note.textContent='⚠️ 請完成人機驗證後再按訂閱';return;}
+    btn.disabled=true;btn.textContent='訂閱中...';
+    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp,turnstile_token:tsToken})})
+      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
+      .then(function(x){
+        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();
+          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
+        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
+      })
+      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
+      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';if(window.turnstile&&form.dataset.tsWidget){try{turnstile.reset(form.dataset.tsWidget);}catch(e){}}});
+  });
+
+  // Turnstile（sitekey 由 /api/subscribe-config 供應；未設定時不啟用，DOI 過渡模式）
+  fetch('/api/subscribe-config').then(function(r){return r.json();}).then(function(cfg){
+    if(!cfg||!cfg.turnstile_sitekey)return;
+    var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;sc.defer=true;
+    sc.onload=function(){
+      var box=form.querySelector('.bn-nl-ts');if(!box||!window.turnstile)return;
+      try{form.dataset.tsWidget=turnstile.render(box,{sitekey:cfg.turnstile_sitekey,theme:'light'});form.dataset.tsRequired='1';}catch(e){}
+    };
+    document.head.appendChild(sc);
+  }).catch(function(){});
+})();
+</script>
+<!-- /bn-nl-footer -->
 </footer>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 
@@ -809,74 +877,6 @@ footer a{color:var(--coffee-light)}
 <script id="bnotes-faq-accordion">
 (function(){document.querySelectorAll('.faq-question').forEach(function(button){button.addEventListener('click',function(){var item=button.closest('.faq-item');if(item)item.classList.toggle('open');});});})();
 </script>
-<!-- bn-nl-footer -->
-<section class="bn-nl" aria-label="訂閱 BNotes 電子報">
-  <div class="bn-nl-inner">
-    <h2 class="bn-nl-title">把參數表帶回家，沖的時候不用再搜</h2>
-    <p class="bn-nl-desc">訂閱 BNotes 電子報，免費送你《手沖黃金參數速查表》：粉水比、水溫、研磨、悶蒸與注水節奏，兩頁收好，確認訂閱後就會寄到你的信箱；之後每週日再寄一封精選咖啡知識。不寄垃圾信，隨時可以退訂。</p>
-    <form class="bn-nl-form" data-source="footer" novalidate>
-      <input class="bn-nl-email" type="email" name="email" placeholder="你的 Email" required autocomplete="email" aria-label="Email">
-      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
-      <div class="bn-nl-ts"></div>
-      <button class="bn-nl-btn" type="submit">免費訂閱</button>
-    </form>
-    <p class="bn-nl-privacy">🔒 我們只會用你的 Email 寄送電子報與速查表，不會分享給第三方；每封信都附退訂連結。</p>
-    <p class="bn-nl-note" role="status" aria-live="polite"></p>
-  </div>
-</section>
-<style>
-.bn-nl{background:#f5efe8;border-top:1px solid #e7ddd2;padding:2.5rem 1.25rem;text-align:center}
-.bn-nl-inner{max-width:560px;margin:0 auto}
-.bn-nl-title{font-size:1.3rem;margin:0 0 .6rem;color:#2b211b}
-.bn-nl-desc{color:#5a4a3d;line-height:1.7;margin:0 0 1.1rem;font-size:.95rem}
-.bn-nl-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap}
-.bn-nl-email{flex:1 1 240px;max-width:340px;padding:.65rem .8rem;border:1px solid #cbb79f;background:#fff;border-radius:8px;font-size:1rem}
-.bn-nl-btn{background:#6f4420;color:#fff;border:0;border-radius:8px;padding:.65rem 1.2rem;font-size:1rem;cursor:pointer}
-.bn-nl-btn:disabled{opacity:.6;cursor:default}
-.bn-nl-note{min-height:1.4em;margin:.7rem 0 0;color:#5a4a3d;font-size:.9rem}
-.bn-nl-privacy{margin:.55rem 0 0;color:#8a7a68;font-size:.82rem}
-.bn-nl-dl{display:inline-block;margin-top:.45rem;color:#6f4420;font-weight:700}
-.bn-nl-ts{display:flex;justify-content:center;margin-top:.5rem}
-</style>
-<script>
-(function(){
-  var form=document.querySelector('.bn-nl-form');
-  if(!form||form.dataset.bound)return;form.dataset.bound='1';
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var email=form.querySelector('.bn-nl-email').value.trim();
-    var hp=form.querySelector('input[name="website"]').value;
-    var note=form.parentElement.querySelector('.bn-nl-note');
-    var btn=form.querySelector('.bn-nl-btn');
-    if(!email||email.indexOf('@')<0){note.textContent='⚠️ 請輸入有效的 Email';return;}
-    var tsInput=form.querySelector('input[name="cf-turnstile-response"]');
-    var tsToken=tsInput?tsInput.value:'';
-    if(form.dataset.tsRequired==='1'&&!tsToken){note.textContent='⚠️ 請完成人機驗證後再按訂閱';return;}
-    btn.disabled=true;btn.textContent='訂閱中...';
-    fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email,source:form.dataset.source||'footer',website:hp,turnstile_token:tsToken})})
-      .then(function(r){return r.json().then(function(d){return{ok:r.ok,d:d};});})
-      .then(function(x){
-        if(x.ok){note.textContent='🎉 '+(x.d.message||'訂閱成功！');form.reset();
-          if(window.gtag)gtag('event','newsletter_signup',{event_category:'engagement',event_label:form.dataset.source||'footer',value:1});
-        }else{note.textContent='⚠️ '+(x.d.error||'訂閱失敗，請稍後再試');}
-      })
-      .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
-      .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';if(window.turnstile&&form.dataset.tsWidget){try{turnstile.reset(form.dataset.tsWidget);}catch(e){}}});
-  });
-
-  // Turnstile（sitekey 由 /api/subscribe-config 供應；未設定時不啟用，DOI 過渡模式）
-  fetch('/api/subscribe-config').then(function(r){return r.json();}).then(function(cfg){
-    if(!cfg||!cfg.turnstile_sitekey)return;
-    var sc=document.createElement('script');sc.src='https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit';sc.async=true;sc.defer=true;
-    sc.onload=function(){
-      var box=form.querySelector('.bn-nl-ts');if(!box||!window.turnstile)return;
-      try{form.dataset.tsWidget=turnstile.render(box,{sitekey:cfg.turnstile_sitekey,theme:'light'});form.dataset.tsRequired='1';}catch(e){}
-    };
-    document.head.appendChild(sc);
-  }).catch(function(){});
-})();
-</script>
-<!-- /bn-nl-footer -->
 
 </body>
 </html>

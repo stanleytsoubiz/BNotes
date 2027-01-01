@@ -527,23 +527,6 @@ footer a{color:var(--coffee-light)}
 
 <footer>
   <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
-</footer>
-
-<script>
-// 閱讀進度條
-(function(){
-  var bar = document.getElementById('bnotes-progress');
-  var btn = document.getElementById('back-to-top');
-  if (!bar && !btn) return;
-  window.addEventListener('scroll', function(){
-    var pct = window.scrollY / (document.body.scrollHeight - window.innerHeight);
-    if (bar) bar.style.width = Math.min(100, pct * 100) + '%';
-    if (btn) btn.classList.toggle('visible', window.scrollY > 400);
-  }, {passive: true});
-  if (btn) btn.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
-})();
-</script>
-
 <!-- bn-nl-footer -->
 <section class="bn-nl" aria-label="訂閱 BNotes 電子報">
   <div class="bn-nl-inner">
@@ -612,6 +595,23 @@ footer a{color:var(--coffee-light)}
 })();
 </script>
 <!-- /bn-nl-footer -->
+</footer>
+
+<script>
+// 閱讀進度條
+(function(){
+  var bar = document.getElementById('bnotes-progress');
+  var btn = document.getElementById('back-to-top');
+  if (!bar && !btn) return;
+  window.addEventListener('scroll', function(){
+    var pct = window.scrollY / (document.body.scrollHeight - window.innerHeight);
+    if (bar) bar.style.width = Math.min(100, pct * 100) + '%';
+    if (btn) btn.classList.toggle('visible', window.scrollY > 400);
+  }, {passive: true});
+  if (btn) btn.addEventListener('click', function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+})();
+</script>
+
 
 </body>
 </html>
