@@ -350,27 +350,6 @@ footer a{color:var(--coffee-light)}
 
 <footer>
   <p>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</p>
-</footer>
-
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1}' crossorigin="anonymous"></script>
-<script>
-(function(){
-  var pb=document.getElementById('bnotes-progress');
-  function updateProgress(){
-    var s=document.documentElement;
-    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
-    if(pb)pb.style.width=Math.min(pct,100)+'%';
-  }
-  window.addEventListener('scroll',updateProgress,{passive:true});
-})();
-</script>
-<script id="bnotes-faq-accordion">
-(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.addEventListener('click',function(){var item=button.closest('.faq-item');if(item)item.classList.toggle('open');});});})();
-</script>
-
-<script>
-document.addEventListener('DOMContentLoaded',function(){var tracked=false;window.addEventListener('scroll',function(){if(!tracked&&((window.scrollY+window.innerHeight)/Math.max(document.body.scrollHeight,1))>.8){tracked=true;if(window.gtag){gtag('event','article_read_complete',{'event_category':'content','event_label':document.title,'value':1});}}},{passive:true});});
-</script>
 <!-- bn-nl-footer -->
 <section class="bn-nl" aria-label="訂閱 BNotes 電子報">
   <div class="bn-nl-inner">
@@ -439,6 +418,27 @@ document.addEventListener('DOMContentLoaded',function(){var tracked=false;window
 })();
 </script>
 <!-- /bn-nl-footer -->
+</footer>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"52882166ceb34dbc81601c4020da5ca0","r":1}' crossorigin="anonymous"></script>
+<script>
+(function(){
+  var pb=document.getElementById('bnotes-progress');
+  function updateProgress(){
+    var s=document.documentElement;
+    var pct=(s.scrollTop||document.body.scrollTop)/(s.scrollHeight-s.clientHeight)*100;
+    if(pb)pb.style.width=Math.min(pct,100)+'%';
+  }
+  window.addEventListener('scroll',updateProgress,{passive:true});
+})();
+</script>
+<script id="bnotes-faq-accordion">
+(function(){document.querySelectorAll('.faq-question').forEach(function(button){button.addEventListener('click',function(){var item=button.closest('.faq-item');if(item)item.classList.toggle('open');});});})();
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){var tracked=false;window.addEventListener('scroll',function(){if(!tracked&&((window.scrollY+window.innerHeight)/Math.max(document.body.scrollHeight,1))>.8){tracked=true;if(window.gtag){gtag('event','article_read_complete',{'event_category':'content','event_label':document.title,'value':1});}}},{passive:true});});
+</script>
 
 </body>
 </html>
