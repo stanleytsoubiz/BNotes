@@ -213,20 +213,6 @@
     <a href="/privacy">隱私政策</a>
   </div>
   <div>© 2026 BNotes 焙學·原豆誌 · 知識正確，編輯獨立，永久免費</div>
-</footer>
-
-<script>
-// 漢堡選單
-var burger = document.getElementById('nav-burger');
-var navLinks = document.getElementById('nav-links');
-if(burger && navLinks){
-  burger.addEventListener('click', function(){
-    var open = navLinks.classList.toggle('open');
-    burger.setAttribute('aria-expanded', open);
-  });
-}
-</script>
-
 <!-- bn-nl-footer -->
 <section class="bn-nl" aria-label="訂閱 BNotes 電子報">
   <div class="bn-nl-inner">
@@ -295,6 +281,18 @@ if(burger && navLinks){
 })();
 </script>
 <!-- /bn-nl-footer -->
+</footer>
 
+<script>
+// 漢堡選單
+var burger = document.getElementById('nav-burger');
+var navLinks = document.getElementById('nav-links');
+if(burger && navLinks){
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open);
+  });
+}
+</script>
 </body>
 </html>

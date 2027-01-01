@@ -609,17 +609,6 @@ footer a{color:var(--coffee-light)}
   </div>
 <div class="related-articles"><h3 class="related-title">延伸閱讀：同主題相關文章</h3><div class="related-grid"><a class="related-card" href="/articles/home-roasting-beginners-guide-2026"><span class="related-kicker">自家烘焙</span><span class="related-card-title">在家烘豆完全入門指南</span></a><a class="related-card" href="/articles/processing-methods"><span class="related-kicker">處理法基礎</span><span class="related-card-title">咖啡處理法全解析：日曬、水洗、蜜處理的風味差異</span></a><a class="related-card" href="/articles/single-origin-terroir-science"><span class="related-kicker">產地風土</span><span class="related-card-title">單一產地與風土科學：咖啡為什麼會喝出地方感</span></a></div></div>
 </article>
-
-  <div class="cta-box" style="margin-top:3rem">
-    <h3>📬 喜歡這篇文章？訂閱 BNotes 週日電子報</h3>
-    <p>每週日收到精選咖啡知識，與咖啡愛好者一起深入咖啡世界。</p>
-    <form class="bn-nl-form" data-source="article_cta" novalidate>
-      <input class="bn-nl-email" type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email">
-      <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px;height:1px;width:1px;opacity:0">
-      <button class="bn-nl-btn" type="submit">免費訂閱</button>
-    </form>
-    <p class="bn-nl-note" role="status" aria-live="polite"></p>
-  </div>
 </main>
 
 <footer>
@@ -848,8 +837,8 @@ footer a{color:var(--coffee-light)}
 </style>
 <script>
 (function(){
-  document.querySelectorAll('.bn-nl-form').forEach(function(form){
-  if(form.dataset.bound)return;form.dataset.bound='1';
+  var form=document.querySelector('.bn-nl-form');
+  if(!form||form.dataset.bound)return;form.dataset.bound='1';
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var email=form.querySelector('.bn-nl-email').value.trim();
@@ -870,7 +859,6 @@ footer a{color:var(--coffee-light)}
       })
       .catch(function(){note.textContent='⚠️ 網路錯誤，請稍後再試';})
       .finally(function(){btn.disabled=false;btn.textContent='免費訂閱';if(window.turnstile&&form.dataset.tsWidget){try{turnstile.reset(form.dataset.tsWidget);}catch(e){}}});
-  });
   });
 
   // Turnstile（sitekey 由 /api/subscribe-config 供應；未設定時不啟用，DOI 過渡模式）
