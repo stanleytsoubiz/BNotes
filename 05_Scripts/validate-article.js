@@ -160,8 +160,24 @@ function imageDimensions(file) {
 
 console.log(`\n🔍 BNotes Article Validator — ${slug}\n${'─'.repeat(50)}`);
 
+// ── 列表頁豁免（2027-01-01 裁決）──────────────────────
+// articles/index 為列表頁（非文章），不適用下列文章專屬 BLOCK 檢查：
+// bnotes-v3 外殼標記／分類／文章主標／Hero（存在・尺寸）／審核留痕
+// （b1_reviewed_at・gm_approved_at・審核時序）／導讀卡，共 9 項。
+// 逐項判定紀錄：hidden_files/dual-site-calibration-2027-01-01/report.md。
+// 外殼類檢查（Nav Logo／placeholder／標籤區塊／未來日期）與全部 WARN 仍照常執行。
+const LISTING_PAGE_SLUGS = new Set(['index']);
+const isListingPage = LISTING_PAGE_SLUGS.has(slug);
+if (isListingPage) {
+  console.log('ℹ️  列表頁：跳過文章專屬 BLOCK 檢查（2027-01-01 裁決，見雙站校正報告）');
+}
+function acheck(...args) {
+  if (isListingPage) return;
+  check(...args);
+}
+
 // ── BLOCK 項（未過則阻擋發布）──────────────────────────
-check(
+acheck(
   'bnotes-v3 CSS 存在',
   'BLOCK',
   html.includes('id="bnotes-v3"'),
@@ -186,7 +202,7 @@ check(
 
 const catMatch = html.match(/(?:category|cat):\s*(.+)/);
 const cat = catMatch ? catMatch[1].trim() : '';
-check(
+acheck(
   `分類合法（目前：${cat || '未填'}）`,
   'BLOCK',
   VALID_CATS.includes(cat),
@@ -207,7 +223,7 @@ check(
   '文章內頁不得顯示 article-tags 或「標籤：」模組，避免破壞 BNotes 統一閱讀外殼'
 );
 
-check(
+acheck(
   '可見 BNotes 文章主標',
   'BLOCK',
   html.includes('class="bnotes-title"') || html.includes('class="bnotes-unified-title"'),
@@ -229,7 +245,7 @@ const heroHasPublishSize = Boolean(heroDimensions) &&
   heroDimensions.width >= 1200 &&
   heroDimensions.height >= 630 &&
   Math.abs(heroRatio - (16 / 9)) <= 0.08;
-check(
+acheck(
   `Hero 圖片存在且可發布（目前：${heroImage || '未指定'}）`,
   'BLOCK',
   heroExists,
@@ -237,7 +253,7 @@ check(
     ? `找不到或檔案過小：${heroPath}。文章圖卡、og:image 與社群分享圖不可缺漏`
     : 'Hero 圖片需使用 BNotes 本站 /images/... 路徑，並存在於 dist/images'
 );
-check(
+acheck(
   `Hero 圖片尺寸與比例合規（目前：${heroDimensions ? `${heroDimensions.width}x${heroDimensions.height}` : '無法讀取'}）`,
   'BLOCK',
   heroHasPublishSize,
@@ -284,21 +300,21 @@ const b1Valid  = ISO8601_RE.test(b1Raw);
 const gmValid  = ISO8601_RE.test(gmRaw);
 const seqValid = b1Valid && gmValid && (new Date(b1Raw) < new Date(gmRaw));
 
-check(
+acheck(
   `b1_reviewed_at 存在且格式正確（目前：${b1Raw || '未填'}）`,
   'BLOCK',
   b1Valid,
   'B1 審核時間戳缺失或格式錯誤，應為 ISO 8601，例：2026-05-05T14:00:00+08:00'
 );
 
-check(
+acheck(
   `gm_approved_at 存在且格式正確（目前：${gmRaw || '未填'}）`,
   'BLOCK',
   gmValid,
   'GM 終審時間戳缺失或格式錯誤，應為 ISO 8601，例：2026-05-05T16:00:00+08:00'
 );
 
-check(
+acheck(
   `審核時序正確（b1_reviewed_at < gm_approved_at）`,
   'BLOCK',
   seqValid,
@@ -338,7 +354,7 @@ const guideCard = extractGuideCard(html);
 const guideTitle = stripTags((guideCard.match(/<strong[^>]*class=["'][^"']*article-module-title[^"']*["'][^>]*>([\s\S]*?)<\/strong>/i) || [])[1]);
 const guideParagraph = stripTags((guideCard.match(/<p[^>]*>([\s\S]*?)<\/p>/i) || [])[1]);
 const guideItems = [...guideCard.matchAll(/<li[^>]*>([\s\S]*?)<\/li>/gi)].map((m) => stripTags(m[1]));
-check(
+acheck(
   '導讀卡：主旨判斷 + 三個閱讀線索',
   'BLOCK',
   Boolean(guideCard) && guideTitle.length >= 12 && guideParagraph.length >= 28 && guideItems.length === 3,

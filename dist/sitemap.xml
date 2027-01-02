@@ -403,12 +403,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://bnotescoffee.com/articles/new-years-eve-coffee-survival-guide.html</loc>
-    <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://bnotescoffee.com/articles/nitro-cold-brew-home-guide</loc>
     <lastmod>2026-04-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -597,12 +591,6 @@
   <url>
     <loc>https://bnotescoffee.com/articles/wbrc-2026-roasting-analysis</loc>
     <lastmod>2026-06-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://bnotescoffee.com/articles/winter-brewing-w04.html</loc>
-    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
