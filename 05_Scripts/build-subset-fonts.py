@@ -16,6 +16,14 @@ family (Sans/Serif 400 carry the full corpus), so worst case is a weight
 fidelity difference on out-of-role glyphs, never tofu.
 Serif 500 / Sans 300: no CSS rule uses them -> not generated.
 Sources: Noto Sans TC / Noto Serif TC variable fonts (google/fonts, OFL 1.1).
+
+Note (2027-01-01, perf-retry work order): further slicing of sans-400 was
+measured and REJECTED. A 2-tier frequency split (core 1,461 glyphs / ext 1,115)
+made 119/121 pages download both files (431,932 B > 421,048 B original); a
+9-slice frequency split totalled 464,408 B (+10%) and the median page paid
++39 KB. CJK glyph outlines dominate file size and every content page touches
+nearly every slice, so slicing cannot beat the role-based subsets. Do not
+retry slicing; the remaining font levers are preload and role corpora.
 """
 import re, glob, os, subprocess, sys
 from html.parser import HTMLParser
